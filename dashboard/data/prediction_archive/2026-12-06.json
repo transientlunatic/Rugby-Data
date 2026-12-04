@@ -814,5 +814,107 @@
     "actual_result": null,
     "result_updated_at": null,
     "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-04T08:23:41_sale-sharks-vs-exeter-chiefs_2026-12-06",
+    "prediction_metadata": {
+      "timestamp": "2026-12-04T08:23:41.471978+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "premiership_2026-12-06_Sale Sharks-vs-Exeter Chiefs",
+      "competition": "premiership",
+      "season": "2026-2027",
+      "date": "2026-12-06T15:00:00+00:00",
+      "home_team": "Sale Sharks",
+      "away_team": "Exeter Chiefs",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Sale Sharks",
+        "mean": 25.038,
+        "std": 13.546237706463002,
+        "median": 24.0,
+        "ci_lower": 7.0,
+        "ci_upper": 50.049999999999955
+      },
+      "away": {
+        "team": "Exeter Chiefs",
+        "mean": 27.28,
+        "std": 15.420687403614666,
+        "median": 26.0,
+        "ci_lower": 7.0,
+        "ci_upper": 54.0
+      },
+      "home_win_prob": 0.4677045956130763,
+      "away_win_prob": 0.5062954043869237,
+      "draw_prob": 0.026,
+      "predicted_margin": -2.242,
+      "margin_std": 19.951627402294783,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-04T08:23:41_toulon-vs-bordeaux-begles_2026-12-06",
+    "prediction_metadata": {
+      "timestamp": "2026-12-04T08:23:41.524392+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "top14_2026-12-06_Toulon-vs-Bordeaux-Begles",
+      "competition": "top14",
+      "season": "2026-2027",
+      "date": "2026-12-06T20:05:00+00:00",
+      "home_team": "Toulon",
+      "away_team": "Bordeaux-Begles",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Toulon",
+        "mean": 25.438,
+        "std": 13.432429266517655,
+        "median": 24.0,
+        "ci_lower": 6.950000000000003,
+        "ci_upper": 50.049999999999955
+      },
+      "away": {
+        "team": "Bordeaux-Begles",
+        "mean": 21.552,
+        "std": 12.05119479553791,
+        "median": 20.5,
+        "ci_lower": 3.0,
+        "ci_upper": 42.0
+      },
+      "home_win_prob": 0.553829906040912,
+      "away_win_prob": 0.420170093959088,
+      "draw_prob": 0.026,
+      "predicted_margin": 3.886,
+      "margin_std": 17.912370139096613,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
   }
 ]

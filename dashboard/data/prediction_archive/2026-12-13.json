@@ -610,5 +610,311 @@
     "actual_result": null,
     "result_updated_at": null,
     "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-07T03:02:02_vannes-vs-edinburgh-rugby_2026-12-13",
+    "prediction_metadata": {
+      "timestamp": "2026-12-07T03:02:02.080911+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2026-12-13_Vannes-vs-Edinburgh Rugby",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2026-12-13T13:00:00+00:00",
+      "home_team": "Vannes",
+      "away_team": "Edinburgh Rugby",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Vannes",
+        "mean": 28.912,
+        "std": 14.57711411768461,
+        "median": 28.0,
+        "ci_lower": 7.0,
+        "ci_upper": 54.049999999999955
+      },
+      "away": {
+        "team": "Edinburgh Rugby",
+        "mean": 21.072,
+        "std": 12.096396818887845,
+        "median": 19.5,
+        "ci_lower": 5.0,
+        "ci_upper": 42.049999999999955
+      },
+      "home_win_prob": 0.5797194890209361,
+      "away_win_prob": 0.3902805109790639,
+      "draw_prob": 0.03,
+      "predicted_margin": 7.84,
+      "margin_std": 19.54672351060402,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-07T03:02:02_cheetahs-vs-dragons-rfc_2026-12-13",
+    "prediction_metadata": {
+      "timestamp": "2026-12-07T03:02:02.136085+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2026-12-13_Cheetahs-vs-Dragons RFC",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2026-12-13T13:00:00+00:00",
+      "home_team": "Cheetahs",
+      "away_team": "Dragons RFC",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Cheetahs",
+        "mean": 37.382,
+        "std": 18.717053080012356,
+        "median": 35.0,
+        "ci_lower": 10.0,
+        "ci_upper": 71.0
+      },
+      "away": {
+        "team": "Dragons RFC",
+        "mean": 24.514,
+        "std": 14.217939513164346,
+        "median": 22.0,
+        "ci_lower": 5.0,
+        "ci_upper": 53.049999999999955
+      },
+      "home_win_prob": 0.6381897325823446,
+      "away_win_prob": 0.3378102674176554,
+      "draw_prob": 0.024,
+      "predicted_margin": 12.868,
+      "margin_std": 23.764818030020763,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-07T03:02:02_exeter-chiefs-vs-connacht-rugby_2026-12-13",
+    "prediction_metadata": {
+      "timestamp": "2026-12-07T03:02:02.191112+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-champions_2026-12-13_Exeter Chiefs-vs-Connacht Rugby",
+      "competition": "euro-champions",
+      "season": "2026-2027",
+      "date": "2026-12-13T13:00:00+00:00",
+      "home_team": "Exeter Chiefs",
+      "away_team": "Connacht Rugby",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Exeter Chiefs",
+        "mean": 43.794,
+        "std": 19.514496252786028,
+        "median": 41.0,
+        "ci_lower": 17.0,
+        "ci_upper": 78.0
+      },
+      "away": {
+        "team": "Connacht Rugby",
+        "mean": 21.712,
+        "std": 12.22313609512714,
+        "median": 19.0,
+        "ci_lower": 5.0,
+        "ci_upper": 45.0
+      },
+      "home_win_prob": 0.7606489532124793,
+      "away_win_prob": 0.2233510467875207,
+      "draw_prob": 0.016,
+      "predicted_margin": 22.082,
+      "margin_std": 22.333098217667875,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-07T03:02:02_perpignan-vs-zebre-parma_2026-12-13",
+    "prediction_metadata": {
+      "timestamp": "2026-12-07T03:02:02.247225+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2026-12-13_Perpignan-vs-Zebre Parma",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2026-12-13T15:15:00+00:00",
+      "home_team": "Perpignan",
+      "away_team": "Zebre Parma",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Perpignan",
+        "mean": 35.458,
+        "std": 16.672379434261924,
+        "median": 34.0,
+        "ci_lower": 10.0,
+        "ci_upper": 65.04999999999995
+      },
+      "away": {
+        "team": "Zebre Parma",
+        "mean": 18.838,
+        "std": 11.530123850158766,
+        "median": 17.0,
+        "ci_lower": 3.0,
+        "ci_upper": 40.049999999999955
+      },
+      "home_win_prob": 0.7112203273170947,
+      "away_win_prob": 0.27477967268290526,
+      "draw_prob": 0.014,
+      "predicted_margin": 16.62,
+      "margin_std": 20.24627373123262,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-07T03:02:02_bordeaux-begles-vs-dhl-stormers_2026-12-13",
+    "prediction_metadata": {
+      "timestamp": "2026-12-07T03:02:02.302583+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-champions_2026-12-13_Bordeaux-Begles-vs-DHL Stormers",
+      "competition": "euro-champions",
+      "season": "2026-2027",
+      "date": "2026-12-13T15:15:00+00:00",
+      "home_team": "Bordeaux-Begles",
+      "away_team": "DHL Stormers",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Bordeaux-Begles",
+        "mean": 29.478,
+        "std": 15.478808610484206,
+        "median": 28.0,
+        "ci_lower": 7.0,
+        "ci_upper": 57.0
+      },
+      "away": {
+        "team": "DHL Stormers",
+        "mean": 22.008,
+        "std": 12.163549481956325,
+        "median": 21.0,
+        "ci_lower": 5.0,
+        "ci_upper": 45.0
+      },
+      "home_win_prob": 0.5792128715725537,
+      "away_win_prob": 0.3867871284274462,
+      "draw_prob": 0.034,
+      "predicted_margin": 7.47,
+      "margin_std": 19.680170222841063,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-07T03:02:02_racing-92-vs-gloucester-rugby_2026-12-13",
+    "prediction_metadata": {
+      "timestamp": "2026-12-07T03:02:02.357311+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-champions_2026-12-13_Racing 92-vs-Gloucester Rugby",
+      "competition": "euro-champions",
+      "season": "2026-2027",
+      "date": "2026-12-13T17:30:00+00:00",
+      "home_team": "Racing 92",
+      "away_team": "Gloucester Rugby",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Racing 92",
+        "mean": 32.95,
+        "std": 15.267989389569276,
+        "median": 31.5,
+        "ci_lower": 13.0,
+        "ci_upper": 60.0
+      },
+      "away": {
+        "team": "Gloucester Rugby",
+        "mean": 29.022,
+        "std": 14.266937863466007,
+        "median": 28.0,
+        "ci_lower": 7.0,
+        "ci_upper": 52.049999999999955
+      },
+      "home_win_prob": 0.5439490551455874,
+      "away_win_prob": 0.43205094485441253,
+      "draw_prob": 0.024,
+      "predicted_margin": 3.928,
+      "margin_std": 20.77649672105478,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
   }
 ]

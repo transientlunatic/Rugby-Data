@@ -30,3 +30,12 @@ def test_same_fixture_either_way_round_within_a_day_and_old_names():
     wiki = {'date': '2006-09-13', 'home': {'team': 'Llanelli Scarlets'}, 'away': {'team': 'Newport Gwent Dragons'}}
     assert same_fixture(ours, wiki)
     assert not same_fixture(ours, {**wiki, 'date': '2006-09-15'})
+
+
+def test_add_year_uses_the_season_half_the_month_falls_in():
+    from fill_from_wikipedia import add_year
+    box = '{{rugbybox\n| date = 17 August\n| home = A }}'
+    assert '| date = 17 August 2001' in add_year(box, '2001-2002')
+    assert '| date = 15 December 2001' in add_year(box.replace('17 August', '15 December'), '2001-2002')
+    assert '| date = 2 February 2002' in add_year(box.replace('17 August', '2 February'), '2001-2002')
+    assert '| date = 3 May 2002' in add_year(box.replace('17 August', '3 May 2002'), '2001-2002')

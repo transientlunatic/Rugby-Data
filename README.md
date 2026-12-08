@@ -32,7 +32,7 @@ Note: Historical data availability varies by competition. The RFU Championship h
 
 # Internationals
 
-Complete international results are available to the end of 2020, thanks to http://www.lassen.co.nz/pickandgo.php
+International results held in `json/` are partial: Six Nations, mid-year and end-of-year internationals from 2020-21 on, and Rugby World Cup 1987-2023 (the 2007 file is only about half complete). Earlier internationals have not been imported yet (see #46). The lassen.co.nz results (http://www.lassen.co.nz/pickandgo.php) were the intended source for pre-2020 results, but have not been used.
 
 # European Domestic Competitions
 

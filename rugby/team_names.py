@@ -38,6 +38,8 @@ TEAM_NAME_ALIASES: Dict[str, str] = {
     'Zebre': 'Zebre Parma',
     'Sharks': 'Hollywoodbets Sharks',
     'Lions': 'Emirates Lions',
+    '10bet Lions': 'Emirates Lions',
+    'Fidelity SecureDrive Lions': 'Emirates Lions',
     'Stormers': 'DHL Stormers',
     'Blue Bulls': 'Vodacom Bulls',
     'Bulls': 'Vodacom Bulls',

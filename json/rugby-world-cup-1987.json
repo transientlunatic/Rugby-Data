@@ -1,72 +1,504 @@
 [
-  {
-    "date": "1987-06-06",
-    "home": {
-      "team": "New Zealand",
-      "score": 30
-    },
-    "away": {
-      "team": "Scotland",
-      "score": 3
-    },
-    "stadium": "Jade Stadium|Lancaster Park, Christchurch",
-    "attendance": 30000,
-    "referee": "David Burnett (referee)"
+ {
+  "date": "1987-05-22",
+  "stadium": "Eden Park, Auckland",
+  "home": {
+   "team": "New Zealand",
+   "score": 70,
+   "scores": []
   },
-  {
-    "date": "1987-06-07",
-    "home": {
-      "team": "Australia",
-      "score": 33
-    },
-    "away": {
-      "team": "Ireland",
-      "score": 15
-    },
-    "stadium": "Concord Oval",
-    "attendance": 14356,
-    "referee": "Brian Anderson (referee)"
+  "away": {
+   "team": "Italy",
+   "score": 6,
+   "scores": []
   },
-  {
-    "date": "1987-06-08",
-    "home": {
-      "team": "England",
-      "score": 3
-    },
-    "away": {
-      "team": "Wales",
-      "score": 16
-    },
-    "stadium": "Ballymore Stadium|Ballymore, Brisbane",
-    "attendance": 15000,
-    "referee": "Ren\u00e9 Hourquet"
+  "tournament": "Rugby World Cup",
+  "round": "Pool C"
+ },
+ {
+  "date": "1987-05-23",
+  "stadium": "Concord Oval, Sydney",
+  "home": {
+   "team": "Australia",
+   "score": 19,
+   "scores": []
   },
-  {
-    "date": "1987-06-14",
-    "home": {
-      "team": "New Zealand",
-      "score": 49
-    },
-    "away": {
-      "team": "Wales",
-      "score": 6
-    },
-    "stadium": "Ballymore Stadium|Ballymore, Brisbane",
-    "attendance": 22576,
-    "referee": "Kerry Fitzgerald"
+  "away": {
+   "team": "England",
+   "score": 6,
+   "scores": []
   },
-  {
-    "date": "1987-06-18",
-    "home": {
-      "team": "Australia",
-      "score": 21
-    },
-    "away": {
-      "team": "Wales",
-      "score": 22
-    },
-    "stadium": "Rotorua International Stadium, Rotorua",
-    "attendance": 29000,
-    "referee": "Rugby Football Union"
-  }
+  "tournament": "Rugby World Cup",
+  "round": "Pool A"
+ },
+ {
+  "date": "1987-05-23",
+  "stadium": "Lancaster Park, Christchurch",
+  "home": {
+   "team": "France",
+   "score": 20,
+   "scores": []
+  },
+  "away": {
+   "team": "Scotland",
+   "score": 20,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool D"
+ },
+ {
+  "date": "1987-05-23",
+  "stadium": "Eden Park, Auckland",
+  "home": {
+   "team": "Romania",
+   "score": 21,
+   "scores": []
+  },
+  "away": {
+   "team": "Zimbabwe",
+   "score": 20,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool D"
+ },
+ {
+  "date": "1987-05-24",
+  "stadium": "Rugby Park, Hamilton",
+  "home": {
+   "team": "Argentina",
+   "score": 9,
+   "scores": []
+  },
+  "away": {
+   "team": "Fiji",
+   "score": 28,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool C"
+ },
+ {
+  "date": "1987-05-24",
+  "stadium": "Ballymore, Brisbane",
+  "home": {
+   "team": "United States",
+   "score": 21,
+   "scores": []
+  },
+  "away": {
+   "team": "Japan",
+   "score": 18,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool A"
+ },
+ {
+  "date": "1987-05-24",
+  "stadium": "Napier",
+  "home": {
+   "team": "Canada",
+   "score": 37,
+   "scores": []
+  },
+  "away": {
+   "team": "Tonga",
+   "score": 4,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool B"
+ },
+ {
+  "date": "1987-05-25",
+  "stadium": "Athletic Park, Wellington",
+  "home": {
+   "team": "Ireland",
+   "score": 6,
+   "scores": []
+  },
+  "away": {
+   "team": "Wales",
+   "score": 13,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool B"
+ },
+ {
+  "date": "1987-05-27",
+  "stadium": "Lancaster Park, Christchurch",
+  "home": {
+   "team": "New Zealand",
+   "score": 74,
+   "scores": []
+  },
+  "away": {
+   "team": "Fiji",
+   "score": 13,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool C"
+ },
+ {
+  "date": "1987-05-28",
+  "stadium": "Lancaster Park, Christchurch",
+  "home": {
+   "team": "Argentina",
+   "score": 25,
+   "scores": []
+  },
+  "away": {
+   "team": "Italy",
+   "score": 16,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool C"
+ },
+ {
+  "date": "1987-05-28",
+  "stadium": "Athletic Park, Wellington",
+  "home": {
+   "team": "France",
+   "score": 55,
+   "scores": []
+  },
+  "away": {
+   "team": "Romania",
+   "score": 12,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool D"
+ },
+ {
+  "date": "1987-05-29",
+  "stadium": "FMG Stadium, Palmerston North",
+  "home": {
+   "team": "Wales",
+   "score": 29,
+   "scores": []
+  },
+  "away": {
+   "team": "Tonga",
+   "score": 16,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool B"
+ },
+ {
+  "date": "1987-05-30",
+  "stadium": "Carisbrook, Dunedin",
+  "home": {
+   "team": "Ireland",
+   "score": 46,
+   "scores": []
+  },
+  "away": {
+   "team": "Canada",
+   "score": 19,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool B"
+ },
+ {
+  "date": "1987-05-30",
+  "stadium": "Concord Oval, Sydney",
+  "home": {
+   "team": "England",
+   "score": 60,
+   "scores": []
+  },
+  "away": {
+   "team": "Japan",
+   "score": 7,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool A"
+ },
+ {
+  "date": "1987-05-30",
+  "stadium": "Athletic Park, Wellington",
+  "home": {
+   "team": "Scotland",
+   "score": 60,
+   "scores": []
+  },
+  "away": {
+   "team": "Zimbabwe",
+   "score": 21,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool D"
+ },
+ {
+  "date": "1987-05-31",
+  "stadium": "Ballymore, Brisbane",
+  "home": {
+   "team": "Australia",
+   "score": 47,
+   "scores": []
+  },
+  "away": {
+   "team": "United States",
+   "score": 12,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool A"
+ },
+ {
+  "date": "1987-05-31",
+  "stadium": "Carisbrook, Dunedin",
+  "home": {
+   "team": "Fiji",
+   "score": 15,
+   "scores": []
+  },
+  "away": {
+   "team": "Italy",
+   "score": 18,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool C"
+ },
+ {
+  "date": "1987-06-01",
+  "stadium": "Athletic Park, Wellington",
+  "home": {
+   "team": "New Zealand",
+   "score": 46,
+   "scores": []
+  },
+  "away": {
+   "team": "Argentina",
+   "score": 15,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool C"
+ },
+ {
+  "date": "1987-06-02",
+  "stadium": "Carisbrook, Dunedin",
+  "home": {
+   "team": "Scotland",
+   "score": 55,
+   "scores": []
+  },
+  "away": {
+   "team": "Romania",
+   "score": 28,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool D"
+ },
+ {
+  "date": "1987-06-02",
+  "stadium": "Eden Park, Auckland",
+  "home": {
+   "team": "France",
+   "score": 70,
+   "scores": []
+  },
+  "away": {
+   "team": "Zimbabwe",
+   "score": 12,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool D"
+ },
+ {
+  "date": "1987-06-03",
+  "stadium": "Concord Oval, Sydney",
+  "home": {
+   "team": "Australia",
+   "score": 42,
+   "scores": []
+  },
+  "away": {
+   "team": "Japan",
+   "score": 23,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool A"
+ },
+ {
+  "date": "1987-06-03",
+  "stadium": "Invercargill",
+  "home": {
+   "team": "Wales",
+   "score": 40,
+   "scores": []
+  },
+  "away": {
+   "team": "Canada",
+   "score": 9,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool B"
+ },
+ {
+  "date": "1987-06-03",
+  "stadium": "Concord Oval, Sydney",
+  "home": {
+   "team": "England",
+   "score": 34,
+   "scores": []
+  },
+  "away": {
+   "team": "United States",
+   "score": 6,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool A"
+ },
+ {
+  "date": "1987-06-03",
+  "stadium": "Ballymore, Brisbane",
+  "home": {
+   "team": "Ireland",
+   "score": 32,
+   "scores": []
+  },
+  "away": {
+   "team": "Tonga",
+   "score": 9,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Pool B"
+ },
+ {
+  "date": "1987-06-06",
+  "home": {
+   "team": "New Zealand",
+   "score": 30
+  },
+  "away": {
+   "team": "Scotland",
+   "score": 3
+  },
+  "stadium": "Jade Stadium|Lancaster Park, Christchurch",
+  "attendance": 30000,
+  "referee": "David Burnett (referee)"
+ },
+ {
+  "date": "1987-06-07",
+  "home": {
+   "team": "Australia",
+   "score": 33
+  },
+  "away": {
+   "team": "Ireland",
+   "score": 15
+  },
+  "stadium": "Concord Oval",
+  "attendance": 14356,
+  "referee": "Brian Anderson (referee)"
+ },
+ {
+  "date": "1987-06-07",
+  "stadium": "Eden Park, Auckland",
+  "home": {
+   "team": "France",
+   "score": 31,
+   "scores": []
+  },
+  "away": {
+   "team": "Fiji",
+   "score": 16,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Quart"
+ },
+ {
+  "date": "1987-06-08",
+  "home": {
+   "team": "England",
+   "score": 3
+  },
+  "away": {
+   "team": "Wales",
+   "score": 16
+  },
+  "stadium": "Ballymore Stadium|Ballymore, Brisbane",
+  "attendance": 15000,
+  "referee": "René Hourquet"
+ },
+ {
+  "date": "1987-06-13",
+  "stadium": "Concord Oval, Sydney",
+  "home": {
+   "team": "Australia",
+   "score": 24,
+   "scores": []
+  },
+  "away": {
+   "team": "France",
+   "score": 30,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Semi"
+ },
+ {
+  "date": "1987-06-14",
+  "home": {
+   "team": "New Zealand",
+   "score": 49
+  },
+  "away": {
+   "team": "Wales",
+   "score": 6
+  },
+  "stadium": "Ballymore Stadium|Ballymore, Brisbane",
+  "attendance": 22576,
+  "referee": "Kerry Fitzgerald"
+ },
+ {
+  "date": "1987-06-18",
+  "home": {
+   "team": "Australia",
+   "score": 21
+  },
+  "away": {
+   "team": "Wales",
+   "score": 22
+  },
+  "stadium": "Rotorua International Stadium, Rotorua",
+  "attendance": 29000,
+  "referee": "Rugby Football Union"
+ },
+ {
+  "date": "1987-06-20",
+  "stadium": "Eden Park, Auckland",
+  "home": {
+   "team": "New Zealand",
+   "score": 29,
+   "scores": []
+  },
+  "away": {
+   "team": "France",
+   "score": 9,
+   "scores": []
+  },
+  "tournament": "Rugby World Cup",
+  "round": "Final"
+ }
 ]

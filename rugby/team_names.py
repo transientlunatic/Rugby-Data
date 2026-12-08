@@ -8,6 +8,9 @@ sees one spelling per club and no downstream alias tables are needed.
 ``rugby data normalise`` applies this table to existing files (and
 ``--check`` fails if any file is not canonical, which CI runs as a test).
 
+Sponsor names are never canonical (the plain club name is), so a sponsor
+change needs only a new alias line.
+
 Rename entries record *same franchise* changes:
   - Canterbury Crusaders (to 2004) -> Crusaders
   - Neath-Swansea Ospreys (2003-05) -> Ospreys
@@ -36,14 +39,17 @@ TEAM_NAME_ALIASES: Dict[str, str] = {
     'Dragons': 'Dragons RFC',
     'Benetton': 'Benetton Rugby',
     'Zebre': 'Zebre Parma',
-    'Sharks': 'Hollywoodbets Sharks',
+    'Sharks': 'Sharks',
+    'Hollywoodbets Sharks': 'Sharks',
     'Lions': 'Lions',
     '10bet Lions': 'Lions',
     'Fidelity SecureDrive Lions': 'Lions',
     'Emirates Lions': 'Lions',
-    'Stormers': 'DHL Stormers',
-    'Blue Bulls': 'Vodacom Bulls',
-    'Bulls': 'Vodacom Bulls',
+    'Stormers': 'Stormers',
+    'DHL Stormers': 'Stormers',
+    'Blue Bulls': 'Bulls',
+    'Bulls': 'Bulls',
+    'Vodacom Bulls': 'Bulls',
     'Northampton': 'Northampton Saints',
     'Newcastle Red Bulls': 'Newcastle Falcons',
     'Leicester': 'Leicester Tigers',

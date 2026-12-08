@@ -59,9 +59,35 @@ def rugbyboxes(wikitext: str):
         yield wikitext[m.start():j]
 
 
-def wiki_matches(wikitext: str):
+MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october',
+          'november', 'december']
+
+
+def add_year(box: str, season: str) -> str:
+    """Give a yearless ``| date = 17 August`` the year its month falls in for ``season`` ("2001-2002").
+
+    Seasons start in the second half of the calendar year (July onwards), so
+    July-December dates take the first year and January-June the second.
+    """
+    start, end = (int(y) for y in season.split('-'))
+
+    def sub(m):
+        text = m.group(2)
+        if re.search(r'\b\d{4}\b', text):
+            return m.group(0)
+        month = next((i for i, n in enumerate(MONTHS, 1) if n[:3] in text.lower()), None)
+        if month is None:
+            return m.group(0)
+        return f"{m.group(1)}{text.strip()} {start if month >= 7 else end}"
+
+    return re.sub(r'(\|\s*date\s*=\s*)([^\n|]*)', sub, box, count=1)
+
+
+def wiki_matches(wikitext: str, season: str = None):
     out = []
     for box in rugbyboxes(wikitext):
+        if season:
+            box = add_year(box, season)
         parsed = parse_rugbybox(box)
         if not parsed:
             continue
@@ -100,7 +126,7 @@ def main():
     text = Path(args.wikitext).read_text() if args.wikitext else fetch_wikitext(args.title)
     added, differ = [], []
     known = sorted({m[s]['team'] for m in ours for s in ('home', 'away')})
-    for w in wiki_matches(text):
+    for w in wiki_matches(text, args.season):
         for side in ('home', 'away'):        # write the spelling this file already uses
             w[side]['team'] = resolve_team(w[side]['team'], known)
         twin = next((m for m in ours if same_fixture(m, w)), None)

@@ -32,7 +32,7 @@ Note: Historical data availability varies by competition. The RFU Championship h
 
 # Internationals
 
-International results held in `json/` are partial: Six Nations, mid-year and end-of-year internationals from 2020-21 on, and Rugby World Cup 1987-2023 (the 2007 file is only about half complete). Earlier internationals have not been imported yet (see #46). The lassen.co.nz results (http://www.lassen.co.nz/pickandgo.php) were the intended source for pre-2020 results, but have not been used.
+International results held in `json/`: Six Nations, mid-year and end-of-year internationals from 2020-21 on, and Rugby World Cup 1987-2023 (the 2007 file is only about half complete). `json/historical-internationals-1871-2020.json` holds 3,214 older results (scores only, no lineups or scoring events) restored from the lassen.co.nz archive (http://www.lassen.co.nz/pickandgo.php), after being deleted by mistake in f03e8a3. It includes some tour matches against non-Test sides (e.g. Barbarians-style XVs, Jaguars, New South Wales) and overlaps no match already present in the per-competition files.
 
 # European Domestic Competitions
 

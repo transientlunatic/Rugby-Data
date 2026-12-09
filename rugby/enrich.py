@@ -3,6 +3,7 @@
 import collections
 import json
 import time
+from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Dict, List, Optional
 
@@ -86,3 +87,93 @@ def enrich_season(league: str, season: str, json_dir: Path, dry_run: bool = Fals
     if changed and not dry_run:
         path.write_text(json.dumps(matches, indent=2))
     return dict(stats)
+
+
+def _events_total(side: dict) -> Optional[int]:
+    """Points our own scoring events add up to, or None if the match has none."""
+    scores = side.get('scores') or []
+    return sum(s.get('value') or 0 for s in scores) if scores else None
+
+
+def _day(value) -> Optional[datetime]:
+    try:
+        return datetime.strptime(str(value)[:10], '%Y-%m-%d')
+    except ValueError:
+        return None
+
+
+def season_mismatches(league: str, season: str, json_dir: Path,
+                      events_cache: Optional[Dict] = None) -> List[Dict]:
+    """Matches where our file and ESPN agree on the teams but not the result.
+
+    Two kinds: ``score`` (same teams, date within a day, different score) and
+    ``date`` (same teams and score, but more than a day apart, and neither side
+    paired with anything else). Each record carries our scoring-event totals
+    (None when the match has no events), which show which score our own data
+    supports. Nothing is written.
+    """
+    from .scrapers.espn import same_team
+
+    cfg = ESPN_LEAGUES[league]
+    path = Path(json_dir) / f'{league}-{season}.json'
+    try:
+        matches = json.loads(path.read_text())
+    except (OSError, json.JSONDecodeError):
+        return []
+    if not isinstance(matches, list):
+        return []
+    events: List[dict] = []
+    for y in season_years(season, cfg['calendar_year']):
+        key = (cfg['slug'], y)
+        if events_cache is not None and key in events_cache:
+            events += events_cache[key]
+            continue
+        got = fetch_events(cfg['slug'], y)
+        time.sleep(REQUEST_PAUSE)
+        if events_cache is not None:
+            events_cache[key] = got
+        events += got
+
+    out: List[Dict] = []
+    unpaired = []                       # our matches with no ESPN event at all
+    paired_ids = set()
+    for m in matches:
+        h, a = m.get('home') or {}, m.get('away') or {}
+        if h.get('score') is None or a.get('score') is None or m.get('status') == 'void':
+            continue
+        event, why = find_event(m, events)
+        if event is not None:
+            paired_ids.add(event['id'])
+            continue
+        day = _day(m.get('date'))
+        if why == 'score_mismatch' and day:
+            window = {(day + timedelta(days=d)).strftime('%Y-%m-%d') for d in (-1, 0, 1)}
+            for e in events:
+                if e['date'] in window and same_team(h.get('team', ''), e['home']) \
+                        and same_team(a.get('team', ''), e['away']):
+                    out.append({'kind': 'score', 'league': league, 'season': season,
+                                'date': str(m['date'])[:10], 'espn_date': e['date'],
+                                'home': h['team'], 'away': a['team'],
+                                'ours': (h['score'], a['score']), 'espn': (e['home_score'], e['away_score']),
+                                'our_events': (_events_total(h), _events_total(a)),
+                                'espn_id': e['id']})
+                    paired_ids.add(e['id'])
+        elif why == 'no_event':
+            unpaired.append(m)
+    for m in unpaired:
+        h, a = m['home'], m['away']
+        day = _day(m.get('date'))
+        if not day:
+            continue
+        same = [e for e in events if e['id'] not in paired_ids
+                and same_team(h.get('team', ''), e['home']) and same_team(a.get('team', ''), e['away'])
+                and (e['home_score'], e['away_score']) == (h['score'], a['score'])]
+        if len(same) == 1:
+            e = same[0]
+            out.append({'kind': 'date', 'league': league, 'season': season,
+                        'date': str(m['date'])[:10], 'espn_date': e['date'],
+                        'home': h['team'], 'away': a['team'],
+                        'ours': (h['score'], a['score']), 'espn': (e['home_score'], e['away_score']),
+                        'our_events': (_events_total(h), _events_total(a)), 'espn_id': e['id']})
+            paired_ids.add(e['id'])
+    return out

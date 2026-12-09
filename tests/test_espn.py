@@ -111,3 +111,28 @@ class TestEnrichSeason:
         assert len(out[0]['home']['lineup']) == 23 and out[0]['lineup_source'] == 'espn'
         assert 'lineup' not in out[1]['home']                          # unplayed fixture untouched
         assert enrich.enrich_season('super-rugby', '2024-2025', tmp_path)['kept_existing'] == 1   # idempotent
+
+
+class TestScoreMismatches:
+    def _event(self, i, date, home, away, hs, as_):
+        return {'id': i, 'date': date, 'home': home, 'away': away, 'home_score': hs, 'away_score': as_}
+
+    def test_lists_score_and_date_disagreements(self, tmp_path, monkeypatch):
+        def m(date, h, a, hs, as_, scores=None):
+            home = {'team': h, 'score': hs}
+            if scores:
+                home['scores'] = scores
+            return {'date': date, 'home': home, 'away': {'team': a, 'score': as_}}
+        matches = [m('2013-03-23', 'Agen', 'Perpignan', 22, 7, [{'value': 5}, {'value': 3}]),
+                   m('2013-04-01', 'Clermont', 'Toulon', 10, 10),            # agrees
+                   m('2013-05-10', 'Pau', 'Brive', 19, 16)]                   # date differs
+        (tmp_path / 'top14-2012-2013.json').write_text(json.dumps(matches))
+        events = [self._event('1', '2013-03-23', 'Agen', 'Perpignan', 22, 17),
+                  self._event('2', '2013-04-01', 'Clermont', 'Toulon', 10, 10),
+                  self._event('3', '2013-04-21', 'Pau', 'Brive', 19, 16)]
+        monkeypatch.setattr(enrich, 'fetch_events', lambda slug, year: events if year == 2013 else [])
+        monkeypatch.setattr(enrich, 'REQUEST_PAUSE', 0)
+        got = enrich.season_mismatches('top14', '2012-2013', tmp_path)
+        assert [(r['kind'], r['home'], r['ours'], r['espn']) for r in got] == [
+            ('score', 'Agen', (22, 7), (22, 17)), ('date', 'Pau', (19, 16), (19, 16))]
+        assert got[0]['our_events'] == (8, None)

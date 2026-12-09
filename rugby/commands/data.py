@@ -15,7 +15,7 @@ from ..update import (
 from ..data_loader import find_data_dir, show_data_info
 from ..scrapers.squads import scrape_squads, get_page_title
 from ..cleanup import clean_directory
-from ..enrich import enrich_season, seasons_on_disk
+from ..enrich import enrich_season, season_mismatches, seasons_on_disk
 from ..espn_sync import sync_season
 from ..fix_dates import fix_directory
 from ..scrapers.espn import ESPN_LEAGUES
@@ -75,6 +75,36 @@ def enrich_lineups(tournaments, season, dry_run):
                 continue
             detail = ', '.join(f"{k}={v}" for k, v in sorted(stats.items()) if k != 'matches')
             click.echo(f"{league} {s}: {stats.get('matches', 0)} results; {detail or 'nothing to do'}")
+
+
+@data.command(name='score-mismatches')
+@click.option('--tournament', '-t', 'tournaments', multiple=True, required=True,
+              type=click.Choice(list(ESPN_LEAGUES.keys())), help='Competition to check (repeatable).')
+@click.option('--season', default=None, help='One season, e.g. "2012-2013". Default: every season on disk.')
+@click.option('--json', 'as_json', is_flag=True, help='Print the mismatches as JSON instead of a table.')
+def score_mismatches(tournaments, season, as_json):
+    """List matches whose score or date disagrees with ESPN.
+
+    Teams must agree (and the date, within a day, for a score mismatch). Nothing
+    is changed: these are the matches enrich-lineups skips as "score_mismatch".
+    "ev" is what our own scoring events add up to, to show which score our data
+    supports (- when the match has no events).
+    """
+    import json as _json
+    json_dir = find_data_dir()
+    cache, found = {}, []
+    for league in tournaments:
+        for s in ([season] if season else seasons_on_disk(json_dir, league)):
+            found += season_mismatches(league, s, json_dir, cache)
+    if as_json:
+        click.echo(_json.dumps(found, indent=2))
+        return
+    fmt = lambda t: '-'.join('?' if x is None else str(x) for x in t) if t and any(x is not None for x in t) else '-'
+    for r in found:
+        when = r['date'] if r['kind'] == 'score' and r['date'] == r['espn_date'] else f"{r['date']} (ESPN {r['espn_date']})"
+        click.echo(f"{r['league']} {r['season']} [{r['kind']}] {when}: {r['home']} v {r['away']}: "
+                   f"ours {fmt(r['ours'])}, ESPN {fmt(r['espn'])}, ev {fmt(r['our_events'])}")
+    click.echo(f"{len(found)} mismatch(es).")
 
 
 @data.command(name='enrich-events')

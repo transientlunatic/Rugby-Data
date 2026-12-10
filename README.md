@@ -166,6 +166,11 @@ Placeholder results (0-0 with no scorers or lineups, i.e. cancelled or never
 played) get `null` scores and `"status": "void"`, so they are not read as
 results.
 
+Void fixtures that were settled by a league award (postponed Pro14 games in
+2019-20 and 2020-21) also carry `"awarded_points": {"home": h, "away": a}` and a
+`note`, so a table can credit the match points without any score entering a
+model.
+
 The scheduled update also refreshes the *previous* season while it still has
 finished matches with no result, so results that arrive after the season rolls
 over are picked up.

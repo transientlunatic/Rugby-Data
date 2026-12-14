@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:38:13.244146+00:00",
+  "generated_at": "2026-12-14T23:36:35.839199+00:00",
   "checkpoint": "weekly-model",
   "trace_diagnostics": {
     "inference_method": "vi",
@@ -14,21 +14,21 @@
     ],
     "note": "Rhat/ESS/divergences don't apply to a single VI approximation. See tests/test_statistical_calibration.py (SBC / P-P tests) for the applicable calibration check on VI posteriors."
   },
-  "n_observations_available": 580304,
+  "n_observations_available": 581086,
   "posterior_predictive_calibration": {
     "skipped": true,
     "reason": "no overlapping players/team-seasons between checkpoint and data_dir"
   },
   "match_outcome_calibration": {
-    "n": 193,
-    "outcome_accuracy": 0.689119170984456,
-    "mean_home_error": -2.077378238341968,
-    "mean_away_error": -1.1479999999999997,
-    "mae_home": 9.90417616580311,
-    "mae_away": 8.742404145077723,
-    "mae_margin": 13.314601036269426,
-    "home_ci_coverage": 0.9689119170984456,
-    "away_ci_coverage": 0.9585492227979274,
-    "brier_score": 0.14169319447487108
+    "n": 210,
+    "outcome_accuracy": 0.680952380952381,
+    "mean_home_error": -2.061542857142857,
+    "mean_away_error": -0.8641904761904756,
+    "mae_home": 10.025447619047624,
+    "mae_away": 8.65899047619048,
+    "mae_margin": 13.290933333333331,
+    "home_ci_coverage": 0.9714285714285714,
+    "away_ci_coverage": 0.9619047619047619,
+    "brier_score": 0.14417920223191188
   }
 }

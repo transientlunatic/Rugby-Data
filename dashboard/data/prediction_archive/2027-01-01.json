@@ -49,5 +49,56 @@
     "actual_result": null,
     "result_updated_at": null,
     "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-14T09:57:53_gloucester-rugby-vs-bristol-bears_2027-01-01",
+    "prediction_metadata": {
+      "timestamp": "2026-12-14T09:57:53.975562+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "premiership_2027-01-01_Gloucester Rugby-vs-Bristol Bears",
+      "competition": "premiership",
+      "season": "2026-2027",
+      "date": "2027-01-01T19:45:00+00:00",
+      "home_team": "Gloucester Rugby",
+      "away_team": "Bristol Bears",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Gloucester Rugby",
+        "mean": 36.032,
+        "std": 17.14756472505644,
+        "median": 33.0,
+        "ci_lower": 13.0,
+        "ci_upper": 67.04999999999995
+      },
+      "away": {
+        "team": "Bristol Bears",
+        "mean": 25.054,
+        "std": 13.973943036952742,
+        "median": 23.0,
+        "ci_lower": 7.0,
+        "ci_upper": 50.049999999999955
+      },
+      "home_win_prob": 0.6180614800323962,
+      "away_win_prob": 0.35793851996760373,
+      "draw_prob": 0.024,
+      "predicted_margin": 10.978,
+      "margin_std": 22.64467964003907,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
   }
 ]

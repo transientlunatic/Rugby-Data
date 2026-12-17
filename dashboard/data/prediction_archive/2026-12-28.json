@@ -100,5 +100,56 @@
     "actual_result": null,
     "result_updated_at": null,
     "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-17T18:20:40_harlequins-vs-northampton-saints_2026-12-28",
+    "prediction_metadata": {
+      "timestamp": "2026-12-17T18:20:40.153919+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "premiership_2026-12-28_Harlequins-vs-Northampton Saints",
+      "competition": "premiership",
+      "season": "2026-2027",
+      "date": "2026-12-28T17:00:00+00:00",
+      "home_team": "Harlequins",
+      "away_team": "Northampton Saints",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Harlequins",
+        "mean": 32.738,
+        "std": 16.135220977724476,
+        "median": 31.0,
+        "ci_lower": 10.0,
+        "ci_upper": 62.049999999999955
+      },
+      "away": {
+        "team": "Northampton Saints",
+        "mean": 27.636,
+        "std": 13.996553290006794,
+        "median": 26.0,
+        "ci_lower": 7.0,
+        "ci_upper": 54.049999999999955
+      },
+      "home_win_prob": 0.5497439404722541,
+      "away_win_prob": 0.4262560595277459,
+      "draw_prob": 0.024,
+      "predicted_margin": 5.102,
+      "margin_std": 20.974641737107216,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
   }
 ]

@@ -355,5 +355,107 @@
     "actual_result": null,
     "result_updated_at": null,
     "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-17T18:20:38_bristol-bears-vs-harlequins_2026-12-20",
+    "prediction_metadata": {
+      "timestamp": "2026-12-17T18:20:38.592384+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "premiership_2026-12-20_Bristol Bears-vs-Harlequins",
+      "competition": "premiership",
+      "season": "2026-2027",
+      "date": "2026-12-20T15:00:00+00:00",
+      "home_team": "Bristol Bears",
+      "away_team": "Harlequins",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Bristol Bears",
+        "mean": 31.176,
+        "std": 16.23111283923564,
+        "median": 29.0,
+        "ci_lower": 7.0,
+        "ci_upper": 59.149999999999864
+      },
+      "away": {
+        "team": "Harlequins",
+        "mean": 25.816,
+        "std": 13.663313800099887,
+        "median": 24.0,
+        "ci_lower": 7.0,
+        "ci_upper": 51.049999999999955
+      },
+      "home_win_prob": 0.566303766030189,
+      "away_win_prob": 0.41369623396981103,
+      "draw_prob": 0.02,
+      "predicted_margin": 5.36,
+      "margin_std": 21.218539063752715,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-17T18:20:38_bordeaux-begles-vs-pau_2026-12-20",
+    "prediction_metadata": {
+      "timestamp": "2026-12-17T18:20:38.671775+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "top14_2026-12-20_Bordeaux-Begles-vs-Pau",
+      "competition": "top14",
+      "season": "2026-2027",
+      "date": "2026-12-20T20:05:00+00:00",
+      "home_team": "Bordeaux-Begles",
+      "away_team": "Pau",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Bordeaux-Begles",
+        "mean": 34.458,
+        "std": 16.67873604323781,
+        "median": 32.0,
+        "ci_lower": 10.0,
+        "ci_upper": 62.049999999999955
+      },
+      "away": {
+        "team": "Pau",
+        "mean": 21.862,
+        "std": 12.741544490366936,
+        "median": 20.0,
+        "ci_lower": 5.0,
+        "ci_upper": 46.0
+      },
+      "home_win_prob": 0.6494190846868266,
+      "away_win_prob": 0.32858091531317335,
+      "draw_prob": 0.022,
+      "predicted_margin": 12.596,
+      "margin_std": 21.728432617195377,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
   }
 ]

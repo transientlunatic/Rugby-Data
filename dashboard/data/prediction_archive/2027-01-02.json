@@ -253,5 +253,158 @@
     "actual_result": null,
     "result_updated_at": null,
     "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-17T18:20:40_la-rochelle-vs-pau_2027-01-02",
+    "prediction_metadata": {
+      "timestamp": "2026-12-17T18:20:40.314181+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "top14_2027-01-02_La Rochelle-vs-Pau",
+      "competition": "top14",
+      "season": "2026-2027",
+      "date": "2027-01-02T13:30:00+00:00",
+      "home_team": "La Rochelle",
+      "away_team": "Pau",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "La Rochelle",
+        "mean": 30.02,
+        "std": 14.704543515526076,
+        "median": 29.0,
+        "ci_lower": 7.950000000000003,
+        "ci_upper": 56.049999999999955
+      },
+      "away": {
+        "team": "Pau",
+        "mean": 19.364,
+        "std": 11.129038772508613,
+        "median": 18.0,
+        "ci_lower": 3.0,
+        "ci_upper": 39.0
+      },
+      "home_win_prob": 0.6545497358208829,
+      "away_win_prob": 0.32745026417911705,
+      "draw_prob": 0.018,
+      "predicted_margin": 10.656,
+      "margin_std": 17.996712588692414,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-17T18:20:40_sharks-vs-lions_2027-01-02",
+    "prediction_metadata": {
+      "timestamp": "2026-12-17T18:20:40.394266+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "celtic_2027-01-02_Sharks-vs-Lions",
+      "competition": "celtic",
+      "season": "2026-2027",
+      "date": "2027-01-02T15:00:00+00:00",
+      "home_team": "Sharks",
+      "away_team": "Lions",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Sharks",
+        "mean": 35.414,
+        "std": 17.42488461941714,
+        "median": 34.0,
+        "ci_lower": 10.0,
+        "ci_upper": 68.04999999999995
+      },
+      "away": {
+        "team": "Lions",
+        "mean": 18.648,
+        "std": 11.739510040883308,
+        "median": 17.0,
+        "ci_lower": 0.0,
+        "ci_upper": 40.0
+      },
+      "home_win_prob": 0.7198650981272899,
+      "away_win_prob": 0.26013490187271004,
+      "draw_prob": 0.02,
+      "predicted_margin": 16.766,
+      "margin_std": 20.192752264116944,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-17T18:20:40_zebre-parma-vs-glasgow-warriors_2027-01-02",
+    "prediction_metadata": {
+      "timestamp": "2026-12-17T18:20:40.473542+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "celtic_2027-01-02_Zebre Parma-vs-Glasgow Warriors",
+      "competition": "celtic",
+      "season": "2026-2027",
+      "date": "2027-01-02T15:00:00+00:00",
+      "home_team": "Zebre Parma",
+      "away_team": "Glasgow Warriors",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Zebre Parma",
+        "mean": 17.26,
+        "std": 10.715428129570933,
+        "median": 15.0,
+        "ci_lower": 3.0,
+        "ci_upper": 38.0
+      },
+      "away": {
+        "team": "Glasgow Warriors",
+        "mean": 34.994,
+        "std": 17.181093213180585,
+        "median": 32.5,
+        "ci_lower": 12.0,
+        "ci_upper": 64.04999999999995
+      },
+      "home_win_prob": 0.25834939855057354,
+      "away_win_prob": 0.7216506014494264,
+      "draw_prob": 0.02,
+      "predicted_margin": -17.734,
+      "margin_std": 20.333500534831675,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
   }
 ]

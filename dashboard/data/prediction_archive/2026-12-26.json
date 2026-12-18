@@ -814,5 +814,209 @@
     "actual_result": null,
     "result_updated_at": null,
     "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-18T21:47:30_dragons-rfc-vs-cardiff-rugby_2026-12-26",
+    "prediction_metadata": {
+      "timestamp": "2026-12-18T21:47:30.664819+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "celtic_2026-12-26_Dragons RFC-vs-Cardiff Rugby",
+      "competition": "celtic",
+      "season": "2026-2027",
+      "date": "2026-12-26T15:00:00+00:00",
+      "home_team": "Dragons RFC",
+      "away_team": "Cardiff Rugby",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Dragons RFC",
+        "mean": 26.138,
+        "std": 14.464126520464344,
+        "median": 24.0,
+        "ci_lower": 7.0,
+        "ci_upper": 53.0
+      },
+      "away": {
+        "team": "Cardiff Rugby",
+        "mean": 28.56,
+        "std": 14.491873584875078,
+        "median": 27.0,
+        "ci_lower": 7.0,
+        "ci_upper": 53.09999999999991
+      },
+      "home_win_prob": 0.44043543140590785,
+      "away_win_prob": 0.5335645685940922,
+      "draw_prob": 0.026,
+      "predicted_margin": -2.422,
+      "margin_std": 20.52451987258167,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-18T21:47:30_bristol-bears-vs-newcastle-falcons_2026-12-26",
+    "prediction_metadata": {
+      "timestamp": "2026-12-18T21:47:30.759300+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "premiership_2026-12-26_Bristol Bears-vs-Newcastle Falcons",
+      "competition": "premiership",
+      "season": "2026-2027",
+      "date": "2026-12-26T15:05:00+00:00",
+      "home_team": "Bristol Bears",
+      "away_team": "Newcastle Falcons",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Bristol Bears",
+        "mean": 41.47,
+        "std": 18.44150481929281,
+        "median": 39.5,
+        "ci_lower": 14.0,
+        "ci_upper": 76.0
+      },
+      "away": {
+        "team": "Newcastle Falcons",
+        "mean": 22.356,
+        "std": 12.837182868526881,
+        "median": 21.0,
+        "ci_lower": 4.900000000000006,
+        "ci_upper": 46.0
+      },
+      "home_win_prob": 0.7054952574050293,
+      "away_win_prob": 0.2645047425949707,
+      "draw_prob": 0.03,
+      "predicted_margin": 19.114,
+      "margin_std": 23.274986659502083,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-18T21:47:30_ospreys-vs-scarlets_2026-12-26",
+    "prediction_metadata": {
+      "timestamp": "2026-12-18T21:47:30.848632+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "celtic_2026-12-26_Ospreys-vs-Scarlets",
+      "competition": "celtic",
+      "season": "2026-2027",
+      "date": "2026-12-26T17:30:00+00:00",
+      "home_team": "Ospreys",
+      "away_team": "Scarlets",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Ospreys",
+        "mean": 36.562,
+        "std": 16.935352254972436,
+        "median": 35.0,
+        "ci_lower": 12.0,
+        "ci_upper": 67.0
+      },
+      "away": {
+        "team": "Scarlets",
+        "mean": 26.824,
+        "std": 13.985171575636818,
+        "median": 26.0,
+        "ci_lower": 7.0,
+        "ci_upper": 53.0
+      },
+      "home_win_prob": 0.6089209622672315,
+      "away_win_prob": 0.3670790377327685,
+      "draw_prob": 0.024,
+      "predicted_margin": 9.738,
+      "margin_std": 22.46493614502387,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-18T21:47:30_sale-sharks-vs-gloucester-rugby_2026-12-26",
+    "prediction_metadata": {
+      "timestamp": "2026-12-18T21:47:30.937820+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "premiership_2026-12-26_Sale Sharks-vs-Gloucester Rugby",
+      "competition": "premiership",
+      "season": "2026-2027",
+      "date": "2026-12-26T17:30:00+00:00",
+      "home_team": "Sale Sharks",
+      "away_team": "Gloucester Rugby",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Sale Sharks",
+        "mean": 27.116,
+        "std": 13.865155751018449,
+        "median": 26.0,
+        "ci_lower": 7.0,
+        "ci_upper": 52.049999999999955
+      },
+      "away": {
+        "team": "Gloucester Rugby",
+        "mean": 28.362,
+        "std": 14.538602271195124,
+        "median": 26.0,
+        "ci_lower": 9.950000000000003,
+        "ci_upper": 57.0
+      },
+      "home_win_prob": 0.46913516616606615,
+      "away_win_prob": 0.5048648338339339,
+      "draw_prob": 0.026,
+      "predicted_margin": -1.246,
+      "margin_std": 19.21825913031667,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
   }
 ]

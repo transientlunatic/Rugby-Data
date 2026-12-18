@@ -72,6 +72,11 @@ TEAM_NAME_ALIASES: Dict[str, str] = {
     'Neath-Swansea Ospreys': 'Ospreys',
     'Free State Cheetahs': 'Cheetahs',
     'Toyota Cheetahs': 'Cheetahs',
+    # Spanish / Italian Challenge Cup sides (2008-12): sponsor and short forms
+    'Dulciora': 'El Salvador',
+    'Cetransa El Salvador': 'El Salvador',
+    'Oly Mad': 'Olympus Rugby',
+    'Crociati Rugby': 'Parma',
 }
 
 # A JSON string value following a "team" key, in compact or indented files.

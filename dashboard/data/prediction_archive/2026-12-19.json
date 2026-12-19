@@ -5098,5 +5098,209 @@
     "actual_result": null,
     "result_updated_at": null,
     "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-19T16:37:49_leinster-rugby-vs-glasgow-warriors_2026-12-19",
+    "prediction_metadata": {
+      "timestamp": "2026-12-19T16:37:49.318995+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "celtic_2026-12-19_Leinster Rugby-vs-Glasgow Warriors",
+      "competition": "celtic",
+      "season": "2026-2027",
+      "date": "2026-12-19T17:30:00+00:00",
+      "home_team": "Leinster Rugby",
+      "away_team": "Glasgow Warriors",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Leinster Rugby",
+        "mean": 29.364,
+        "std": 15.239668762804525,
+        "median": 27.0,
+        "ci_lower": 7.0,
+        "ci_upper": 57.049999999999955
+      },
+      "away": {
+        "team": "Glasgow Warriors",
+        "mean": 19.568,
+        "std": 11.808191055364915,
+        "median": 19.0,
+        "ci_lower": 3.0,
+        "ci_upper": 43.0
+      },
+      "home_win_prob": 0.6335020684033938,
+      "away_win_prob": 0.34249793159660613,
+      "draw_prob": 0.024,
+      "predicted_margin": 9.796,
+      "margin_std": 19.312234049948753,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-19T16:37:49_northampton-saints-vs-exeter-chiefs_2026-12-19",
+    "prediction_metadata": {
+      "timestamp": "2026-12-19T16:37:49.389792+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "premiership_2026-12-19_Northampton Saints-vs-Exeter Chiefs",
+      "competition": "premiership",
+      "season": "2026-2027",
+      "date": "2026-12-19T17:30:00+00:00",
+      "home_team": "Northampton Saints",
+      "away_team": "Exeter Chiefs",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Northampton Saints",
+        "mean": 33.514,
+        "std": 16.43611280078109,
+        "median": 33.0,
+        "ci_lower": 7.0,
+        "ci_upper": 63.049999999999955
+      },
+      "away": {
+        "team": "Exeter Chiefs",
+        "mean": 27.304,
+        "std": 14.879098897446713,
+        "median": 26.0,
+        "ci_lower": 7.0,
+        "ci_upper": 52.049999999999955
+      },
+      "home_win_prob": 0.5701702294464923,
+      "away_win_prob": 0.40582977055350766,
+      "draw_prob": 0.024,
+      "predicted_margin": 6.21,
+      "margin_std": 21.456325407674075,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-19T16:37:49_connacht-rugby-vs-edinburgh-rugby_2026-12-19",
+    "prediction_metadata": {
+      "timestamp": "2026-12-19T16:37:49.459410+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "celtic_2026-12-19_Connacht Rugby-vs-Edinburgh Rugby",
+      "competition": "celtic",
+      "season": "2026-2027",
+      "date": "2026-12-19T19:45:00+00:00",
+      "home_team": "Connacht Rugby",
+      "away_team": "Edinburgh Rugby",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Connacht Rugby",
+        "mean": 29.626,
+        "std": 15.648454364569044,
+        "median": 27.0,
+        "ci_lower": 7.0,
+        "ci_upper": 60.0
+      },
+      "away": {
+        "team": "Edinburgh Rugby",
+        "mean": 22.516,
+        "std": 12.488784728707595,
+        "median": 21.0,
+        "ci_lower": 4.900000000000006,
+        "ci_upper": 45.0
+      },
+      "home_win_prob": 0.5701702294464923,
+      "away_win_prob": 0.40582977055350766,
+      "draw_prob": 0.024,
+      "predicted_margin": 7.11,
+      "margin_std": 19.887631834886726,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-19T16:37:49_stade-francais-vs-toulouse_2026-12-19",
+    "prediction_metadata": {
+      "timestamp": "2026-12-19T16:37:49.529917+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "top14_2026-12-19_Stade Francais-vs-Toulouse",
+      "competition": "top14",
+      "season": "2026-2027",
+      "date": "2026-12-19T20:00:00+00:00",
+      "home_team": "Stade Francais",
+      "away_team": "Toulouse",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Stade Francais",
+        "mean": 26.012,
+        "std": 13.16403646303063,
+        "median": 24.5,
+        "ci_lower": 7.0,
+        "ci_upper": 50.0
+      },
+      "away": {
+        "team": "Toulouse",
+        "mean": 25.578,
+        "std": 12.942793979662968,
+        "median": 24.0,
+        "ci_lower": 7.0,
+        "ci_upper": 47.0
+      },
+      "home_win_prob": 0.49542892700579366,
+      "away_win_prob": 0.4825710729942063,
+      "draw_prob": 0.022,
+      "predicted_margin": 0.434,
+      "margin_std": 18.613265269694086,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
   }
 ]

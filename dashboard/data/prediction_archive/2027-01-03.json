@@ -1,0 +1,155 @@
+[
+  {
+    "prediction_id": "2026-12-19T16:37:52_stormers-vs-bulls_2027-01-03",
+    "prediction_metadata": {
+      "timestamp": "2026-12-19T16:37:52.144242+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "celtic_2027-01-03_Stormers-vs-Bulls",
+      "competition": "celtic",
+      "season": "2026-2027",
+      "date": "2027-01-03T14:00:00+00:00",
+      "home_team": "Stormers",
+      "away_team": "Bulls",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Stormers",
+        "mean": 31.658,
+        "std": 17.270930374476066,
+        "median": 31.0,
+        "ci_lower": 7.0,
+        "ci_upper": 64.0
+      },
+      "away": {
+        "team": "Bulls",
+        "mean": 23.96,
+        "std": 13.721457648515335,
+        "median": 22.0,
+        "ci_lower": 5.0,
+        "ci_upper": 51.049999999999955
+      },
+      "home_win_prob": 0.5931166348863448,
+      "away_win_prob": 0.3888833651136552,
+      "draw_prob": 0.018,
+      "predicted_margin": 7.698,
+      "margin_std": 21.625142681610217,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-19T16:37:52_northampton-saints-vs-sale-sharks_2027-01-03",
+    "prediction_metadata": {
+      "timestamp": "2026-12-19T16:37:52.210089+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "premiership_2027-01-03_Northampton Saints-vs-Sale Sharks",
+      "competition": "premiership",
+      "season": "2026-2027",
+      "date": "2027-01-03T15:00:00+00:00",
+      "home_team": "Northampton Saints",
+      "away_team": "Sale Sharks",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Northampton Saints",
+        "mean": 34.302,
+        "std": 17.282904732712034,
+        "median": 33.0,
+        "ci_lower": 10.0,
+        "ci_upper": 62.09999999999991
+      },
+      "away": {
+        "team": "Sale Sharks",
+        "mean": 21.202,
+        "std": 12.78675861975974,
+        "median": 20.0,
+        "ci_lower": 3.0,
+        "ci_upper": 46.0
+      },
+      "home_win_prob": 0.6622314259104116,
+      "away_win_prob": 0.31576857408958836,
+      "draw_prob": 0.022,
+      "predicted_margin": 13.1,
+      "margin_std": 21.262596266683897,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-19T16:37:52_toulon-vs-montpellier_2027-01-03",
+    "prediction_metadata": {
+      "timestamp": "2026-12-19T16:37:52.275115+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "top14_2027-01-03_Toulon-vs-Montpellier",
+      "competition": "top14",
+      "season": "2026-2027",
+      "date": "2027-01-03T20:05:00+00:00",
+      "home_team": "Toulon",
+      "away_team": "Montpellier",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Toulon",
+        "mean": 24.792,
+        "std": 13.895061568773274,
+        "median": 23.0,
+        "ci_lower": 7.0,
+        "ci_upper": 51.0
+      },
+      "away": {
+        "team": "Montpellier",
+        "mean": 23.48,
+        "std": 12.87608636193467,
+        "median": 22.0,
+        "ci_lower": 5.0,
+        "ci_upper": 46.09999999999991
+      },
+      "home_win_prob": 0.5068647709856265,
+      "away_win_prob": 0.47113522901437344,
+      "draw_prob": 0.022,
+      "predicted_margin": 1.312,
+      "margin_std": 19.062808187672665,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  }
+]

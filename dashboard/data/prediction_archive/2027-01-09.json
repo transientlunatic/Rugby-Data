@@ -1,0 +1,53 @@
+[
+  {
+    "prediction_id": "2026-12-21T00:48:29_sharks-vs-castres_2027-01-09",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:29.457412+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2027-01-09_Sharks-vs-Castres",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2027-01-09T13:00:00+00:00",
+      "home_team": "Sharks",
+      "away_team": "Castres",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Sharks",
+        "mean": 33.506,
+        "std": 16.210921133606195,
+        "median": 32.0,
+        "ci_lower": 10.0,
+        "ci_upper": 63.149999999999864
+      },
+      "away": {
+        "team": "Castres",
+        "mean": 16.348,
+        "std": 11.099319618787451,
+        "median": 14.5,
+        "ci_lower": 0.0,
+        "ci_upper": 36.0
+      },
+      "home_win_prob": 0.730680500246475,
+      "away_win_prob": 0.25131949975352497,
+      "draw_prob": 0.018,
+      "predicted_margin": 17.158,
+      "margin_std": 19.9165518099896,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  }
+]

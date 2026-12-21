@@ -304,5 +304,566 @@
     "actual_result": null,
     "result_updated_at": null,
     "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-21T00:48:28_agen-vs-nevers_2027-01-08",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:28.634348+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "pro-d2_2027-01-08_Agen-vs-Nevers",
+      "competition": "pro-d2",
+      "season": "2026-2027",
+      "date": "2027-01-08T18:30:00+00:00",
+      "home_team": "Agen",
+      "away_team": "Nevers",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Agen",
+        "mean": 44.516,
+        "std": 19.57472206699242,
+        "median": 42.0,
+        "ci_lower": 19.0,
+        "ci_upper": 83.0
+      },
+      "away": {
+        "team": "Nevers",
+        "mean": 20.064,
+        "std": 11.09702230330281,
+        "median": 19.0,
+        "ci_lower": 3.0,
+        "ci_upper": 39.0
+      },
+      "home_win_prob": 0.79837283200286,
+      "away_win_prob": 0.19362716799713997,
+      "draw_prob": 0.008,
+      "predicted_margin": 24.452,
+      "margin_std": 22.605125436502227,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-21T00:48:28_provence-vs-valence-romans_2027-01-08",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:28.713133+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "pro-d2_2027-01-08_Provence-vs-Valence-Romans",
+      "competition": "pro-d2",
+      "season": "2026-2027",
+      "date": "2027-01-08T18:30:00+00:00",
+      "home_team": "Provence",
+      "away_team": "Valence-Romans",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Provence",
+        "mean": 33.71,
+        "std": 15.144698742464309,
+        "median": 32.0,
+        "ci_lower": 12.0,
+        "ci_upper": 62.0
+      },
+      "away": {
+        "team": "Valence-Romans",
+        "mean": 18.112,
+        "std": 10.733287287685911,
+        "median": 17.0,
+        "ci_lower": 3.0,
+        "ci_upper": 38.0
+      },
+      "home_win_prob": 0.7343545850479982,
+      "away_win_prob": 0.24364541495200176,
+      "draw_prob": 0.022,
+      "predicted_margin": 15.598,
+      "margin_std": 18.214510589088032,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-21T00:48:28_soyaux-angouleme-vs-oyonnax_2027-01-08",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:28.787941+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "pro-d2_2027-01-08_Soyaux Angouleme-vs-Oyonnax",
+      "competition": "pro-d2",
+      "season": "2026-2027",
+      "date": "2027-01-08T18:30:00+00:00",
+      "home_team": "Soyaux Angouleme",
+      "away_team": "Oyonnax",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Soyaux Angouleme",
+        "mean": 32.722,
+        "std": 14.93896636317252,
+        "median": 31.0,
+        "ci_lower": 10.0,
+        "ci_upper": 58.0
+      },
+      "away": {
+        "team": "Oyonnax",
+        "mean": 26.622,
+        "std": 13.75714781486337,
+        "median": 26.0,
+        "ci_lower": 6.0,
+        "ci_upper": 51.049999999999955
+      },
+      "home_win_prob": 0.5861628917004849,
+      "away_win_prob": 0.3878371082995151,
+      "draw_prob": 0.026,
+      "predicted_margin": 6.1,
+      "margin_std": 20.68907924485766,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-21T00:48:28_biarritz-vs-aurillac_2027-01-08",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:28.863059+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "pro-d2_2027-01-08_Biarritz-vs-Aurillac",
+      "competition": "pro-d2",
+      "season": "2026-2027",
+      "date": "2027-01-08T18:30:00+00:00",
+      "home_team": "Biarritz",
+      "away_team": "Aurillac",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Biarritz",
+        "mean": 37.92,
+        "std": 16.54695138084354,
+        "median": 36.0,
+        "ci_lower": 12.0,
+        "ci_upper": 67.0
+      },
+      "away": {
+        "team": "Aurillac",
+        "mean": 28.374,
+        "std": 13.452067647763297,
+        "median": 28.0,
+        "ci_lower": 7.0,
+        "ci_upper": 53.0
+      },
+      "home_win_prob": 0.6176643175353997,
+      "away_win_prob": 0.36833568246460024,
+      "draw_prob": 0.014,
+      "predicted_margin": 9.546,
+      "margin_std": 21.36763636905121,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-21T00:48:28_colomiers-vs-brive_2027-01-08",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:28.936708+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "pro-d2_2027-01-08_Colomiers-vs-Brive",
+      "competition": "pro-d2",
+      "season": "2026-2027",
+      "date": "2027-01-08T18:30:00+00:00",
+      "home_team": "Colomiers",
+      "away_team": "Brive",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Colomiers",
+        "mean": 33.522,
+        "std": 15.695525349602033,
+        "median": 32.0,
+        "ci_lower": 10.0,
+        "ci_upper": 61.0
+      },
+      "away": {
+        "team": "Brive",
+        "mean": 19.698,
+        "std": 11.011757171314668,
+        "median": 18.0,
+        "ci_lower": 5.0,
+        "ci_upper": 40.0
+      },
+      "home_win_prob": 0.6919039008836256,
+      "away_win_prob": 0.28409609911637435,
+      "draw_prob": 0.024,
+      "predicted_margin": 13.824,
+      "margin_std": 19.034626972966926,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-21T00:48:29_grenoble-vs-beziers_2027-01-08",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:29.010197+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "pro-d2_2027-01-08_Grenoble-vs-Beziers",
+      "competition": "pro-d2",
+      "season": "2026-2027",
+      "date": "2027-01-08T18:30:00+00:00",
+      "home_team": "Grenoble",
+      "away_team": "Beziers",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Grenoble",
+        "mean": 34.502,
+        "std": 15.911693687348308,
+        "median": 33.0,
+        "ci_lower": 11.0,
+        "ci_upper": 63.049999999999955
+      },
+      "away": {
+        "team": "Beziers",
+        "mean": 20.29,
+        "std": 10.993720935152028,
+        "median": 19.5,
+        "ci_lower": 5.0,
+        "ci_upper": 39.049999999999955
+      },
+      "home_win_prob": 0.6973941929784769,
+      "away_win_prob": 0.28660580702152305,
+      "draw_prob": 0.016,
+      "predicted_margin": 14.212,
+      "margin_std": 18.84895371101537,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-21T00:48:29_narbonne-vs-montauban_2027-01-08",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:29.083589+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "pro-d2_2027-01-08_Narbonne-vs-Montauban",
+      "competition": "pro-d2",
+      "season": "2026-2027",
+      "date": "2027-01-08T18:30:00+00:00",
+      "home_team": "Narbonne",
+      "away_team": "Montauban",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Narbonne",
+        "mean": 52.114,
+        "std": 20.15810020810493,
+        "median": 51.0,
+        "ci_lower": 22.0,
+        "ci_upper": 87.0
+      },
+      "away": {
+        "team": "Montauban",
+        "mean": 26.622,
+        "std": 13.014265864811584,
+        "median": 25.0,
+        "ci_lower": 9.0,
+        "ci_upper": 50.0
+      },
+      "home_win_prob": 0.7724639266819487,
+      "away_win_prob": 0.21153607331805124,
+      "draw_prob": 0.016,
+      "predicted_margin": 25.492,
+      "margin_std": 24.297282481792074,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-21T00:48:29_nissa-rugby-vs-dax_2027-01-08",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:29.155442+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "pro-d2_2027-01-08_Nissa Rugby-vs-Dax",
+      "competition": "pro-d2",
+      "season": "2026-2027",
+      "date": "2027-01-08T18:30:00+00:00",
+      "home_team": "Nissa Rugby",
+      "away_team": "Dax",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Nissa Rugby",
+        "mean": 40.418,
+        "std": 17.301539700269455,
+        "median": 39.0,
+        "ci_lower": 14.0,
+        "ci_upper": 72.04999999999995
+      },
+      "away": {
+        "team": "Dax",
+        "mean": 25.656,
+        "std": 13.266411119816842,
+        "median": 24.0,
+        "ci_lower": 6.0,
+        "ci_upper": 48.049999999999955
+      },
+      "home_win_prob": 0.6785948814254142,
+      "away_win_prob": 0.29940511857458574,
+      "draw_prob": 0.022,
+      "predicted_margin": 14.762,
+      "margin_std": 21.528524241108588,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-21T00:48:29_dragons-rfc-vs-bayonne_2027-01-08",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:29.226800+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2027-01-08_Dragons RFC-vs-Bayonne",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2027-01-08T20:00:00+00:00",
+      "home_team": "Dragons RFC",
+      "away_team": "Bayonne",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Dragons RFC",
+        "mean": 29.31,
+        "std": 15.207034556415001,
+        "median": 28.0,
+        "ci_lower": 7.0,
+        "ci_upper": 58.049999999999955
+      },
+      "away": {
+        "team": "Bayonne",
+        "mean": 21.504,
+        "std": 12.290402108962912,
+        "median": 21.0,
+        "ci_lower": 3.0,
+        "ci_upper": 44.049999999999955
+      },
+      "home_win_prob": 0.592648563874701,
+      "away_win_prob": 0.373351436125299,
+      "draw_prob": 0.034,
+      "predicted_margin": 7.806,
+      "margin_std": 19.23716101715635,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-21T00:48:29_newcastle-falcons-vs-benetton-rugby_2027-01-08",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:29.303895+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2027-01-08_Newcastle Falcons-vs-Benetton Rugby",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2027-01-08T20:00:00+00:00",
+      "home_team": "Newcastle Falcons",
+      "away_team": "Benetton Rugby",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Newcastle Falcons",
+        "mean": 31.326,
+        "std": 15.879789797097441,
+        "median": 29.0,
+        "ci_lower": 7.950000000000003,
+        "ci_upper": 60.049999999999955
+      },
+      "away": {
+        "team": "Benetton Rugby",
+        "mean": 26.568,
+        "std": 13.586808896867579,
+        "median": 25.0,
+        "ci_lower": 6.950000000000003,
+        "ci_upper": 49.0
+      },
+      "home_win_prob": 0.5402286263353543,
+      "away_win_prob": 0.4297713736646457,
+      "draw_prob": 0.03,
+      "predicted_margin": 4.758,
+      "margin_std": 19.91621038249998,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-21T00:48:29_glasgow-warriors-vs-leicester-tigers_2027-01-08",
+    "prediction_metadata": {
+      "timestamp": "2026-12-21T00:48:29.380418+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-champions_2027-01-08_Glasgow Warriors-vs-Leicester Tigers",
+      "competition": "euro-champions",
+      "season": "2026-2027",
+      "date": "2027-01-08T20:00:00+00:00",
+      "home_team": "Glasgow Warriors",
+      "away_team": "Leicester Tigers",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Glasgow Warriors",
+        "mean": 36.878,
+        "std": 17.189622334420264,
+        "median": 35.0,
+        "ci_lower": 12.0,
+        "ci_upper": 65.04999999999995
+      },
+      "away": {
+        "team": "Leicester Tigers",
+        "mean": 19.464,
+        "std": 11.066557911112199,
+        "median": 19.0,
+        "ci_lower": 3.0,
+        "ci_upper": 41.0
+      },
+      "home_win_prob": 0.7199807728783243,
+      "away_win_prob": 0.2660192271216757,
+      "draw_prob": 0.014,
+      "predicted_margin": 17.414,
+      "margin_std": 20.844630099860254,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
   }
 ]

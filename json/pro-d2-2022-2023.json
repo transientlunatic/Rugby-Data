@@ -1139,6 +1139,12 @@
           "value": 5
         },
         {
+          "minute": 68,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 69,
           "type": "Try",
           "player": "Gaetan Pichon",
@@ -1171,7 +1177,8 @@
     "round_type": "league",
     "stadium": "Stade Jules Ladoumegue",
     "date": "2022-08-26T17:30:00.000Z",
-    "attendance": 2000
+    "attendance": 2000,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -1448,6 +1455,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 82,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -1739,7 +1752,8 @@
     "round_type": "league",
     "stadium": "Stade des Alpes",
     "date": "2022-08-26T17:30:00.000Z",
-    "attendance": null
+    "attendance": null,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -2296,6 +2310,12 @@
           "value": 5
         },
         {
+          "minute": 53,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 57,
           "type": "Try",
           "player": "Nacani Wakaya",
@@ -2340,7 +2360,8 @@
     "round_type": "league",
     "stadium": "Stade Guy Boniface (Barbe d'Or)",
     "date": "2022-08-26T17:30:00.000Z",
-    "attendance": 5015
+    "attendance": 5015,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -4072,6 +4093,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 56,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -4082,7 +4109,8 @@
     "round_type": "league",
     "stadium": "Stade Michel Bendichou",
     "date": "2022-08-26T17:30:00.000Z",
-    "attendance": 3000
+    "attendance": 3000,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -4607,6 +4635,12 @@
           "value": 5
         },
         {
+          "minute": 6,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 18,
           "type": "Penalty",
           "player": "Johnny McPhillips",
@@ -4639,7 +4673,8 @@
     "round_type": "league",
     "stadium": "Stade Maurice David",
     "date": "2022-08-26T19:00:00.000Z",
-    "attendance": 5300
+    "attendance": 5300,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -4906,6 +4941,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 71,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         },
         {
           "minute": 77,
@@ -5230,7 +5271,8 @@
     "round_type": "league",
     "stadium": "Stade Raoul-Barriere (Mediterranee)",
     "date": "2022-09-01T19:00:00.000Z",
-    "attendance": 4567
+    "attendance": 4567,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -9723,6 +9765,12 @@
           "value": 5
         },
         {
+          "minute": 25,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 33,
           "type": "Penalty",
           "player": "Jules Soulan",
@@ -9785,7 +9833,8 @@
     "round_type": "league",
     "stadium": "Stade Charles Mathon",
     "date": "2022-09-08T19:00:00.000Z",
-    "attendance": 4300
+    "attendance": 4300,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -10340,6 +10389,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 71,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -10350,7 +10405,8 @@
     "round_type": "league",
     "stadium": "Stade Robert-Diochon",
     "date": "2022-09-09T17:30:00.000Z",
-    "attendance": 3412
+    "attendance": 3412,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -11780,6 +11836,12 @@
           "value": 5
         },
         {
+          "minute": 31,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 42,
           "type": "Penalty",
           "player": "Shaun Reynolds",
@@ -12094,7 +12156,8 @@
     "round_type": "league",
     "stadium": "Stade Jules Ladoumegue",
     "date": "2022-09-09T17:30:00.000Z",
-    "attendance": 1700
+    "attendance": 1700,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -13837,16 +13900,16 @@
           "value": 5
         },
         {
-          "minute": 45,
-          "type": "Conversion",
-          "player": "Brett Herron",
-          "value": 2
-        },
-        {
           "minute": 44,
           "type": "Try",
           "player": "Steve Barry",
           "value": 5
+        },
+        {
+          "minute": 45,
+          "type": "Conversion",
+          "player": "Brett Herron",
+          "value": 2
         },
         {
           "minute": 45,
@@ -13871,6 +13934,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 81,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -13881,7 +13950,8 @@
     "round_type": "league",
     "stadium": "Parc des Sports Aguilera",
     "date": "2022-09-09T19:00:00.000Z",
-    "attendance": 5000
+    "attendance": 5000,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -22048,6 +22118,12 @@
           "value": 5
         },
         {
+          "minute": 51,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 57,
           "type": "Try",
           "player": "Epeli Momo",
@@ -22086,7 +22162,8 @@
     "round_type": "league",
     "stadium": "Stade Sapiac",
     "date": "2022-09-23T17:30:00.000Z",
-    "attendance": 4100
+    "attendance": 4100,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -23792,6 +23869,12 @@
           "value": 5
         },
         {
+          "minute": 16,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 26,
           "type": "Try",
           "player": "Shaun Venter",
@@ -23836,7 +23919,8 @@
     "round_type": "league",
     "stadium": "Stade Sapiac",
     "date": "2022-10-06T19:00:00.000Z",
-    "attendance": 6048
+    "attendance": 6048,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -25563,6 +25647,12 @@
           "value": 5
         },
         {
+          "minute": 62,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 66,
           "type": "Try",
           "player": "Tim Agaba",
@@ -25583,7 +25673,8 @@
     "round_type": "league",
     "stadium": "Stade Albert Domecq (Pepiniere)",
     "date": "2022-10-07T17:30:00.000Z",
-    "attendance": 4236
+    "attendance": 4236,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -28130,6 +28221,12 @@
           "value": 5
         },
         {
+          "minute": 53,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 58,
           "type": "Missed penalty",
           "player": "Yoann Laousse-Azpiazu",
@@ -28460,7 +28557,8 @@
     "round_type": "league",
     "stadium": "Stade Robert-Diochon",
     "date": "2022-10-13T19:00:00.000Z",
-    "attendance": 4541
+    "attendance": 4541,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -30168,6 +30266,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 57,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -30178,7 +30282,8 @@
     "round_type": "league",
     "stadium": "Stade Jules Ladoumegue",
     "date": "2022-10-14T17:30:00.000Z",
-    "attendance": 1200
+    "attendance": 1200,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -32415,6 +32520,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 64,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -32425,7 +32536,8 @@
     "round_type": "league",
     "stadium": "Parc des Sports Aguilera",
     "date": "2022-10-14T19:00:00.000Z",
-    "attendance": 7000
+    "attendance": 7000,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -36442,6 +36554,12 @@
           "value": 5
         },
         {
+          "minute": 8,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 12,
           "type": "Penalty",
           "player": "Tedo Abzhandadze",
@@ -36504,7 +36622,8 @@
     "round_type": "league",
     "stadium": "Stade Sapiac",
     "date": "2022-10-21T17:30:00.000Z",
-    "attendance": 4726
+    "attendance": 4726,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -39383,6 +39502,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -39393,7 +39518,8 @@
     "round_type": "league",
     "stadium": "Stade Michel Bendichou (du Selery)",
     "date": "2022-10-28T17:30:00.000Z",
-    "attendance": 4663
+    "attendance": 4663,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -42410,6 +42536,12 @@
           "value": 5
         },
         {
+          "minute": 38,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 45,
           "type": "Missed penalty",
           "player": "Romain Barthelemy",
@@ -42727,7 +42859,8 @@
     "round_type": "league",
     "stadium": "Stade Albert Domecq (Pepiniere)",
     "date": "2022-11-04T18:00:00.000Z",
-    "attendance": 3418
+    "attendance": 3418,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -53531,6 +53664,12 @@
           "value": 5
         },
         {
+          "minute": 56,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 68,
           "type": "Try",
           "player": "Baptiste Erdocio",
@@ -53551,7 +53690,8 @@
     "round_type": "league",
     "stadium": "Parc des Sports Aguilera",
     "date": "2022-11-25T18:30:00.000Z",
-    "attendance": 3000
+    "attendance": 3000,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -67203,6 +67343,12 @@
           "value": 5
         },
         {
+          "minute": 76,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 80,
           "type": "Penalty",
           "player": "Tedo Abzhandadze",
@@ -67217,7 +67363,8 @@
     "round_type": "league",
     "stadium": "Stade Sapiac",
     "date": "2022-12-16T18:30:00.000Z",
-    "attendance": 3823
+    "attendance": 3823,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -71744,6 +71891,12 @@
           "value": 5
         },
         {
+          "minute": 32,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 35,
           "type": "Try",
           "player": "Tommy Raynaud",
@@ -71806,7 +71959,8 @@
     "round_type": "league",
     "stadium": "Stade Charles Mathon",
     "date": "2023-01-06T18:30:00.000Z",
-    "attendance": 4402
+    "attendance": 4402,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -76562,6 +76716,12 @@
           "value": 5
         },
         {
+          "minute": 39,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 62,
           "type": "Penalty",
           "player": "Florent Massip",
@@ -76859,7 +77019,8 @@
     "round_type": "league",
     "stadium": "Stade Sapiac",
     "date": "2023-01-13T18:30:00.000Z",
-    "attendance": 3327
+    "attendance": 3327,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -77718,6 +77879,12 @@
           "value": 5
         },
         {
+          "minute": 33,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 42,
           "type": "Penalty",
           "player": "Baptiste Germain",
@@ -78022,7 +78189,8 @@
     "round_type": "league",
     "stadium": "Stade Michel Bendichou (du Selery)",
     "date": "2023-01-13T20:00:00.000Z",
-    "attendance": 5792
+    "attendance": 5792,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -83094,6 +83262,12 @@
           "value": 5
         },
         {
+          "minute": 39,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 74,
           "type": "Try",
           "player": "Elliot Dixon",
@@ -83114,7 +83288,8 @@
     "round_type": "league",
     "stadium": "Parc des Sports Aguilera",
     "date": "2023-02-03T18:00:00.000Z",
-    "attendance": 3500
+    "attendance": 3500,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -83362,6 +83537,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         },
         {
           "minute": 57,
@@ -83677,7 +83858,8 @@
     "round_type": "league",
     "stadium": "Stade Raoul-Barriere (Mediterranee)",
     "date": "2023-02-03T18:30:00.000Z",
-    "attendance": 4334
+    "attendance": 4334,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -92830,6 +93012,12 @@
           "value": 5
         },
         {
+          "minute": 42,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 45,
           "type": "Try",
           "player": "Henry Speight",
@@ -92886,7 +93074,8 @@
     "round_type": "league",
     "stadium": "Parc des Sports Aguilera",
     "date": "2023-02-17T18:30:00.000Z",
-    "attendance": 4000
+    "attendance": 4000,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -106663,6 +106852,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 67,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -106673,7 +106868,8 @@
     "round_type": "league",
     "stadium": "Stade de la Rabine",
     "date": "2023-03-17T18:15:00.000Z",
-    "attendance": 11056
+    "attendance": 11056,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -107792,6 +107988,12 @@
           "value": 5
         },
         {
+          "minute": 48,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 54,
           "type": "Try",
           "player": "Valentin Saurs",
@@ -107824,7 +108026,8 @@
     "round_type": "league",
     "stadium": "Stade Michel Bendichou (du Selery)",
     "date": "2023-03-17T18:30:00.000Z",
-    "attendance": 3762
+    "attendance": 3762,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -108407,6 +108610,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 72,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -108417,7 +108626,8 @@
     "round_type": "league",
     "stadium": "Stade Sapiac",
     "date": "2023-03-17T18:30:00.000Z",
-    "attendance": 4570
+    "attendance": 4570,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -108680,6 +108890,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 22,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         },
         {
           "minute": 43,
@@ -109020,7 +109236,8 @@
     "round_type": "league",
     "stadium": "Stade Robert-Diochon",
     "date": "2023-03-17T18:30:00.000Z",
-    "attendance": 3822
+    "attendance": 3822,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -114533,6 +114750,12 @@
           "value": 5
         },
         {
+          "minute": 66,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 71,
           "type": "Try",
           "player": "Aur\u00e9lien Callandret",
@@ -114840,6 +115063,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 82,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -114850,6 +115079,7 @@
     "round_type": "league",
     "stadium": "Stade des Alpes",
     "date": "2023-03-24T20:00:00.000Z",
-    "attendance": 12366
+    "attendance": 12366,
+    "events_fix": "penalty_try_conversion"
   }
 ]

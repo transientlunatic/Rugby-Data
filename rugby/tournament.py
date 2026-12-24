@@ -9,6 +9,7 @@ import json
 from .match import Match, Lineup
 from .team import Team
 from . import utils
+from .bonus_rules import get_rules
 
 class Tournament():
     """
@@ -207,16 +208,24 @@ class Tournament():
         # Draw points
         df["Home P"] += 2*(df['away_score']==df['home_score'])
         df["Away P"] += 2*(df['away_score']==df['home_score'])
+        rules = get_rules(self.name, self.season)
+        m = rules.losing_margin
         # Losing bonus
-        df["Away P"] += 1*((df['away_score']<df['home_score']) & ((df['home_score']-df['away_score'])<=7))
-        df["Home P"] += 1*((df['home_score']<df['away_score']) & ((df['away_score']-df['home_score'])<=7))
-        df["Away B"] = 1*((df['away_score']<df['home_score']) & ((df['home_score']-df['away_score'])<=7))
-        df["Home B"] = 1*((df['home_score']<df['away_score']) & ((df['away_score']-df['home_score'])<=7))
+        df["Away P"] += 1*((df['away_score']<df['home_score']) & ((df['home_score']-df['away_score'])<=m))
+        df["Home P"] += 1*((df['home_score']<df['away_score']) & ((df['away_score']-df['home_score'])<=m))
+        df["Away B"] = 1*((df['away_score']<df['home_score']) & ((df['home_score']-df['away_score'])<=m))
+        df["Home B"] = 1*((df['home_score']<df['away_score']) & ((df['away_score']-df['home_score'])<=m))
         # Try bonus
-        df["Away P"] += 1*((df['away tries']>=4))
-        df["Away B"] += 1*((df['away tries']>=4))
-        df["Home P"] += 1*((df['home tries']>=4))
-        df["Home B"] += 1*((df['home tries']>=4))
+        if rules.try_relative:
+            home_tb = (df['home tries']-df['away tries'])>=rules.try_threshold
+            away_tb = (df['away tries']-df['home tries'])>=rules.try_threshold
+        else:
+            home_tb = df['home tries']>=rules.try_threshold
+            away_tb = df['away tries']>=rules.try_threshold
+        df["Away P"] += 1*away_tb
+        df["Away B"] += 1*away_tb
+        df["Home P"] += 1*home_tb
+        df["Home B"] += 1*home_tb
 
         points = []
         for team in self.teams():
@@ -232,8 +241,9 @@ class Tournament():
                            "points": df[df.home==team.short_name].sum()['Home P'] + df[df.away==team.short_name].sum()['Away P']})
         league = pd.DataFrame(points)
         league['diff'] = league['for'] - league['against']
+        sort_cols = ["points", "won", "diff"] if rules.wins_before_diff else ["points", "diff"]
         league = league.sort_values(["conference"])\
-                       .sort_values(["points", "diff"], ascending=False)\
+                       .sort_values(sort_cols, ascending=False)\
                        .reset_index().drop(columns=['index'])
 
         return league

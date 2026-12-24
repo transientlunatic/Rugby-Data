@@ -679,7 +679,7 @@ def clean_team_name(team_str: str) -> str:
     }
     
     # Handle {{ru|CODE}} or {{ru-rt|CODE}} format - try both 3-letter and 2-letter codes
-    ru_match = re.search(r'{{[Rr]u(?:-rt)?\|([A-Z]{2,3})}}', team_str)
+    ru_match = re.search(r'{{[Rr]u(?:-rt)?\|([A-Z]{2,3})(?:\|[^}]*)?}}', team_str)
     if ru_match:
         code = ru_match.group(1)
         if code in rugby_codes:

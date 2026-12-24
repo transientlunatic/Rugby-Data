@@ -54,3 +54,26 @@ def test_window_filters_dates():
 def test_club_and_invitation_sides_are_not_tests():
     assert NOT_A_TEST.search('Barbarians') and NOT_A_TEST.search('South American XV')
     assert not NOT_A_TEST.search('British & Irish Lions') and not NOT_A_TEST.search('Scotland')
+
+
+def test_prose_lineups_from_tour_pages_go_to_the_right_side():
+    from rugby.scrapers.wikipedia_tests import inline_lineups
+    players = ', '.join(f'{n}. [[Player {n} (rugby union)|Player {n}]]' for n in range(15, 0, -1))
+    text = ("<small>\'\'\'[[New Zealand national rugby union team|New Zealand]]\'\'\': " + players
+            + " (capt.),  – \'\'replacements:\'\' 16.[[Sub One]]</small><br/>\n"
+            "<small>\'\'\'Italy:\'\'\' " + players + "</small>\n"
+            "<small>\'\'\'Short:\'\'\' 15. [[Only One]]</small>")
+    (nz, first), (italy, second) = inline_lineups(text)
+    assert (nz, italy) == ('New Zealand', 'Italy')
+    assert first['15'] == {'name': 'Player 15', 'on': [0], 'off': [], 'reds': [], 'yellows': [], 'position': 'FB'}
+    assert first['16']['name'] == 'Sub One' and first['16']['on'] == [] and len(second) == 15
+
+
+def test_two_team_table_keeps_sides_and_substitution_minutes():
+    from rugby.scrapers.wikipedia_tests import side_by_side_lineups
+    rows = ''.join(f"|-\n|align=right|[[Home {n}]]||align=right|FB||align=center|{n}||FB||[[Away {n}]] {{{{suboff|70}}}}\n"
+                   for n in range(1, 16))
+    rows += "|-\n|align=right|{{subon|53}} [[Home Sub]]||align=right|C||align=center|22||C||[[Away Sub]]\n"
+    home, away = side_by_side_lineups(rows)
+    assert home['15']['name'] == 'Home 15' and away['15']['off'] == [70] and home['22']['on'] == [53]
+    assert side_by_side_lineups(rows.split('|-')[1]) == ({}, {})

@@ -10,6 +10,7 @@ from typing import Dict, Iterator, List, Optional, Tuple
 
 from rugby.scrapers.six_nations import (extract_lineups_from_match_section, get_championship_page_wikitext,
                                         parse_rugbybox, transform_to_standard_format)
+from rugby.scrapers.espn import same_team
 from rugby.team_names import normalise_match_teams
 
 #: Wikipedia pages that hold a year's fixtures when there is no "mid-year/end-of-year" page.
@@ -55,16 +56,92 @@ def boxes_with_lineups(wikitext: str):
 NOT_A_TEST = re.compile(r'\bXV\b|Barbarians|Rugby$|Invitation|Club|Charr[uú]as|Sudam[eé]rica|Provincial|Select', re.I)
 
 
+# Tour pages give each side's team as one line of prose:
+# <small>'\''New Zealand:'\'' 15. [[A]], 14. [[B]], ... 1. [[C]], – ''replacements:'' 16. [[D]]</small>
+INLINE_LINEUP = re.compile(r"'''(?P<team>[^\n]+?)'''\s*:?\s*(?P<players>15\s*[.\-–]?\s*\[\[[^\n]*)")
+INLINE_PLAYER = re.compile(r"(?<![\w|])(?P<number>\d{1,2})\s*[.\-–]?\s*(?P<name>\[\[[^\]]+\]\]|[A-Z][^,\[\]{}<(–\d]+)")
+POSITIONS = ['LP', 'HK', 'TP', 'LK', 'LK', 'BF', 'OF', 'N8', 'SH', 'FH', 'LW', 'IC', 'OC', 'RW', 'FB']
+
+
+def _plain(text: str) -> str:
+    """Wiki markup to the words it shows: links keep their label, flags and templates go."""
+    text = re.sub(r'\{\{[^{}]*\}\}', '', text)
+    text = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]|]*)\]\]', r'\1', text)
+    return text.replace("''", '').strip(' :')
+
+
+def inline_lineups(text: str) -> List[Tuple[str, Dict]]:
+    """``(team label, lineup)`` for each prose lineup line with a full starting fifteen."""
+    out = []
+    for line in INLINE_LINEUP.finditer(text):
+        lineup = {}
+        for player in INLINE_PLAYER.finditer(line['players']):
+            number, name = int(player['number']), _plain(player['name']).strip(' .')
+            if not name or not 1 <= number <= 23 or str(number) in lineup:
+                continue
+            starter = number <= 15
+            lineup[str(number)] = {'name': name, 'on': [0] if starter else [], 'off': [], 'reds': [], 'yellows': []}
+            if starter:
+                lineup[str(number)]['position'] = POSITIONS[number - 1]
+        if all(str(n) in lineup for n in range(1, 16)):
+            out.append((_plain(line['team']), lineup))
+    return out
+
+
+# Some tour pages give both sides in one table:
+# |home name||POS||number||POS||away name, with {{suboff|74}} and the like by the name.
+SIDE_BY_SIDE_ROW = re.compile(r'^\|(?P<home>[^\n]*?)\|\|[^\n|]*\|?\s*[A-Z0-9]{1,3}\s*\|\|[^\n|]*\|?\s*(?P<number>\d{1,2})\s*\|\|[^\n|]*?\|\|(?P<away>[^\n]*)$', re.M)
+MARKS = {'suboff': 'off', 'subon': 'on', 'yel': 'yellows', 'sent off': 'reds'}
+
+
+def _table_player(cell: str, number: int) -> Optional[Dict]:
+    cell = re.sub(r'^\s*align\s*=\s*\w+\s*\|', '', cell)
+    link = re.search(r'\[\[(?:[^\]|]*\|)?([^\]|]+)\]\]', cell)
+    name = link[1] if link else _plain(re.sub(r'\(capt\.?\)', '', cell))
+    if not name:
+        return None
+    player = {'name': name.strip(), 'on': [0] if number <= 15 else [], 'off': [], 'reds': [], 'yellows': []}
+    for mark, minute in re.findall(r'\{\{\s*(suboff|subon|yel|sent off)\s*\|\s*(\d+)', cell, re.I):
+        player[MARKS[mark.lower()]].append(int(minute))
+    if number <= 15:
+        player['position'] = POSITIONS[number - 1]
+    return player
+
+
+def side_by_side_lineups(text: str) -> Tuple[Dict, Dict]:
+    """(home, away) from a two-team table, or empty if it lacks a full fifteen each."""
+    home, away = {}, {}
+    for row in SIDE_BY_SIDE_ROW.finditer(text):
+        number = int(row['number'])
+        for lineup, cell in ((home, row['home']), (away, row['away'])):
+            player = _table_player(cell, number) if 1 <= number <= 23 else None
+            if player:
+                lineup.setdefault(str(number), player)
+    full = all(str(n) in side for side in (home, away) for n in range(1, 16))
+    return (home, away) if full else ({}, {})
+
+
 def wiki_matches(wikitext: str, since: str = None, until: str = None):
     out = []
     for box, after in boxes_with_lineups(wikitext):
-        parsed = parse_rugbybox(box)
+        # "|date = 1 June 2006|" style: the parser wants each parameter's pipe to lead its line
+        parsed = parse_rugbybox(re.sub(r'\|[ \t]*\n(?=[ \t]*[a-z0-9_]+[ \t]*=)', '\n|', box))
         if not parsed:
             continue
         home = away = None
         if after.strip():
             home, away = extract_lineups_from_match_section(after)
         m = normalise_match_teams(transform_to_standard_format(parsed, home, away))
+        for side in ('home', 'away'):
+            if len(m[side].get('lineup') or {}) == 1:   # a stray row, not a team
+                m[side]['lineup'] = {}
+        if not m['home'].get('lineup') and not m['away'].get('lineup'):
+            m['home']['lineup'], m['away']['lineup'] = side_by_side_lineups(after)
+        for label, lineup in inline_lineups(after):
+            for side in ('home', 'away'):
+                if not m[side].get('lineup') and same_team(m[side]['team'], label):
+                    m[side]['lineup'] = lineup
+                    break
         date = str(m.get('date', ''))[:10]
         if m['home'].get('score') is None or not date[:4].isdigit():
             continue

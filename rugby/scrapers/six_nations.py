@@ -675,7 +675,9 @@ def clean_team_name(team_str: str) -> str:
         # Additional codes
         'BEL': 'Belgium', 'BRA': 'Brazil', 'GER': 'Germany', 'KEN': 'Kenya',
         'PAR': 'Paraguay', 'ROU': 'Romania', 'SWI': 'Switzerland', 'TGA': 'Tonga',
-        'UGA': 'Uganda', 'UAE': 'United Arab Emirates'
+        'UGA': 'Uganda', 'UAE': 'United Arab Emirates',
+        'MNE': 'Montenegro', 'GIB': 'Gibraltar', 'CZE': 'Czech Republic', 'NLD': 'Netherlands',
+        'SUI': 'Switzerland'
     }
     
     # Handle {{ru|CODE}} or {{ru-rt|CODE}} format - try both 3-letter and 2-letter codes

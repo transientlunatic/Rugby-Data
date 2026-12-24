@@ -54,6 +54,10 @@ def boxes_with_lineups(wikitext: str):
         yield box, after[:heading.start()] if heading else after
 
 
+# Tour fixtures against club, provincial and invitation sides are not Tests.
+NOT_A_TEST = re.compile(r'\bXV\b|Barbarians|Rugby$|Invitation|Club|Charr[uú]as|Sudam[eé]rica|Provincial|Select', re.I)
+
+
 def wiki_matches(wikitext: str, since: str = None, until: str = None):
     out = []
     for box, after in boxes_with_lineups(wikitext):
@@ -66,6 +70,8 @@ def wiki_matches(wikitext: str, since: str = None, until: str = None):
         m = normalise_match_teams(transform_to_standard_format(parsed, home, away))
         date = str(m.get('date', ''))[:10]
         if m['home'].get('score') is None or not date[:4].isdigit():
+            continue
+        if NOT_A_TEST.search(m['home']['team']) or NOT_A_TEST.search(m['away']['team']):
             continue
         if (since and date < since) or (until and date > until):
             continue

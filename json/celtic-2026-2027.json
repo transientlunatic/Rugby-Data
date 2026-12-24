@@ -3670,6 +3670,12 @@
           "value": 5
         },
         {
+          "minute": 25,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 30,
           "type": "Try",
           "player": "Reinhardt Ludwig",
@@ -4010,7 +4016,8 @@
     "round_type": "league",
     "stadium": "Stadio Sergio Lanfranchi",
     "date": "2026-09-26T16:30:00.000Z",
-    "attendance": 2498
+    "attendance": 2498,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -10338,6 +10345,12 @@
           "value": 5
         },
         {
+          "minute": 41,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 49,
           "type": "Try",
           "player": "Elliot Dee",
@@ -10376,7 +10389,8 @@
     "round_type": "league",
     "stadium": "Rodney Parade",
     "date": "2026-10-09T18:45:00.000Z",
-    "attendance": 6037
+    "attendance": 6037,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -18473,6 +18487,12 @@
           "value": 5
         },
         {
+          "minute": 41,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 53,
           "type": "Try",
           "player": "Ross Moriarty",
@@ -18493,7 +18513,8 @@
     "round_type": "league",
     "stadium": "St Helen's",
     "date": "2026-10-24T18:00:00.000Z",
-    "attendance": 5592
+    "attendance": 5592,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -22064,7 +22085,32 @@
           "yellows": []
         }
       },
-      "scores": [],
+      "scores": [
+        {
+          "minute": 64,
+          "type": "Try",
+          "player": "Matteo Canali",
+          "value": 5
+        },
+        {
+          "minute": 65,
+          "type": "Conversion",
+          "player": "Giacomo Da Re",
+          "value": 2
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "Tobias Wade",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Giacomo Da Re",
+          "value": 2
+        }
+      ],
       "conference": null,
       "score": 14,
       "team": "Zebre Parma"
@@ -22295,7 +22341,68 @@
           "yellows": []
         }
       },
-      "scores": [],
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Try",
+          "player": "David Richards",
+          "value": 5
+        },
+        {
+          "minute": 7,
+          "type": "Conversion",
+          "player": "Tinus de Beer",
+          "value": 2
+        },
+        {
+          "minute": 29,
+          "type": "Try",
+          "player": "Anzelo Tuitavuki",
+          "value": 5
+        },
+        {
+          "minute": 30,
+          "type": "Conversion",
+          "player": "Tinus de Beer",
+          "value": 2
+        },
+        {
+          "minute": 55,
+          "type": "Try",
+          "player": "Fine Inisi",
+          "value": 5
+        },
+        {
+          "minute": 56,
+          "type": "Conversion",
+          "player": "Tinus de Beer",
+          "value": 2
+        },
+        {
+          "minute": 72,
+          "type": "Try",
+          "player": "Cai Evans",
+          "value": 5
+        },
+        {
+          "minute": 73,
+          "type": "Conversion",
+          "player": "Tinus de Beer",
+          "value": 2
+        },
+        {
+          "minute": 88,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 5
+        },
+        {
+          "minute": 88,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        }
+      ],
       "conference": null,
       "score": 35,
       "team": "Dragons RFC"
@@ -22305,7 +22412,8 @@
     "stadium": "Rodney Parade",
     "date": "2026-10-31T17:30:00.000Z",
     "attendance": null,
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "events_source": "wikipedia"
   },
   {
     "away": {
@@ -25348,7 +25456,56 @@
           "yellows": []
         }
       },
-      "scores": [],
+      "scores": [
+        {
+          "minute": 11,
+          "type": "Try",
+          "player": "David McCann",
+          "value": 5
+        },
+        {
+          "minute": 16,
+          "type": "Try",
+          "player": "Martin Moloney",
+          "value": 5
+        },
+        {
+          "minute": 17,
+          "type": "Conversion",
+          "player": "Nathan Doak",
+          "value": 2
+        },
+        {
+          "minute": 47,
+          "type": "Try",
+          "player": "Keynan Knox",
+          "value": 5
+        },
+        {
+          "minute": 66,
+          "type": "Try",
+          "player": "Chay Mullins",
+          "value": 5
+        },
+        {
+          "minute": 67,
+          "type": "Conversion",
+          "player": "Nathan Doak",
+          "value": 2
+        },
+        {
+          "minute": 70,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 5
+        },
+        {
+          "minute": 70,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        }
+      ],
       "conference": null,
       "score": 31,
       "team": "Ulster Rugby"
@@ -25588,7 +25745,44 @@
           "yellows": []
         }
       },
-      "scores": [],
+      "scores": [
+        {
+          "minute": 36,
+          "type": "Try",
+          "player": "Johan Mulder",
+          "value": 5
+        },
+        {
+          "minute": 37,
+          "type": "Conversion",
+          "player": "Jarrod Evans",
+          "value": 2
+        },
+        {
+          "minute": 56,
+          "type": "Try",
+          "player": "Alun Lawrence",
+          "value": 5
+        },
+        {
+          "minute": 57,
+          "type": "Conversion",
+          "player": "Jarrod Evans",
+          "value": 2
+        },
+        {
+          "minute": 75,
+          "type": "Try",
+          "player": "Teddy Williams",
+          "value": 5
+        },
+        {
+          "minute": 75,
+          "type": "Conversion",
+          "player": "Jarrod Evans",
+          "value": 2
+        }
+      ],
       "conference": null,
       "score": 21,
       "team": "Cardiff Rugby"
@@ -25598,7 +25792,8 @@
     "stadium": "Cardiff Arms Park",
     "date": "2026-12-05T15:00:00.000Z",
     "attendance": null,
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "events_source": "wikipedia"
   },
   {
     "away": {

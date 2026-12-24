@@ -137,6 +137,33 @@ def event_gaps(tournaments, season, as_json, fail):
         sys.exit(1)
 
 
+@data.command(name='fix-penalty-tries')
+@click.option('--tournament', '-t', 'tournaments', multiple=True, required=True, help='File prefix, e.g. celtic (repeatable).')
+@click.option('--season', default=None, help='One season, e.g. "2026-2027". Default: every season on disk.')
+@click.option('--dry-run', is_flag=True, help='Report what would change without writing.')
+def fix_penalty_tries(tournaments, season, dry_run):
+    """Add the automatic conversion after a penalty try where it is all that is missing.
+
+    ESPN's play-by-play records a penalty try as 5 points, so such matches' events
+    fall 2 short. Only matches whose shortfall is exactly that (see event-gaps,
+    kind "penalty_try") change; each is tagged "events_fix".
+    """
+    from ..espn_sync import load_matches, save_matches
+    from ..event_gaps import fix_penalty_try_conversions
+    json_dir = find_data_dir()
+    for league in tournaments:
+        for s in ([season] if season else seasons_on_disk(json_dir, league)):
+            path = json_dir / f'{league}-{s}.json'
+            matches = load_matches(path)
+            if matches is None:
+                continue
+            n = fix_penalty_try_conversions(matches)
+            if n:
+                click.echo(f"{league} {s}: {n} match(es) fixed" + (" (dry run)" if dry_run else ""))
+                if not dry_run:
+                    save_matches(path, matches)
+
+
 @data.command(name='enrich-events')
 @click.option('--tournament', '-t', 'tournaments', multiple=True, required=True,
               type=click.Choice(list(ESPN_LEAGUES.keys())), help='Competition to enrich (repeatable).')

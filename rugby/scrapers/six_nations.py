@@ -1271,6 +1271,14 @@ def scrape_championship(year: int, championship_name: str = "Six Nations Champio
         List of match dictionaries in the standard format (matching URC/Celtic format)
     """
     
+    # From 2026 the July and November Tests are the Nations Championship, which has no
+    # "mid-year"/"end-of-year" page of its own.
+    window = ('mid-year' if 'mid-year' in championship_name.lower() else
+              'end-of-year' if 'end-of-year' in championship_name.lower() else None)
+    if window and year >= 2026:
+        from rugby.scrapers.wikipedia_tests import scrape_nations_championship
+        return scrape_nations_championship(year, window)
+
     print(f"Fetching wikitext for {year} {championship_name}...")
     wikitext = get_championship_page_wikitext(year, championship_name)
     

@@ -32,54 +32,11 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / 'scripts'))
 
-from fill_from_wikipedia import fetch_wikitext, rugbyboxes, same_fixture  # noqa: E402
+from fill_from_wikipedia import fetch_wikitext, same_fixture  # noqa: E402
+from rugby.scrapers.wikipedia_tests import wiki_matches  # noqa: E402
 from rugby.espn_sync import load_matches, resolve_team  # noqa: E402
-from rugby.scrapers.six_nations import (extract_lineups_from_match_section, parse_rugbybox,  # noqa: E402
-                                        transform_to_standard_format)
-from rugby.team_names import normalise_match_teams  # noqa: E402
 
 HISTORICAL = ROOT / 'json' / 'historical-internationals-1871-2020.json'
-
-
-def boxes_with_lineups(wikitext: str):
-    """Yield (box, text after it up to the next box or heading)."""
-    spans = []
-    for box in rugbyboxes(wikitext):
-        start = wikitext.index(box)
-        spans.append((start, start + len(box), box))
-    for i, (_, end, box) in enumerate(spans):
-        stop = spans[i + 1][0] if i + 1 < len(spans) else len(wikitext)
-        after = wikitext[end:stop]
-        heading = re.search(r'^=+[^=\n]+=+\s*$', after, re.M)
-        yield box, after[:heading.start()] if heading else after
-
-
-# Tour fixtures against club, provincial and invitation sides are not Tests.
-NOT_A_TEST = re.compile(r'\bXV\b|Barbarians|Rugby$|Invitation|Club|Charr[uú]as|Sudam[eé]rica|Provincial|Select', re.I)
-
-
-def wiki_matches(wikitext: str, since: str = None, until: str = None):
-    out = []
-    for box, after in boxes_with_lineups(wikitext):
-        parsed = parse_rugbybox(box)
-        if not parsed:
-            continue
-        home = away = None
-        if after.strip():
-            home, away = extract_lineups_from_match_section(after)
-        m = normalise_match_teams(transform_to_standard_format(parsed, home, away))
-        date = str(m.get('date', ''))[:10]
-        if m['home'].get('score') is None or not date[:4].isdigit():
-            continue
-        if NOT_A_TEST.search(m['home']['team']) or NOT_A_TEST.search(m['away']['team']):
-            continue
-        if (since and date < since) or (until and date > until):
-            continue
-        for side in ('home', 'away'):
-            m[side].setdefault('scores', [])
-            m[side].setdefault('lineup', {})
-        out.append(m)
-    return out
 
 
 def merge(twin: dict, w: dict) -> bool:

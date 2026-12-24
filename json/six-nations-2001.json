@@ -5,15 +5,617 @@
   "home": {
    "team": "Italy",
    "score": 22,
-   "scores": []
+   "scores": [
+    {
+     "minute": 7,
+     "type": "Penalty",
+     "player": "Pilat",
+     "value": 3
+    },
+    {
+     "minute": 25,
+     "type": "Try",
+     "player": "Pilat",
+     "value": 5
+    },
+    {
+     "minute": 26,
+     "type": "Missed conversion",
+     "player": "Pilat",
+     "value": 0
+    },
+    {
+     "minute": 40,
+     "type": "Try",
+     "player": "Checchinato",
+     "value": 5
+    },
+    {
+     "minute": 41,
+     "type": "Conversion",
+     "player": "Checchinato",
+     "value": 2
+    },
+    {
+     "minute": 79,
+     "type": "Try",
+     "player": "Ma. Bergamasco",
+     "value": 5
+    },
+    {
+     "minute": 80,
+     "type": "Conversion",
+     "player": "Ma. Bergamasco",
+     "value": 2
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Cristian Stoica",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Corrado Pilat",
+     "on": [
+      0
+     ],
+     "off": [
+      28
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Luca Martin",
+     "on": [
+      0
+     ],
+     "off": [
+      50
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Giovanni Raineri",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Denis Dallan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Ramiro Pez",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Alessandro Troncon",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "David Dal Maso",
+     "on": [
+      0
+     ],
+     "off": [
+      38
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Mauro Bergamasco",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Carlo Caione",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Carlo Checchinato",
+     "on": [
+      0
+     ],
+     "off": [
+      66
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Wim Visser",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Andrea Muraro",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [
+      36
+     ],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Alessandro Moscardi",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Andrea Lo Cicero",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Ezio Galon",
+     "on": [
+      28
+     ],
+     "off": [
+      76
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    },
+    "17": {
+     "name": "Giampiero de Carli",
+     "on": [
+      38
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Walter Pozzebon",
+     "on": [
+      50
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "19": {
+     "name": "Giuseppe Lanzi",
+     "on": [
+      66
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "20": {
+     "name": "Aaron Persico",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "21": {
+     "name": "Filippo Frati",
+     "on": [
+      76
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "22": {
+     "name": "Tino Paoletti",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    }
+   }
   },
   "away": {
    "team": "Ireland",
    "score": 41,
-   "scores": []
+   "scores": [
+    {
+     "minute": 3,
+     "type": "Penalty",
+     "player": "O'Gara",
+     "value": 3
+    },
+    {
+     "minute": 10,
+     "type": "Penalty",
+     "player": "O'Gara",
+     "value": 3
+    },
+    {
+     "minute": 29,
+     "type": "Penalty",
+     "player": "O'Gara",
+     "value": 3
+    },
+    {
+     "minute": 36,
+     "type": "Try",
+     "player": "Henderson",
+     "value": 5
+    },
+    {
+     "minute": 37,
+     "type": "Conversion",
+     "player": "Henderson",
+     "value": 2
+    },
+    {
+     "minute": 39,
+     "type": "Penalty",
+     "player": "O'Gara",
+     "value": 3
+    },
+    {
+     "minute": 42,
+     "type": "Try",
+     "player": "Henderson",
+     "value": 5
+    },
+    {
+     "minute": 43,
+     "type": "Conversion",
+     "player": "Henderson",
+     "value": 2
+    },
+    {
+     "minute": 53,
+     "type": "Try",
+     "player": "Henderson",
+     "value": 5
+    },
+    {
+     "minute": 54,
+     "type": "Missed conversion",
+     "player": "Henderson",
+     "value": 0
+    },
+    {
+     "minute": 58,
+     "type": "Try",
+     "player": "Horgan",
+     "value": 5
+    },
+    {
+     "minute": 59,
+     "type": "Missed conversion",
+     "player": "Horgan",
+     "value": 0
+    },
+    {
+     "minute": 74,
+     "type": "Try",
+     "player": "O'Gara",
+     "value": 5
+    },
+    {
+     "minute": 75,
+     "type": "Missed conversion",
+     "player": "O'Gara",
+     "value": 0
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Girvan Dempsey",
+     "on": [
+      0
+     ],
+     "off": [
+      67
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Shane Horgan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Mike Mullins",
+     "on": [
+      0
+     ],
+     "off": [
+      69
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Rob Henderson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Tyrone Howe",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Ronan O'Gara",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Peter Stringer",
+     "on": [
+      0
+     ],
+     "off": [
+      72
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Anthony Foley",
+     "on": [
+      0
+     ],
+     "off": [
+      60
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "David Wallace",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Alan Quinlan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Malcolm O'Kelly",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Mick Galwey",
+     "on": [
+      0
+     ],
+     "off": [
+      65
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "John Hayes",
+     "on": [
+      0
+     ],
+     "off": [
+      64
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Keith Wood",
+     "on": [
+      0
+     ],
+     "off": [
+      77
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Peter Clohessy",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [
+      66
+     ],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Andy Ward",
+     "on": [
+      60
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "17": {
+     "name": "Jeremy Davidson",
+     "on": [
+      65
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "18": {
+     "name": "Emmet Byrne",
+     "on": [
+      64
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "19": {
+     "name": "Kevin Maggs",
+     "on": [
+      69
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "20": {
+     "name": "David Humphreys",
+     "on": [
+      67
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "21": {
+     "name": "Brian O'Meara",
+     "on": [
+      72
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "22": {
+     "name": "Frankie Sheahan",
+     "on": [
+      77
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "1"
+  "round": "1",
+  "attendance": 30000,
+  "referee": "Jonathan Kaplan (rugby)"
  },
  {
   "date": "2001-02-03",
@@ -21,15 +623,597 @@
   "home": {
    "team": "Wales",
    "score": 15,
-   "scores": []
+   "scores": [
+    {
+     "minute": 16,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    },
+    {
+     "minute": 19,
+     "type": "Try",
+     "player": "Howley",
+     "value": 5
+    },
+    {
+     "minute": 20,
+     "type": "Missed conversion",
+     "player": "Howley",
+     "value": 0
+    },
+    {
+     "minute": 64,
+     "type": "Try",
+     "player": "Quinnell",
+     "value": 5
+    },
+    {
+     "minute": 65,
+     "type": "Conversion",
+     "player": "Quinnell",
+     "value": 2
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Stephen Jones",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Gareth Thomas",
+     "on": [
+      0
+     ],
+     "off": [
+      55
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Mark Taylor",
+     "on": [
+      0
+     ],
+     "off": [
+      65
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Scott Gibbs",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Dafydd James",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Neil Jenkins",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Rob Howley",
+     "on": [
+      0
+     ],
+     "off": [
+      78
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Scott Quinnell",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Martyn Williams",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Colin Charvis",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Chris Wyatt",
+     "on": [
+      0
+     ],
+     "off": [
+      47
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Ian Gough",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Dai Young",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Robin McBryde",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Darren Morris",
+     "on": [
+      0
+     ],
+     "off": [
+      65
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Andy Moore",
+     "on": [
+      47
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "17": {
+     "name": "Mark Jones",
+     "on": [
+      55
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    },
+    "18": {
+     "name": "Spencer John",
+     "on": [
+      65
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "19": {
+     "name": "Allan Bateman",
+     "on": [
+      65
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "20": {
+     "name": "Rupert Moon",
+     "on": [
+      78
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Garin Jenkins",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "22": {
+     "name": "Geraint Lewis",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    }
+   }
   },
   "away": {
    "team": "England",
    "score": 44,
-   "scores": []
+   "scores": [
+    {
+     "minute": 9,
+     "type": "Try",
+     "player": "Greenwood",
+     "value": 5
+    },
+    {
+     "minute": 10,
+     "type": "Conversion",
+     "player": "Greenwood",
+     "value": 2
+    },
+    {
+     "minute": 12,
+     "type": "Try",
+     "player": "Greenwood",
+     "value": 5
+    },
+    {
+     "minute": 13,
+     "type": "Missed conversion",
+     "player": "Greenwood",
+     "value": 0
+    },
+    {
+     "minute": 18,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 27,
+     "type": "Try",
+     "player": "Dawson",
+     "value": 5
+    },
+    {
+     "minute": 28,
+     "type": "Conversion",
+     "player": "Dawson",
+     "value": 2
+    },
+    {
+     "minute": 34,
+     "type": "Try",
+     "player": "Dawson",
+     "value": 5
+    },
+    {
+     "minute": 35,
+     "type": "Conversion",
+     "player": "Dawson",
+     "value": 2
+    },
+    {
+     "minute": 40,
+     "type": "Try",
+     "player": "Greenwood",
+     "value": 5
+    },
+    {
+     "minute": 41,
+     "type": "Missed conversion",
+     "player": "Greenwood",
+     "value": 0
+    },
+    {
+     "minute": 58,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 60,
+     "type": "Try",
+     "player": "Cohen",
+     "value": 5
+    },
+    {
+     "minute": 61,
+     "type": "Conversion",
+     "player": "Cohen",
+     "value": 2
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Iain Balshaw",
+     "on": [
+      0
+     ],
+     "off": [
+      59
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Ben Cohen",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Will Greenwood",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Mike Catt",
+     "on": [
+      0
+     ],
+     "off": [
+      70
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Dan Luger",
+     "on": [
+      0
+     ],
+     "off": [
+      5
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Jonny Wilkinson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Matt Dawson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Lawrence Dallaglio",
+     "on": [
+      0
+     ],
+     "off": [
+      70
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Neil Back",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Richard Hill",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Danny Grewcock",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Martin Johnson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Phil Vickery",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Dorian West",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Jason Leonard",
+     "on": [
+      0
+     ],
+     "off": [
+      61
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Austin Healey",
+     "on": [
+      5
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    },
+    "17": {
+     "name": "Matt Perry",
+     "on": [
+      59
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "18": {
+     "name": "Trevor Woodman",
+     "on": [
+      61
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "19": {
+     "name": "Martin Corry",
+     "on": [
+      70
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "20": {
+     "name": "Mike Tindall",
+     "on": [
+      70
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "21": {
+     "name": "Mark Regan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "22": {
+     "name": "Julian White",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "1"
+  "round": "1",
+  "attendance": 73300,
+  "referee": "Jo\u00ebl Dum\u00e9"
  },
  {
   "date": "2001-02-04",
@@ -37,15 +1221,531 @@
   "home": {
    "team": "France",
    "score": 16,
-   "scores": []
+   "scores": [
+    {
+     "minute": 11,
+     "type": "Penalty",
+     "player": "Lamaison",
+     "value": 3
+    },
+    {
+     "minute": 32,
+     "type": "Penalty",
+     "player": "Lamaison",
+     "value": 3
+    },
+    {
+     "minute": 41,
+     "type": "Try",
+     "player": "Bernat-Salles",
+     "value": 5
+    },
+    {
+     "minute": 42,
+     "type": "Conversion",
+     "player": "Bernat-Salles",
+     "value": 2
+    },
+    {
+     "minute": 79,
+     "type": "Penalty",
+     "player": "Lamaison",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Xavier Garbajosa",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Philippe Bernat-Salles",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Franck Comba",
+     "on": [
+      0
+     ],
+     "off": [
+      69
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Richard Dourthe",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "David Bory",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Christophe Lamaison",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Fabien Galthi\u00e9",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Christophe Juillet",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Olivier Magne",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Christophe Moni",
+     "on": [
+      0
+     ],
+     "off": [
+      50
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Fabien Pelous",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "David Auradou",
+     "on": [
+      0
+     ],
+     "off": [
+      50
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Pieter de Villiers",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Rapha\u00ebl Iba\u00f1ez",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Sylvain Marconnet",
+     "on": [
+      0
+     ],
+     "off": [
+      49
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Olivier Azam",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Christian Califano",
+     "on": [
+      49
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Abdelatif Benazzi",
+     "on": [
+      50
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Serge Betsen",
+     "on": [
+      50
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "G\u00e9rald Merceron",
+     "on": [
+      69
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "21": {
+     "name": "Philippe Carbonneau",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "22": {
+     "name": "Christophe Dominici",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    }
+   }
   },
   "away": {
    "team": "Scotland",
    "score": 6,
-   "scores": []
+   "scores": [
+    {
+     "minute": 7,
+     "type": "Penalty",
+     "player": "Logan",
+     "value": 3
+    },
+    {
+     "minute": 14,
+     "type": "Penalty",
+     "player": "Logan",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Chris Paterson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Cameron Murray",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "James McLaren",
+     "on": [
+      0
+     ],
+     "off": [
+      67
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "John Leslie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Kenny Logan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Gregor Townsend",
+     "on": [
+      0
+     ],
+     "off": [
+      4
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Andy Nicol",
+     "on": [
+      0
+     ],
+     "off": [
+      65
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Jon Petrie",
+     "on": [
+      0
+     ],
+     "off": [
+      71
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Budge Pountney",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Martin Leslie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [
+      37
+     ],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Richard Metcalfe",
+     "on": [
+      0
+     ],
+     "off": [
+      20
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Scott Murray",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Mattie Stewart",
+     "on": [
+      0
+     ],
+     "off": [
+      52
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Gordon Bulloch",
+     "on": [
+      0
+     ],
+     "off": [
+      65
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Tom Smith",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Robbie Russell",
+     "on": [
+      65
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Gordon McIlwham",
+     "on": [
+      52
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Stuart Grimes",
+     "on": [
+      20
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Jason White",
+     "on": [
+      71
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Bryan Redpath",
+     "on": [
+      65
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Duncan Hodge",
+     "on": [
+      4
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Alan Bulloch",
+     "on": [
+      67
+     ],
+     "off": [
+      29
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "1"
+  "round": "1",
+  "attendance": 80000,
+  "referee": "Stuart Dickinson"
  },
  {
   "date": "2001-02-17",
@@ -53,15 +1753,555 @@
   "home": {
    "team": "Ireland",
    "score": 22,
-   "scores": []
+   "scores": [
+    {
+     "minute": 4,
+     "type": "Penalty",
+     "player": "O'Gara",
+     "value": 3
+    },
+    {
+     "minute": 28,
+     "type": "Penalty",
+     "player": "O'Gara",
+     "value": 3
+    },
+    {
+     "minute": 40,
+     "type": "Penalty",
+     "player": "O'Gara",
+     "value": 3
+    },
+    {
+     "minute": 43,
+     "type": "Penalty",
+     "player": "O'Gara",
+     "value": 3
+    },
+    {
+     "minute": 47,
+     "type": "Try",
+     "player": "O'Driscoll",
+     "value": 5
+    },
+    {
+     "minute": 48,
+     "type": "Conversion",
+     "player": "O'Driscoll",
+     "value": 2
+    },
+    {
+     "minute": 54,
+     "type": "Penalty",
+     "player": "O'Gara",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Girvan Dempsey",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Denis Hickie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Brian O'Driscoll",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Rob Henderson",
+     "on": [
+      0
+     ],
+     "off": [
+      74
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Tyrone Howe",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Ronan O'Gara",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Peter Stringer",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Anthony Foley",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "David Wallace",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Alan Quinlan",
+     "on": [
+      0
+     ],
+     "off": [
+      72
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Malcolm O'Kelly",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Mick Galwey",
+     "on": [
+      0
+     ],
+     "off": [
+      72
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "John Hayes",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Keith Wood",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Peter Clohessy",
+     "on": [
+      0
+     ],
+     "off": [
+      72
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Frankie Sheahan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Emmet Byrne",
+     "on": [
+      72
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Gary Longwell",
+     "on": [
+      72
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Andy Ward",
+     "on": [
+      72
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Brian O'Meara",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "David Humphreys",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Kevin Maggs",
+     "on": [
+      74
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    }
+   }
   },
   "away": {
    "team": "France",
    "score": 15,
-   "scores": []
+   "scores": [
+    {
+     "minute": 18,
+     "type": "Penalty",
+     "player": "Lamaison",
+     "value": 3
+    },
+    {
+     "minute": 60,
+     "type": "Try",
+     "player": "Pelous",
+     "value": 5
+    },
+    {
+     "minute": 61,
+     "type": "Conversion",
+     "player": "Pelous",
+     "value": 2
+    },
+    {
+     "minute": 71,
+     "type": "Try",
+     "player": "Bernat-Salles",
+     "value": 5
+    },
+    {
+     "minute": 72,
+     "type": "Missed conversion",
+     "player": "Bernat-Salles",
+     "value": 0
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Xavier Garbajosa",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Philippe Bernat-Salles",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Richard Dourthe",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Franck Comba",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "David Bory",
+     "on": [
+      0
+     ],
+     "off": [
+      69
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Christophe Lamaison",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [
+      32
+     ],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Philippe Carbonneau",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Christophe Juillet",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Olivier Magne",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Christophe Moni",
+     "on": [
+      0
+     ],
+     "off": [
+      69
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Fabien Pelous",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "David Auradou",
+     "on": [
+      0
+     ],
+     "off": [
+      62
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Pieter de Villiers",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Rapha\u00ebl Iba\u00f1ez",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Sylvain Marconnet",
+     "on": [
+      0
+     ],
+     "off": [
+      62
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Olivier Azam",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Christian Califano",
+     "on": [
+      62
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Abdelatif Benazzi",
+     "on": [
+      62
+     ],
+     "off": [
+      23
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Serge Betsen",
+     "on": [
+      69
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Christophe Laussucq",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "G\u00e9rald Merceron",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Christophe Dominici",
+     "on": [
+      69
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "2"
+  "round": "2",
+  "attendance": 47500,
+  "referee": "Scott Young (rugby union)"
  },
  {
   "date": "2001-02-17",
@@ -69,15 +2309,565 @@
   "home": {
    "team": "Scotland",
    "score": 28,
-   "scores": []
+   "scores": [
+    {
+     "minute": 10,
+     "type": "Penalty",
+     "player": "Logan",
+     "value": 3
+    },
+    {
+     "minute": 35,
+     "type": "Penalty",
+     "player": "Logan",
+     "value": 3
+    },
+    {
+     "minute": 45,
+     "type": "Try",
+     "player": "Paterson",
+     "value": 5
+    },
+    {
+     "minute": 46,
+     "type": "Conversion",
+     "player": "Paterson",
+     "value": 2
+    },
+    {
+     "minute": 62,
+     "type": "Penalty",
+     "player": "Logan",
+     "value": 3
+    },
+    {
+     "minute": 72,
+     "type": "Try",
+     "player": "McLaren",
+     "value": 5
+    },
+    {
+     "minute": 73,
+     "type": "Missed conversion",
+     "player": "McLaren",
+     "value": 0
+    },
+    {
+     "minute": 75,
+     "type": "Try",
+     "player": "T. Smith",
+     "value": 5
+    },
+    {
+     "minute": 76,
+     "type": "Conversion",
+     "player": "T. Smith",
+     "value": 2
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Chris Paterson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Cameron Murray",
+     "on": [
+      0
+     ],
+     "off": [
+      66
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "James McLaren",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "John Leslie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Kenny Logan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Duncan Hodge",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Andy Nicol",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Jon Petrie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Budge Pountney",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Martin Leslie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Richard Metcalfe",
+     "on": [
+      0
+     ],
+     "off": [
+      66
+     ],
+     "reds": [],
+     "yellows": [
+      27
+     ],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Scott Murray",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Mattie Stewart",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Gordon Bulloch",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Tom Smith",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Steve Scott",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Gordon McIlwham",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Stuart Grimes",
+     "on": [
+      66
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Jason White",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Bryan Redpath",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Alan Bulloch",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "22": {
+     "name": "James Craig",
+     "on": [
+      66
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    }
+   }
   },
   "away": {
    "team": "Wales",
    "score": 28,
-   "scores": []
+   "scores": [
+    {
+     "minute": 7,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    },
+    {
+     "minute": 20,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    },
+    {
+     "minute": 27,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    },
+    {
+     "minute": 42,
+     "type": "Try",
+     "player": "M. Taylor",
+     "value": 5
+    },
+    {
+     "minute": 43,
+     "type": "Conversion",
+     "player": "M. Taylor",
+     "value": 2
+    },
+    {
+     "minute": 66,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Rhys Williams",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Mark Jones",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Mark Taylor",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Scott Gibbs",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Dafydd James",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Neil Jenkins",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Rob Howley",
+     "on": [
+      0
+     ],
+     "off": [
+      62
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Scott Quinnell",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Martyn Williams",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Colin Charvis",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Andy Moore",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Ian Gough",
+     "on": [
+      0
+     ],
+     "off": [
+      62
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Dai Young",
+     "on": [
+      0
+     ],
+     "off": [
+      78
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Robin McBryde",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Darren Morris",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Garin Jenkins",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Spencer John",
+     "on": [
+      78
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Craig Quinnell",
+     "on": [
+      62
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Geraint Lewis",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Rupert Moon",
+     "on": [
+      62
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Allan Bateman",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "22": {
+     "name": "Gareth Thomas",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "2"
+  "round": "2",
+  "attendance": 49000,
+  "referee": "Steve Lander"
  },
  {
   "date": "2001-02-17",
@@ -85,15 +2875,667 @@
   "home": {
    "team": "England",
    "score": 80,
-   "scores": []
+   "scores": [
+    {
+     "minute": 9,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 13,
+     "type": "Try",
+     "player": "Healey",
+     "value": 5
+    },
+    {
+     "minute": 14,
+     "type": "Conversion",
+     "player": "Healey",
+     "value": 2
+    },
+    {
+     "minute": 18,
+     "type": "Try",
+     "player": "Healey",
+     "value": 5
+    },
+    {
+     "minute": 19,
+     "type": "Conversion",
+     "player": "Healey",
+     "value": 2
+    },
+    {
+     "minute": 31,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 34,
+     "type": "Try",
+     "player": "Balshaw",
+     "value": 5
+    },
+    {
+     "minute": 35,
+     "type": "Conversion",
+     "player": "Balshaw",
+     "value": 2
+    },
+    {
+     "minute": 38,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 40,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 41,
+     "type": "Try",
+     "player": "Cohen",
+     "value": 5
+    },
+    {
+     "minute": 42,
+     "type": "Conversion",
+     "player": "Cohen",
+     "value": 2
+    },
+    {
+     "minute": 55,
+     "type": "Try",
+     "player": "Regan",
+     "value": 5
+    },
+    {
+     "minute": 56,
+     "type": "Conversion",
+     "player": "Regan",
+     "value": 2
+    },
+    {
+     "minute": 61,
+     "type": "Try",
+     "player": "Worsley",
+     "value": 5
+    },
+    {
+     "minute": 62,
+     "type": "Conversion",
+     "player": "Worsley",
+     "value": 2
+    },
+    {
+     "minute": 69,
+     "type": "Try",
+     "player": "Greenwood",
+     "value": 5
+    },
+    {
+     "minute": 70,
+     "type": "Conversion",
+     "player": "Greenwood",
+     "value": 2
+    },
+    {
+     "minute": 75,
+     "type": "Try",
+     "player": "Balshaw",
+     "value": 5
+    },
+    {
+     "minute": 76,
+     "type": "Conversion",
+     "player": "Balshaw",
+     "value": 2
+    },
+    {
+     "minute": 78,
+     "type": "Try",
+     "player": "Wilkinson",
+     "value": 5
+    },
+    {
+     "minute": 79,
+     "type": "Conversion",
+     "player": "Wilkinson",
+     "value": 2
+    },
+    {
+     "minute": 79,
+     "type": "Try",
+     "player": "Dallaglio",
+     "value": 5
+    },
+    {
+     "minute": 80,
+     "type": "Missed conversion",
+     "player": "Dallaglio",
+     "value": 0
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Iain Balshaw",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Austin Healey",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Will Greenwood",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Mike Catt",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Ben Cohen",
+     "on": [
+      0
+     ],
+     "off": [
+      50
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Jonny Wilkinson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Matt Dawson",
+     "on": [
+      0
+     ],
+     "off": [
+      57
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Lawrence Dallaglio",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Neil Back",
+     "on": [
+      0
+     ],
+     "off": [
+      50
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Richard Hill",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Danny Grewcock",
+     "on": [
+      0
+     ],
+     "off": [
+      73
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Martin Johnson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Phil Vickery",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Dorian West",
+     "on": [
+      0
+     ],
+     "off": [
+      50
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Jason Leonard",
+     "on": [
+      0
+     ],
+     "off": [
+      68
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Mark Regan",
+     "on": [
+      50
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Trevor Woodman",
+     "on": [
+      68
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Joe Worsley",
+     "on": [
+      50
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "19": {
+     "name": "Martin Corry",
+     "on": [
+      73
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "20": {
+     "name": "Kyran Bracken",
+     "on": [
+      57
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Mike Tindall",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "22": {
+     "name": "Jason Robinson",
+     "on": [
+      50
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    }
+   }
   },
   "away": {
    "team": "Italy",
    "score": 23,
-   "scores": []
+   "scores": [
+    {
+     "minute": 5,
+     "type": "Try",
+     "player": "Dallan",
+     "value": 5
+    },
+    {
+     "minute": 6,
+     "type": "Conversion",
+     "player": "Dallan",
+     "value": 2
+    },
+    {
+     "minute": 16,
+     "type": "Penalty",
+     "player": "Scanavacca",
+     "value": 3
+    },
+    {
+     "minute": 23,
+     "type": "Try",
+     "player": "Checchinato",
+     "value": 5
+    },
+    {
+     "minute": 24,
+     "type": "Conversion",
+     "player": "Checchinato",
+     "value": 2
+    },
+    {
+     "minute": 27,
+     "type": "Penalty",
+     "player": "Scanavacca",
+     "value": 3
+    },
+    {
+     "minute": 40,
+     "type": "Penalty",
+     "player": "Scanavacca",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Andrea Scanavacca",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Luca Martin",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Cristian Stoica",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Walter Pozzebon",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [
+      54
+     ],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Denis Dallan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Giovanni Raineri",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Juan Manuel Queirolo",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Carlo Checchinato",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Mauro Bergamasco",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Carlo Caione",
+     "on": [
+      0
+     ],
+     "off": [
+      68
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Wim Visser",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Andrea Gritti",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Andrea Muraro",
+     "on": [
+      0
+     ],
+     "off": [
+      46
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Alessandro Moscardi",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Andrea Lo Cicero",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Giampiero de Carli",
+     "on": [
+      46
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "17": {
+     "name": "Tino Paoletti",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Andrea de Rossi",
+     "on": [
+      68
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "19": {
+     "name": "David Dal Maso",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Matteo Mazzantini",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Ramiro Pez",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Marco Rivaro",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "2"
+  "round": "2",
+  "attendance": 75000,
+  "referee": "Stuart Dickinson"
  },
  {
   "date": "2001-03-03",
@@ -101,15 +3543,569 @@
   "home": {
    "team": "England",
    "score": 43,
-   "scores": []
+   "scores": [
+    {
+     "minute": 6,
+     "type": "Try",
+     "player": "Dallaglio",
+     "value": 5
+    },
+    {
+     "minute": 7,
+     "type": "Missed conversion",
+     "player": "Dallaglio",
+     "value": 0
+    },
+    {
+     "minute": 10,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 35,
+     "type": "Try",
+     "player": "Hill",
+     "value": 5
+    },
+    {
+     "minute": 36,
+     "type": "Conversion",
+     "player": "Hill",
+     "value": 2
+    },
+    {
+     "minute": 40,
+     "type": "Try",
+     "player": "Dallaglio",
+     "value": 5
+    },
+    {
+     "minute": 41,
+     "type": "Conversion",
+     "player": "Dallaglio",
+     "value": 2
+    },
+    {
+     "minute": 44,
+     "type": "Try",
+     "player": "Balshaw",
+     "value": 5
+    },
+    {
+     "minute": 45,
+     "type": "Conversion",
+     "player": "Balshaw",
+     "value": 2
+    },
+    {
+     "minute": 61,
+     "type": "Try",
+     "player": "Balshaw",
+     "value": 5
+    },
+    {
+     "minute": 62,
+     "type": "Conversion",
+     "player": "Balshaw",
+     "value": 2
+    },
+    {
+     "minute": 77,
+     "type": "Try",
+     "player": "Greenwood",
+     "value": 5
+    },
+    {
+     "minute": 78,
+     "type": "Conversion",
+     "player": "Greenwood",
+     "value": 2
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Iain Balshaw",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Austin Healey",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Will Greenwood",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Mike Catt",
+     "on": [
+      0
+     ],
+     "off": [
+      62
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Ben Cohen",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Jonny Wilkinson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Matt Dawson",
+     "on": [
+      0
+     ],
+     "off": [
+      73
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Lawrence Dallaglio",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Neil Back",
+     "on": [
+      0
+     ],
+     "off": [
+      67
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Richard Hill",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Danny Grewcock",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Martin Johnson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Phil Vickery",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Dorian West",
+     "on": [
+      0
+     ],
+     "off": [
+      40
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Jason Leonard",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Mark Regan",
+     "on": [
+      40
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Trevor Woodman",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Joe Worsley",
+     "on": [
+      67
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "19": {
+     "name": "Martin Corry",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "20": {
+     "name": "Kyran Bracken",
+     "on": [
+      73
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Matt Perry",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Jason Robinson",
+     "on": [
+      62
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    }
+   }
   },
   "away": {
    "team": "Scotland",
    "score": 3,
-   "scores": []
+   "scores": [
+    {
+     "minute": 13,
+     "type": "Penalty",
+     "player": "Hodge",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Chris Paterson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Cameron Murray",
+     "on": [
+      0
+     ],
+     "off": [
+      68
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Alan Bulloch",
+     "on": [
+      0
+     ],
+     "off": [
+      75
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "John Leslie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Kenny Logan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Duncan Hodge",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Andy Nicol",
+     "on": [
+      0
+     ],
+     "off": [
+      60
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Simon Taylor",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Budge Pountney",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [
+      50
+     ],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Martin Leslie",
+     "on": [
+      0
+     ],
+     "off": [
+      78
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Richard Metcalfe",
+     "on": [
+      0
+     ],
+     "off": [
+      46
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Scott Murray",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Mattie Stewart",
+     "on": [
+      0
+     ],
+     "off": [
+      45
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Gordon Bulloch",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Tom Smith",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Steve Scott",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Gordon McIlwham",
+     "on": [
+      45
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Stuart Grimes",
+     "on": [
+      46
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Jon Petrie",
+     "on": [
+      78
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Bryan Redpath",
+     "on": [
+      60
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "James McLaren",
+     "on": [
+      75
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "22": {
+     "name": "James Craig",
+     "on": [
+      68
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    }
+   }
   },
   "tournament": "Six Nations / Calcutta Cup",
-  "round": "3"
+  "round": "3",
+  "attendance": 75000,
+  "referee": "Robert Davies (rugby union)"
  },
  {
   "date": "2001-03-03",
@@ -117,15 +4113,561 @@
   "home": {
    "team": "Italy",
    "score": 19,
-   "scores": []
+   "scores": [
+    {
+     "minute": 10,
+     "type": "Penalty",
+     "player": "Dominguez",
+     "value": 3
+    },
+    {
+     "minute": 16,
+     "type": "Penalty",
+     "player": "Dominguez",
+     "value": 3
+    },
+    {
+     "minute": 27,
+     "type": "Penalty",
+     "player": "Dominguez",
+     "value": 3
+    },
+    {
+     "minute": 48,
+     "type": "Penalty",
+     "player": "Dominguez",
+     "value": 3
+    },
+    {
+     "minute": 70,
+     "type": "Try",
+     "player": "Perziano",
+     "value": 5
+    },
+    {
+     "minute": 71,
+     "type": "Conversion",
+     "player": "Perziano",
+     "value": 2
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Cristian Stoica",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Massimiliano Perziano",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Walter Pozzebon",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Manuel Dallan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Denis Dallan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Diego Dom\u00ednguez",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Alessandro Troncon",
+     "on": [
+      0
+     ],
+     "off": [
+      65
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Carlo Checchinato",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Mauro Bergamasco",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Aaron Persico",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Andrea Gritti",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Wim Visser",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Tino Paoletti",
+     "on": [
+      0
+     ],
+     "off": [
+      46
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Alessandro Moscardi",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Andrea Lo Cicero",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Giampiero de Carli",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "17": {
+     "name": "Franco Properzi",
+     "on": [
+      46
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "David Dal Maso",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "19": {
+     "name": "Carlo Caione",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Juan Manuel Queirolo",
+     "on": [
+      65
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Andrea Scanavacca",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Luca Martin",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    }
+   }
   },
   "away": {
    "team": "France",
    "score": 30,
-   "scores": []
+   "scores": [
+    {
+     "minute": 13,
+     "type": "Try",
+     "player": "Sadourny",
+     "value": 5
+    },
+    {
+     "minute": 14,
+     "type": "Conversion",
+     "player": "Sadourny",
+     "value": 2
+    },
+    {
+     "minute": 24,
+     "type": "Try",
+     "player": "Bernat-Salles",
+     "value": 5
+    },
+    {
+     "minute": 25,
+     "type": "Conversion",
+     "player": "Bernat-Salles",
+     "value": 2
+    },
+    {
+     "minute": 45,
+     "type": "Penalty",
+     "player": "Lamaison",
+     "value": 3
+    },
+    {
+     "minute": 58,
+     "type": "Penalty",
+     "player": "Lamaison",
+     "value": 3
+    },
+    {
+     "minute": 63,
+     "type": "Penalty",
+     "player": "Lamaison",
+     "value": 3
+    },
+    {
+     "minute": 77,
+     "type": "Try",
+     "player": "Bonetti",
+     "value": 5
+    },
+    {
+     "minute": 78,
+     "type": "Conversion",
+     "player": "Bonetti",
+     "value": 2
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Jean-Luc Sadourny",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Philippe Bernat-Salles",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "S\u00e9bastien Bonetti",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Thomas Lombard",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Christophe Dominici",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Christophe Lamaison",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Fabien Galthi\u00e9",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Christophe Juillet",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Olivier Magne",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Christophe Moni",
+     "on": [
+      0
+     ],
+     "off": [
+      40
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Fabien Pelous",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "David Auradou",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Pieter de Villiers",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Rapha\u00ebl Iba\u00f1ez",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Christian Califano",
+     "on": [
+      0
+     ],
+     "off": [
+      51
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Fabrice Landreau",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Sylvain Marconnet",
+     "on": [
+      51
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Abdelatif Benazzi",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Serge Betsen",
+     "on": [
+      40
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Philippe Carbonneau",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "G\u00e9rald Merceron",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "David Bory",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "3"
+  "round": "3",
+  "attendance": 24973,
+  "referee": "Rugby Football Union"
  },
  {
   "date": "2001-03-17",
@@ -133,15 +4675,559 @@
   "home": {
    "team": "Scotland",
    "score": 23,
-   "scores": []
+   "scores": [
+    {
+     "minute": 18,
+     "type": "Penalty",
+     "player": "Hodge",
+     "value": 3
+    },
+    {
+     "minute": 42,
+     "type": "Penalty",
+     "player": "Hodge",
+     "value": 3
+    },
+    {
+     "minute": 46,
+     "type": "Penalty",
+     "player": "Hodge",
+     "value": 3
+    },
+    {
+     "minute": 52,
+     "type": "Try",
+     "player": "T. Smith",
+     "value": 5
+    },
+    {
+     "minute": 53,
+     "type": "Missed conversion",
+     "player": "T. Smith",
+     "value": 0
+    },
+    {
+     "minute": 62,
+     "type": "Penalty",
+     "player": "Hodge",
+     "value": 3
+    },
+    {
+     "minute": 73,
+     "type": "Penalty",
+     "player": "Hodge",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Chris Paterson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "James Craig",
+     "on": [
+      0
+     ],
+     "off": [
+      42
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Gregor Townsend",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "John Leslie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Kenny Logan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Duncan Hodge",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Bryan Redpath",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Simon Taylor",
+     "on": [
+      0
+     ],
+     "off": [
+      71
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Budge Pountney",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Martin Leslie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Stuart Grimes",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Scott Murray",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Mattie Stewart",
+     "on": [
+      0
+     ],
+     "off": [
+      40
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Gordon Bulloch",
+     "on": [
+      0
+     ],
+     "off": [
+      74
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Tom Smith",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Steve Scott",
+     "on": [
+      74
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Gordon McIlwham",
+     "on": [
+      40
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Richard Metcalfe",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Jon Petrie",
+     "on": [
+      71
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Andy Nicol",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Glenn Metcalfe",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "22": {
+     "name": "Cameron Murray",
+     "on": [
+      42
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    }
+   }
   },
   "away": {
    "team": "Italy",
    "score": 19,
-   "scores": []
+   "scores": [
+    {
+     "minute": 24,
+     "type": "Try",
+     "player": "Ma. Bergamasco",
+     "value": 5
+    },
+    {
+     "minute": 25,
+     "type": "Conversion",
+     "player": "Ma. Bergamasco",
+     "value": 2
+    },
+    {
+     "minute": 31,
+     "type": "Penalty",
+     "player": "Dominguez",
+     "value": 3
+    },
+    {
+     "minute": 43,
+     "type": "Penalty",
+     "player": "Dominguez",
+     "value": 3
+    },
+    {
+     "minute": 56,
+     "type": "Penalty",
+     "player": "Dominguez",
+     "value": 3
+    },
+    {
+     "minute": 60,
+     "type": "Penalty",
+     "player": "Dominguez",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Cristian Stoica",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Massimiliano Perziano",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Walter Pozzebon",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Manuel Dallan",
+     "on": [
+      0
+     ],
+     "off": [
+      44
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Luca Martin",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Diego Dom\u00ednguez",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Filippo Frati",
+     "on": [
+      0
+     ],
+     "off": [
+      27
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Carlo Checchinato",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [
+      45
+     ],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Mauro Bergamasco",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Aaron Persico",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Andrea Gritti",
+     "on": [
+      0
+     ],
+     "off": [
+      58
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Wim Visser",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Franco Properzi",
+     "on": [
+      0
+     ],
+     "off": [
+      40
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Alessandro Moscardi",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Andrea Lo Cicero",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Giampiero de Carli",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "17": {
+     "name": "Salvatore Perugini",
+     "on": [
+      40
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Carlo Caione",
+     "on": [
+      58
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "19": {
+     "name": "Andrea Benatti",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Matteo Mazzantini",
+     "on": [
+      27
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Giovanni Raineri",
+     "on": [
+      44
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "22": {
+     "name": "Andrea Scanavacca",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "4"
+  "round": "4",
+  "attendance": 60708,
+  "referee": "Jo\u00ebl Dum\u00e9"
  },
  {
   "date": "2001-03-17",
@@ -149,15 +5235,609 @@
   "home": {
    "team": "France",
    "score": 35,
-   "scores": []
+   "scores": [
+    {
+     "minute": 7,
+     "type": "Try",
+     "player": "Bonetti",
+     "value": 5
+    },
+    {
+     "minute": 8,
+     "type": "Conversion",
+     "player": "Bonetti",
+     "value": 2
+    },
+    {
+     "minute": 10,
+     "type": "Penalty",
+     "player": "Merceron",
+     "value": 3
+    },
+    {
+     "minute": 15,
+     "type": "Penalty",
+     "player": "Merceron",
+     "value": 3
+    },
+    {
+     "minute": 25,
+     "type": "Penalty",
+     "player": "Merceron",
+     "value": 3
+    },
+    {
+     "minute": 30,
+     "type": "Penalty",
+     "player": "Merceron",
+     "value": 3
+    },
+    {
+     "minute": 49,
+     "type": "Penalty",
+     "player": "Merceron",
+     "value": 3
+    },
+    {
+     "minute": 59,
+     "type": "Try",
+     "player": "Bernat-Salles",
+     "value": 5
+    },
+    {
+     "minute": 60,
+     "type": "Conversion",
+     "player": "Bernat-Salles",
+     "value": 2
+    },
+    {
+     "minute": 65,
+     "type": "Penalty",
+     "player": "Merceron",
+     "value": 3
+    },
+    {
+     "minute": 72,
+     "type": "Penalty",
+     "player": "Merceron",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Jean-Luc Sadourny",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Philippe Bernat-Salles",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "S\u00e9bastien Bonetti",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Thomas Lombard",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Christophe Dominici",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "G\u00e9rald Merceron",
+     "on": [
+      0
+     ],
+     "off": [
+      42
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Fabien Galthi\u00e9",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Christophe Juillet",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Olivier Magne",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Christophe Moni",
+     "on": [
+      0
+     ],
+     "off": [
+      60
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "David Auradou",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Fabien Pelous",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Pieter de Villiers",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Rapha\u00ebl Iba\u00f1ez",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Christian Califano",
+     "on": [
+      0
+     ],
+     "off": [
+      71
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Fabrice Landreau",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Sylvain Marconnet",
+     "on": [
+      71
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Lionel Nallet",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Serge Betsen",
+     "on": [
+      60
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Philippe Carbonneau",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Christophe Lamaison",
+     "on": [
+      42
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "P\u00e9pito Elhorga",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    }
+   }
   },
   "away": {
    "team": "Wales",
    "score": 43,
-   "scores": []
+   "scores": [
+    {
+     "minute": 14,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    },
+    {
+     "minute": 27,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    },
+    {
+     "minute": 33,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    },
+    {
+     "minute": 36,
+     "type": "Try",
+     "player": "Howley",
+     "value": 5
+    },
+    {
+     "minute": 37,
+     "type": "Conversion",
+     "player": "Howley",
+     "value": 2
+    },
+    {
+     "minute": 46,
+     "type": "Try",
+     "player": "Quinnell",
+     "value": 5
+    },
+    {
+     "minute": 47,
+     "type": "Conversion",
+     "player": "Quinnell",
+     "value": 2
+    },
+    {
+     "minute": 52,
+     "type": "Try",
+     "player": "James",
+     "value": 5
+    },
+    {
+     "minute": 53,
+     "type": "Conversion",
+     "player": "James",
+     "value": 2
+    },
+    {
+     "minute": 80,
+     "type": "Try",
+     "player": "Jenkins",
+     "value": 5
+    },
+    {
+     "minute": 81,
+     "type": "Conversion",
+     "player": "Jenkins",
+     "value": 2
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Rhys Williams",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Gareth Thomas",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Mark Taylor",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Scott Gibbs",
+     "on": [
+      0
+     ],
+     "off": [
+      50
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Dafydd James",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Neil Jenkins",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Rob Howley",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Scott Quinnell",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Martyn Williams",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Colin Charvis",
+     "on": [
+      0
+     ],
+     "off": [
+      63
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Andy Moore",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Ian Gough",
+     "on": [
+      0
+     ],
+     "off": [
+      76
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Dai Young",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Robin McBryde",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Darren Morris",
+     "on": [
+      0
+     ],
+     "off": [
+      72
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Andrew Lewis",
+     "on": [
+      72
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Chris Anthony",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Craig Quinnell",
+     "on": [
+      76
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Geraint Lewis",
+     "on": [
+      63
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Gareth Cooper",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Stephen Jones",
+     "on": [
+      50
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Allan Bateman",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "4"
+  "round": "4",
+  "attendance": 78000,
+  "referee": "Alan Lewis (rugby union and cricket)"
  },
  {
   "date": "2001-04-07",
@@ -165,15 +5845,601 @@
   "home": {
    "team": "England",
    "score": 48,
-   "scores": []
+   "scores": [
+    {
+     "minute": 5,
+     "type": "Try",
+     "player": "Greenwood",
+     "value": 5
+    },
+    {
+     "minute": 6,
+     "type": "Conversion",
+     "player": "Greenwood",
+     "value": 2
+    },
+    {
+     "minute": 11,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 37,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 43,
+     "type": "Try",
+     "player": "Hill",
+     "value": 5
+    },
+    {
+     "minute": 44,
+     "type": "Conversion",
+     "player": "Hill",
+     "value": 2
+    },
+    {
+     "minute": 53,
+     "type": "Try",
+     "player": "Balshaw",
+     "value": 5
+    },
+    {
+     "minute": 54,
+     "type": "Conversion",
+     "player": "Balshaw",
+     "value": 2
+    },
+    {
+     "minute": 62,
+     "type": "Try",
+     "player": "Greening",
+     "value": 5
+    },
+    {
+     "minute": 63,
+     "type": "Conversion",
+     "player": "Greening",
+     "value": 2
+    },
+    {
+     "minute": 69,
+     "type": "Try",
+     "player": "Catt",
+     "value": 5
+    },
+    {
+     "minute": 70,
+     "type": "Conversion",
+     "player": "Catt",
+     "value": 2
+    },
+    {
+     "minute": 74,
+     "type": "Try",
+     "player": "Perry",
+     "value": 5
+    },
+    {
+     "minute": 75,
+     "type": "Conversion",
+     "player": "Perry",
+     "value": 2
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Iain Balshaw",
+     "on": [
+      0
+     ],
+     "off": [
+      70
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Austin Healey",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Will Greenwood",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Mike Catt",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Ben Cohen",
+     "on": [
+      0
+     ],
+     "off": [
+      52
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Jonny Wilkinson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Matt Dawson",
+     "on": [
+      0
+     ],
+     "off": [
+      76
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Lawrence Dallaglio",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Neil Back",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Richard Hill",
+     "on": [
+      0
+     ],
+     "off": [
+      71
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Steve Borthwick",
+     "on": [
+      72
+     ],
+     "off": [
+      27
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Martin Johnson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Julian White",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Phil Greening",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Jason Leonard",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Dorian West",
+     "on": [
+      18
+     ],
+     "off": [
+      25
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "David Flatman",
+     "on": [
+      36
+     ],
+     "off": [
+      40
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Joe Worsley",
+     "on": [
+      71
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "19": {
+     "name": "Martin Corry",
+     "on": [
+      27
+     ],
+     "off": [
+      72
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "20": {
+     "name": "Kyran Bracken",
+     "on": [
+      76
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Matt Perry",
+     "on": [
+      70
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Jason Robinson",
+     "on": [
+      52
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    }
+   }
   },
   "away": {
    "team": "France",
    "score": 19,
-   "scores": []
+   "scores": [
+    {
+     "minute": 12,
+     "type": "Try",
+     "player": "Bernat-Salles",
+     "value": 5
+    },
+    {
+     "minute": 13,
+     "type": "Conversion",
+     "player": "Bernat-Salles",
+     "value": 2
+    },
+    {
+     "minute": 16,
+     "type": "Penalty",
+     "player": "Merceron",
+     "value": 3
+    },
+    {
+     "minute": 26,
+     "type": "Penalty",
+     "player": "Merceron",
+     "value": 3
+    },
+    {
+     "minute": 30,
+     "type": "Penalty",
+     "player": "Merceron",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Jean-Luc Sadourny",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Philippe Bernat-Salles",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "St\u00e9phane Glas",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Xavier Garbajosa",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Christophe Dominici",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "G\u00e9rald Merceron",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Fabien Galthi\u00e9",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Fabien Pelous",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Olivier Magne",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Christophe Milh\u00e8res",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Abdelatif Benazzi",
+     "on": [
+      0
+     ],
+     "off": [
+      45
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Lionel Nallet",
+     "on": [
+      0
+     ],
+     "off": [
+      45
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Pieter de Villiers",
+     "on": [
+      0
+     ],
+     "off": [
+      75
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Rapha\u00ebl Iba\u00f1ez",
+     "on": [
+      0
+     ],
+     "off": [
+      52
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Sylvain Marconnet",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Fabrice Landreau",
+     "on": [
+      52
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Alessio Galasso",
+     "on": [
+      75
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "David Auradou",
+     "on": [
+      45
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Marc Li\u00e8vremont",
+     "on": [
+      45
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Philippe Carbonneau",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "David Skrela",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Thomas Lombard",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "5"
+  "round": "5",
+  "attendance": 75000,
+  "referee": "Tappe Henning"
  },
  {
   "date": "2001-04-08",
@@ -181,15 +6447,585 @@
   "home": {
    "team": "Italy",
    "score": 23,
-   "scores": []
+   "scores": [
+    {
+     "minute": 1,
+     "type": "Penalty",
+     "player": "Dom\u00ednguez",
+     "value": 3
+    },
+    {
+     "minute": 9,
+     "type": "Penalty",
+     "player": "Dom\u00ednguez",
+     "value": 3
+    },
+    {
+     "minute": 37,
+     "type": "Penalty",
+     "player": "Dom\u00ednguez",
+     "value": 3
+    },
+    {
+     "minute": 40,
+     "type": "Penalty",
+     "player": "Dom\u00ednguez",
+     "value": 3
+    },
+    {
+     "minute": 51,
+     "type": "Penalty",
+     "player": "Dom\u00ednguez",
+     "value": 3
+    },
+    {
+     "minute": 75,
+     "type": "Try",
+     "player": "Checchinato",
+     "value": 5
+    },
+    {
+     "minute": 76,
+     "type": "Missed conversion",
+     "player": "Checchinato",
+     "value": 0
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Cristian Stoica",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [
+      69
+     ],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Massimiliano Perziano",
+     "on": [
+      0
+     ],
+     "off": [
+      79
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Walter Pozzebon",
+     "on": [
+      0
+     ],
+     "off": [
+      79
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Giovanni Raineri",
+     "on": [
+      0
+     ],
+     "off": [
+      50
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Manuel Dallan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Diego Dom\u00ednguez",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Matteo Mazzantini",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Carlo Checchinato",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Mauro Bergamasco",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Aaron Persico",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Andrea Gritti",
+     "on": [
+      0
+     ],
+     "off": [
+      63
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Wim Visser",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Franco Properzi",
+     "on": [
+      0
+     ],
+     "off": [
+      46
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Alessandro Moscardi",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Andrea Lo Cicero",
+     "on": [
+      0
+     ],
+     "off": [
+      77
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Giampiero de Carli",
+     "on": [
+      77
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "17": {
+     "name": "Salvatore Perugini",
+     "on": [
+      46
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Carlo Caione",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "19": {
+     "name": "Maurizio Zaffiri",
+     "on": [
+      63
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Giampiero Mazzi",
+     "on": [
+      79
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Luca Martin",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "22": {
+     "name": "Corrado Pilat",
+     "on": [
+      50
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    }
+   }
   },
   "away": {
    "team": "Wales",
    "score": 33,
-   "scores": []
+   "scores": [
+    {
+     "minute": 6,
+     "type": "Try",
+     "player": "Cooper",
+     "value": 5
+    },
+    {
+     "minute": 7,
+     "type": "Conversion",
+     "player": "Cooper",
+     "value": 2
+    },
+    {
+     "minute": 12,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    },
+    {
+     "minute": 29,
+     "type": "Try",
+     "player": "Gibbs",
+     "value": 5
+    },
+    {
+     "minute": 30,
+     "type": "Conversion",
+     "player": "Gibbs",
+     "value": 2
+    },
+    {
+     "minute": 40,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    },
+    {
+     "minute": 49,
+     "type": "Try",
+     "player": "Gibbs",
+     "value": 5
+    },
+    {
+     "minute": 50,
+     "type": "Conversion",
+     "player": "Gibbs",
+     "value": 2
+    },
+    {
+     "minute": 56,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    },
+    {
+     "minute": 79,
+     "type": "Penalty",
+     "player": "Jenkins",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Rhys Williams",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Gareth Thomas",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Mark Taylor",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Scott Gibbs",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Dafydd James",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Neil Jenkins",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Gareth Cooper",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Scott Quinnell",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Martyn Williams",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Colin Charvis",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Andy Moore",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Ian Gough",
+     "on": [
+      0
+     ],
+     "off": [
+      50
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Dai Young",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Robin McBryde",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Darren Morris",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Andrew Lewis",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Chris Anthony",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Craig Quinnell",
+     "on": [
+      50
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [
+      70
+     ],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Geraint Lewis",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Huw Harries",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Allan Bateman",
+     "on": [
+      34
+     ],
+     "off": [
+      44
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "22": {
+     "name": "Stephen Jones",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "5"
+  "round": "5",
+  "attendance": 25000,
+  "referee": "Paul Honiss"
  },
  {
   "date": "2001-09-22",
@@ -197,15 +7033,561 @@
   "home": {
    "team": "Scotland",
    "score": 32,
-   "scores": []
+   "scores": [
+    {
+     "minute": 21,
+     "type": "Try",
+     "player": "Pountney",
+     "value": 5
+    },
+    {
+     "minute": 22,
+     "type": "Conversion",
+     "player": "Pountney",
+     "value": 2
+    },
+    {
+     "minute": 30,
+     "type": "Penalty",
+     "player": "Paterson",
+     "value": 3
+    },
+    {
+     "minute": 34,
+     "type": "Try",
+     "player": "T. Smith",
+     "value": 5
+    },
+    {
+     "minute": 35,
+     "type": "Conversion",
+     "player": "T. Smith",
+     "value": 2
+    },
+    {
+     "minute": 56,
+     "type": "Try",
+     "player": "Leslie",
+     "value": 5
+    },
+    {
+     "minute": 57,
+     "type": "Conversion",
+     "player": "Leslie",
+     "value": 2
+    },
+    {
+     "minute": 64,
+     "type": "Penalty",
+     "player": "Paterson",
+     "value": 3
+    },
+    {
+     "minute": 74,
+     "type": "Try",
+     "player": "Henderson",
+     "value": 5
+    },
+    {
+     "minute": 75,
+     "type": "Missed conversion",
+     "player": "Henderson",
+     "value": 0
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Glenn Metcalfe",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Jon Steel",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "James McLaren",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "John Leslie",
+     "on": [
+      0
+     ],
+     "off": [
+      61
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Chris Paterson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Gregor Townsend",
+     "on": [
+      0
+     ],
+     "off": [
+      75
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Bryan Redpath",
+     "on": [
+      0
+     ],
+     "off": [
+      75
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Simon Taylor",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Budge Pountney",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Gordon Simpson",
+     "on": [
+      0
+     ],
+     "off": [
+      72
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Scott Murray",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Jason White",
+     "on": [
+      0
+     ],
+     "off": [
+      69
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Mattie Stewart",
+     "on": [
+      0
+     ],
+     "off": [
+      61
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Gordon Bulloch",
+     "on": [
+      0
+     ],
+     "off": [
+      75
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Tom Smith",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Steve Scott",
+     "on": [
+      75
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "George Graham",
+     "on": [
+      61
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Stuart Grimes",
+     "on": [
+      69
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Jon Petrie",
+     "on": [
+      72
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Andy Nicol",
+     "on": [
+      75
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Duncan Hodge",
+     "on": [
+      75
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Andrew Henderson",
+     "on": [
+      61
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    }
+   }
   },
   "away": {
    "team": "Ireland",
    "score": 10,
-   "scores": []
+   "scores": [
+    {
+     "minute": 48,
+     "type": "Penalty",
+     "player": "O'Gara",
+     "value": 3
+    },
+    {
+     "minute": 79,
+     "type": "Try",
+     "player": "Dempsey",
+     "value": 5
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Girvan Dempsey",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Geordan Murphy",
+     "on": [
+      0
+     ],
+     "off": [
+      20
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Brian O'Driscoll",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Shane Horgan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Denis Hickie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Ronan O'Gara",
+     "on": [
+      0
+     ],
+     "off": [
+      61
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Guy Easterby",
+     "on": [
+      0
+     ],
+     "off": [
+      52
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Anthony Foley",
+     "on": [
+      0
+     ],
+     "off": [
+      61
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Kieron Dawson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Simon Easterby",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Malcolm O'Kelly",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Jeremy Davidson",
+     "on": [
+      0
+     ],
+     "off": [
+      71
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "John Hayes",
+     "on": [
+      0
+     ],
+     "off": [
+      32
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Keith Wood",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Peter Clohessy",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Frankie Sheahan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Emmet Byrne",
+     "on": [
+      32
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Gary Longwell",
+     "on": [
+      71
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "David Wallace",
+     "on": [
+      61
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Peter Stringer",
+     "on": [
+      52
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "David Humphreys",
+     "on": [
+      61
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Kevin Maggs",
+     "on": [
+      20
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "5"
+  "round": "5",
+  "attendance": 67500,
+  "referee": "Chris White (rugby union)"
  },
  {
   "date": "2001-10-13",
@@ -213,15 +7595,561 @@
   "home": {
    "team": "Wales",
    "score": 6,
-   "scores": []
+   "scores": [
+    {
+     "minute": 11,
+     "type": "Penalty",
+     "player": "S. Jones",
+     "value": 3
+    },
+    {
+     "minute": 52,
+     "type": "Penalty",
+     "player": "S. Jones",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Kevin Morgan",
+     "on": [
+      0
+     ],
+     "off": [
+      76
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Dafydd James",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Allan Bateman",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Leigh Davies",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Shane Williams",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Stephen Jones",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Rob Howley",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Geraint Lewis",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Brett Sinkinson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Colin Charvis",
+     "on": [
+      0
+     ],
+     "off": [
+      59
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Andy Moore",
+     "on": [
+      0
+     ],
+     "off": [
+      78
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Chris Wyatt",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Dai Young",
+     "on": [
+      0
+     ],
+     "off": [
+      66
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Robin McBryde",
+     "on": [
+      0
+     ],
+     "off": [
+      59
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Iestyn Thomas",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Barry Williams",
+     "on": [
+      59
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Chris Anthony",
+     "on": [
+      66
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Craig Quinnell",
+     "on": [
+      78
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Gavin Thomas",
+     "on": [
+      59
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Dwayne Peel",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Gavin Henson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    },
+    "22": {
+     "name": "Rhys Williams",
+     "on": [
+      76
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    }
+   }
   },
   "away": {
    "team": "Ireland",
    "score": 36,
-   "scores": []
+   "scores": [
+    {
+     "minute": 1,
+     "type": "Penalty",
+     "player": "D. Humphreys",
+     "value": 3
+    },
+    {
+     "minute": 9,
+     "type": "Penalty",
+     "player": "D. Humphreys",
+     "value": 3
+    },
+    {
+     "minute": 15,
+     "type": "Penalty",
+     "player": "D. Humphreys",
+     "value": 3
+    },
+    {
+     "minute": 26,
+     "type": "Penalty",
+     "player": "D. Humphreys",
+     "value": 3
+    },
+    {
+     "minute": 34,
+     "type": "Penalty",
+     "player": "D. Humphreys",
+     "value": 3
+    },
+    {
+     "minute": 73,
+     "type": "Try",
+     "player": "Hickie",
+     "value": 5
+    },
+    {
+     "minute": 74,
+     "type": "Conversion",
+     "player": "Hickie",
+     "value": 2
+    },
+    {
+     "minute": 75,
+     "type": "Try",
+     "player": "O'Driscoll",
+     "value": 5
+    },
+    {
+     "minute": 76,
+     "type": "Conversion",
+     "player": "O'Driscoll",
+     "value": 2
+    },
+    {
+     "minute": 79,
+     "type": "Try",
+     "player": "Horgan",
+     "value": 5
+    },
+    {
+     "minute": 80,
+     "type": "Conversion",
+     "player": "Horgan",
+     "value": 2
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Girvan Dempsey",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Shane Horgan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Brian O'Driscoll",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Kevin Maggs",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Denis Hickie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "David Humphreys",
+     "on": [
+      0
+     ],
+     "off": [
+      76
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Peter Stringer",
+     "on": [
+      0
+     ],
+     "off": [
+      79
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Anthony Foley",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "David Wallace",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Eric Miller",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Malcolm O'Kelly",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Mick Galwey",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "John Hayes",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Keith Wood",
+     "on": [
+      0
+     ],
+     "off": [
+      78
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Peter Clohessy",
+     "on": [
+      0
+     ],
+     "off": [
+      66
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Frankie Sheahan",
+     "on": [
+      78
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Emmet Byrne",
+     "on": [
+      66
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Trevor Brennan",
+     "on": [
+      62
+     ],
+     "off": [
+      72
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Kieron Dawson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Guy Easterby",
+     "on": [
+      79
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Ronan O'Gara",
+     "on": [
+      76
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Mike Mullins",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "3"
+  "round": "3",
+  "attendance": 72500,
+  "referee": "Jonathan Kaplan (rugby union)"
  },
  {
   "date": "2001-10-20",
@@ -229,14 +8157,554 @@
   "home": {
    "team": "Ireland",
    "score": 20,
-   "scores": []
+   "scores": [
+    {
+     "minute": 11,
+     "type": "Penalty",
+     "player": "D. Humphreys",
+     "value": 3
+    },
+    {
+     "minute": 17,
+     "type": "Try",
+     "player": "Wood",
+     "value": 5
+    },
+    {
+     "minute": 18,
+     "type": "Missed conversion",
+     "player": "Wood",
+     "value": 0
+    },
+    {
+     "minute": 29,
+     "type": "Penalty",
+     "player": "D. Humphreys",
+     "value": 3
+    },
+    {
+     "minute": 47,
+     "type": "Penalty",
+     "player": "D. Humphreys",
+     "value": 3
+    },
+    {
+     "minute": 59,
+     "type": "Penalty",
+     "player": "D. Humphreys",
+     "value": 3
+    },
+    {
+     "minute": 72,
+     "type": "Penalty",
+     "player": "D. Humphreys",
+     "value": 3
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Girvan Dempsey",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Shane Horgan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Brian O'Driscoll",
+     "on": [
+      0
+     ],
+     "off": [
+      76
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Kevin Maggs",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Denis Hickie",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "David Humphreys",
+     "on": [
+      0
+     ],
+     "off": [
+      58
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Peter Stringer",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Anthony Foley",
+     "on": [
+      0
+     ],
+     "off": [
+      76
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "David Wallace",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Eric Miller",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Malcolm O'Kelly",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Mick Galwey",
+     "on": [
+      0
+     ],
+     "off": [
+      65
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "John Hayes",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Keith Wood",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Peter Clohessy",
+     "on": [
+      0
+     ],
+     "off": [
+      65
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Frankie Sheahan",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Emmet Byrne",
+     "on": [
+      65
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Trevor Brennan",
+     "on": [
+      65
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Kieron Dawson",
+     "on": [
+      76
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Guy Easterby",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Ronan O'Gara",
+     "on": [
+      58
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "22": {
+     "name": "Mike Mullins",
+     "on": [
+      76
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "CE"
+    }
+   }
   },
   "away": {
    "team": "England",
    "score": 14,
-   "scores": []
+   "scores": [
+    {
+     "minute": 9,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 40,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 52,
+     "type": "Penalty",
+     "player": "Wilkinson",
+     "value": 3
+    },
+    {
+     "minute": 74,
+     "type": "Try",
+     "player": "Healey",
+     "value": 5
+    },
+    {
+     "minute": 75,
+     "type": "Missed conversion",
+     "player": "Healey",
+     "value": 0
+    }
+   ],
+   "lineup": {
+    "15": {
+     "name": "Iain Balshaw",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    },
+    "14": {
+     "name": "Dan Luger",
+     "on": [
+      0
+     ],
+     "off": [
+      60
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "RW"
+    },
+    "13": {
+     "name": "Will Greenwood",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OC"
+    },
+    "12": {
+     "name": "Mike Catt",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "IC"
+    },
+    "11": {
+     "name": "Jason Robinson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LW"
+    },
+    "10": {
+     "name": "Jonny Wilkinson",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FH"
+    },
+    "9": {
+     "name": "Matt Dawson",
+     "on": [
+      0
+     ],
+     "off": [
+      37
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "8": {
+     "name": "Richard Hill",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "N8"
+    },
+    "7": {
+     "name": "Neil Back",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "OF"
+    },
+    "6": {
+     "name": "Martin Corry",
+     "on": [
+      0
+     ],
+     "off": [
+      74
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "BF"
+    },
+    "5": {
+     "name": "Danny Grewcock",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "RL"
+    },
+    "4": {
+     "name": "Simon Shaw",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LL"
+    },
+    "3": {
+     "name": "Julian White",
+     "on": [
+      0
+     ],
+     "off": [
+      74
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "TP"
+    },
+    "2": {
+     "name": "Phil Greening",
+     "on": [
+      0
+     ],
+     "off": [
+      40
+     ],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "1": {
+     "name": "Jason Leonard",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LP"
+    },
+    "16": {
+     "name": "Dorian West",
+     "on": [
+      40
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "HK"
+    },
+    "17": {
+     "name": "Graham Rowntree",
+     "on": [
+      74
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "PR"
+    },
+    "18": {
+     "name": "Steve Borthwick",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "LK"
+    },
+    "19": {
+     "name": "Lewis Moody",
+     "on": [
+      74
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FL"
+    },
+    "20": {
+     "name": "Kyran Bracken",
+     "on": [
+      37
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "SH"
+    },
+    "21": {
+     "name": "Austin Healey",
+     "on": [
+      60
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "WG"
+    },
+    "22": {
+     "name": "Matt Perry",
+     "on": [
+      0
+     ],
+     "off": [],
+     "reds": [],
+     "yellows": [],
+     "position": "FB"
+    }
+   }
   },
   "tournament": "Six Nations",
-  "round": "4"
+  "round": "4",
+  "attendance": 49000,
+  "referee": "Paul Honiss"
  }
 ]

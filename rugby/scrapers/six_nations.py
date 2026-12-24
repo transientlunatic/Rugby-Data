@@ -667,7 +667,7 @@ def clean_team_name(team_str: str) -> str:
         'ARG': 'Argentina', 'AUS': 'Australia', 'ENG': 'England', 'FIJ': 'Fiji',
         'FRA': 'France', 'GEO': 'Georgia', 'IRE': 'Ireland', 'ITA': 'Italy',
         'JPN': 'Japan', 'NAM': 'Namibia', 'NZL': 'New Zealand', 'ROM': 'Romania',
-        'RSA': 'South Africa', 'SAM': 'Samoa', 'SCO': 'Scotland', 'TON': 'Tonga',
+        'RSA': 'South Africa', 'ZAF': 'South Africa', 'SAM': 'Samoa', 'SCO': 'Scotland', 'TON': 'Tonga',
         'URU': 'Uruguay', 'USA': 'United States', 'WAL': 'Wales',
         'CAN': 'Canada', 'CHI': 'Chile', 'CIV': "Ivory Coast", 'ESP': 'Spain',
         'HKG': 'Hong Kong', 'KOR': 'South Korea', 'NED': 'Netherlands',
@@ -675,11 +675,13 @@ def clean_team_name(team_str: str) -> str:
         # Additional codes
         'BEL': 'Belgium', 'BRA': 'Brazil', 'GER': 'Germany', 'KEN': 'Kenya',
         'PAR': 'Paraguay', 'ROU': 'Romania', 'SWI': 'Switzerland', 'TGA': 'Tonga',
-        'UGA': 'Uganda', 'UAE': 'United Arab Emirates'
+        'UGA': 'Uganda', 'UAE': 'United Arab Emirates',
+        'MNE': 'Montenegro', 'GIB': 'Gibraltar', 'CZE': 'Czech Republic', 'NLD': 'Netherlands',
+        'SUI': 'Switzerland'
     }
     
     # Handle {{ru|CODE}} or {{ru-rt|CODE}} format - try both 3-letter and 2-letter codes
-    ru_match = re.search(r'{{[Rr]u(?:-rt)?\|([A-Z]{2,3})}}', team_str)
+    ru_match = re.search(r'{{[Rr]u(?:-rt)?\|([A-Z]{2,3})(?:\|[^}]*)?}}', team_str)
     if ru_match:
         code = ru_match.group(1)
         if code in rugby_codes:
@@ -1269,6 +1271,14 @@ def scrape_championship(year: int, championship_name: str = "Six Nations Champio
         List of match dictionaries in the standard format (matching URC/Celtic format)
     """
     
+    # From 2026 the July and November Tests are the Nations Championship, which has no
+    # "mid-year"/"end-of-year" page of its own.
+    window = ('mid-year' if 'mid-year' in championship_name.lower() else
+              'end-of-year' if 'end-of-year' in championship_name.lower() else None)
+    if window and year >= 2026:
+        from rugby.scrapers.wikipedia_tests import scrape_nations_championship
+        return scrape_nations_championship(year, window)
+
     print(f"Fetching wikitext for {year} {championship_name}...")
     wikitext = get_championship_page_wikitext(year, championship_name)
     

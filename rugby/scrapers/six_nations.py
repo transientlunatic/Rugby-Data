@@ -667,7 +667,7 @@ def clean_team_name(team_str: str) -> str:
         'ARG': 'Argentina', 'AUS': 'Australia', 'ENG': 'England', 'FIJ': 'Fiji',
         'FRA': 'France', 'GEO': 'Georgia', 'IRE': 'Ireland', 'ITA': 'Italy',
         'JPN': 'Japan', 'NAM': 'Namibia', 'NZL': 'New Zealand', 'ROM': 'Romania',
-        'RSA': 'South Africa', 'SAM': 'Samoa', 'SCO': 'Scotland', 'TON': 'Tonga',
+        'RSA': 'South Africa', 'ZAF': 'South Africa', 'SAM': 'Samoa', 'SCO': 'Scotland', 'TON': 'Tonga',
         'URU': 'Uruguay', 'USA': 'United States', 'WAL': 'Wales',
         'CAN': 'Canada', 'CHI': 'Chile', 'CIV': "Ivory Coast", 'ESP': 'Spain',
         'HKG': 'Hong Kong', 'KOR': 'South Korea', 'NED': 'Netherlands',

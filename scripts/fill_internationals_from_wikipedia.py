@@ -25,6 +25,7 @@ import argparse
 import json
 import re
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -100,6 +101,14 @@ def write(path: Path, matches: list) -> None:
     path.write_text(json.dumps(matches, indent=indent))
 
 
+def fetch_page(title: str) -> str:
+    """Wikitext of a page, following a redirect, with a pause to stay under the rate limit."""
+    time.sleep(3)
+    text = fetch_wikitext(title)
+    redirect = re.match(r'\s*#REDIRECT\s*\[\[([^\]#|]+)', text, re.I)
+    return fetch_wikitext(redirect.group(1)) if redirect else text
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('prefix')
@@ -109,6 +118,7 @@ def main():
     ap.add_argument('--since')
     ap.add_argument('--until')
     ap.add_argument('--move-from-historical', action='store_true')
+    ap.add_argument('--no-add', action='store_true', help='only fill matches the file already has')
     ap.add_argument('--dry-run', action='store_true')
     args = ap.parse_args()
 
@@ -119,11 +129,13 @@ def main():
 
     added, filled, differ, moved = [], 0, [], 0
     for title in args.titles:
-        text = Path(title).read_text() if args.wikitext else fetch_wikitext(title)
+        text = Path(title).read_text() if args.wikitext else fetch_page(title)
         for w in wiki_matches(text, args.since, args.until):
             for side in ('home', 'away'):
                 w[side]['team'] = resolve_team(w[side]['team'], known)
             twin = next((m for m in ours if same_fixture(m, w)), None)
+            if twin is None and args.no_add:
+                continue
             if twin is None:
                 old = next((m for m in historical if same_fixture(m, w)), None)
                 if old is not None:

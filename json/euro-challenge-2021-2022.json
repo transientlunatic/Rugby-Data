@@ -776,6 +776,12 @@
           "value": 5
         },
         {
+          "minute": 6,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 15,
           "type": "Try",
           "player": "Duhan van der Merwe",
@@ -1117,7 +1123,8 @@
     "round_type": "league",
     "stadium": "Kingston Park",
     "date": "2021-12-10T20:00:00.000Z",
-    "attendance": 0
+    "attendance": 0,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -2748,6 +2755,12 @@
           "value": 5
         },
         {
+          "minute": 54,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 61,
           "type": "Try",
           "player": "Tom Ecochard",
@@ -2786,7 +2799,8 @@
     "round_type": "league",
     "stadium": "Stade Aime Giral",
     "date": "2021-12-11T17:30:00.000Z",
-    "attendance": 5455
+    "attendance": 5455,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -3021,6 +3035,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 11,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         },
         {
           "minute": 19,
@@ -3343,7 +3363,8 @@
     "round_type": "league",
     "stadium": "Stade du Hameau",
     "date": "2021-12-11T20:00:00.000Z",
-    "attendance": 4067
+    "attendance": 4067,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -3921,6 +3942,12 @@
           "value": 5
         },
         {
+          "minute": 50,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 57,
           "type": "Try",
           "player": "Stephen Varney",
@@ -3965,7 +3992,8 @@
     "round_type": "league",
     "stadium": "Kingsholm",
     "date": "2021-12-17T20:00:00.000Z",
-    "attendance": 0
+    "attendance": 0,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -4482,12 +4510,6 @@
           "value": 5
         },
         {
-          "minute": 45,
-          "type": "Conversion",
-          "player": "Louis Carbonel",
-          "value": 2
-        },
-        {
           "minute": 44,
           "type": "Try",
           "player": "Baptiste Serin",
@@ -4500,10 +4522,22 @@
           "value": 2
         },
         {
+          "minute": 45,
+          "type": "Conversion",
+          "player": "Louis Carbonel",
+          "value": 2
+        },
+        {
           "minute": 65,
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 65,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -4514,7 +4548,8 @@
     "round_type": "league",
     "stadium": "Stade Felix Mayol",
     "date": "2021-12-17T20:00:00.000Z",
-    "attendance": 10250
+    "attendance": 10250,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -5759,6 +5794,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 55,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -5769,7 +5810,8 @@
     "round_type": "league",
     "stadium": "Stadium de Brive",
     "date": "2022-01-14T20:00:00.000Z",
-    "attendance": 1500
+    "attendance": 1500,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -21036,6 +21078,12 @@
           "type": "Penalty Try",
           "player": null,
           "value": 5
+        },
+        {
+          "minute": 49,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
         }
       ],
       "conference": null,
@@ -21352,7 +21400,8 @@
     "round_type": "knockout",
     "stadium": "Matmut Stadium de Gerland",
     "date": "2022-05-07T19:00:00.000Z",
-    "attendance": 0
+    "attendance": 0,
+    "events_fix": "penalty_try_conversion"
   },
   {
     "away": {
@@ -23573,6 +23622,12 @@
           "value": 5
         },
         {
+          "minute": 45,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
           "minute": 47,
           "type": "Try",
           "player": "Pierre-Louis Barassi",
@@ -23605,6 +23660,7 @@
     "round_type": "knockout",
     "stadium": "Stade Velodrome",
     "date": "2022-05-27T19:00:00.000Z",
-    "attendance": 51431
+    "attendance": 51431,
+    "events_fix": "penalty_try_conversion"
   }
 ]

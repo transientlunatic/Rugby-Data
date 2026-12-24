@@ -107,6 +107,36 @@ def score_mismatches(tournaments, season, as_json):
     click.echo(f"{len(found)} mismatch(es).")
 
 
+@data.command(name='event-gaps')
+@click.option('--tournament', '-t', 'tournaments', multiple=True, help='File prefix to check, e.g. celtic (repeatable). Default: all.')
+@click.option('--season', default=None, help='One season, e.g. "2026-2027". Default: every season on disk.')
+@click.option('--json', 'as_json', is_flag=True, help='Print as JSON.')
+@click.option('--fail', is_flag=True, help='Exit 1 if any gap is found.')
+def event_gaps(tournaments, season, as_json, fail):
+    """List played matches whose scoring events are missing or don't add up to the score.
+
+    Offline. "none": no events at all; "partial": events sum to less (or more)
+    than the final score. Try counts, bonus points and player scoring for those
+    matches can't be trusted. Fix with enrich-events (ESPN) or by hand.
+    """
+    import json as _json
+    from ..event_gaps import directory_gaps
+    rows = list(directory_gaps(find_data_dir(), list(tournaments) or None, season))
+    gaps = [r for r in rows if r['record'] == 'gap']
+    if as_json:
+        click.echo(_json.dumps(rows, indent=2))
+    else:
+        for r in gaps:
+            click.echo(f"{r['league']} {r['season']} [{r['kind']}] {r['date']}: {r['home']} v {r['away']}: "
+                       f"score {r['score'][0]}-{r['score'][1]}, events add to {r['events'][0]}-{r['events'][1]}")
+        seasons = [r for r in rows if r['record'] == 'summary' and r['gaps']]
+        for r in seasons:
+            click.echo(f"  {r['league']} {r['season']}: {r['gaps']} of {r['played']} played matches have gaps")
+        click.echo(f"{len(gaps)} match(es) with event gaps in {len(seasons)} season file(s).")
+    if fail and gaps:
+        sys.exit(1)
+
+
 @data.command(name='enrich-events')
 @click.option('--tournament', '-t', 'tournaments', multiple=True, required=True,
               type=click.Choice(list(ESPN_LEAGUES.keys())), help='Competition to enrich (repeatable).')

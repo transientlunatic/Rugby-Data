@@ -34185,15 +34185,49 @@
   {
     "away": {
       "score": 16,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 2,
+          "type": "Penalty",
+          "player": "David Skrela",
+          "value": 3
+        },
+        {
+          "minute": 6,
+          "type": "Penalty",
+          "player": "David Skrela",
+          "value": 3
+        },
+        {
+          "minute": 21,
+          "type": "Penalty",
+          "player": "David Skrela",
+          "value": 3
+        },
+        {
+          "minute": 56,
+          "type": "Try",
+          "player": "Jean-Marcelin Buttin",
+          "value": 5
+        },
+        {
+          "minute": 57,
+          "type": "Conversion",
+          "player": "David Skrela",
+          "value": 2
+        }
+      ],
       "team": "Clermont",
       "lineup": {
         "15": {
           "name": "Lee Byrne",
           "on": [
-            0
+            0,
+            16
           ],
-          "off": [],
+          "off": [
+            10
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34202,7 +34236,9 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            26
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34220,7 +34256,9 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            49
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34247,7 +34285,9 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            59
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34256,7 +34296,9 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            40
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34265,16 +34307,21 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            61
+          ],
           "reds": [],
           "yellows": []
         },
         "3": {
           "name": "Davit Zirakashvili",
           "on": [
-            0
+            0,
+            78
           ],
-          "off": [],
+          "off": [
+            61
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34285,14 +34332,18 @@
           ],
           "off": [],
           "reds": [],
-          "yellows": []
+          "yellows": [
+            74
+          ]
         },
         "5": {
           "name": "Nathan Hines",
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            51
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34319,62 +34370,85 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            59
+          ],
           "reds": [],
           "yellows": []
         },
         "16": {
           "name": "Ti'i Paulo",
-          "on": [],
+          "on": [
+            61
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "17": {
           "name": "Vincent Debaty",
-          "on": [],
-          "off": [],
+          "on": [
+            40
+          ],
+          "off": [
+            78
+          ],
           "reds": [],
           "yellows": []
         },
         "18": {
           "name": "Julien Bardy",
-          "on": [],
+          "on": [
+            51
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "19": {
           "name": "Alexandre Audebert",
-          "on": [],
+          "on": [
+            59
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "20": {
           "name": "Kevin Senio",
-          "on": [],
+          "on": [
+            59
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "21": {
           "name": "Brock James",
-          "on": [],
+          "on": [
+            49
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "22": {
           "name": "Jean-Marcelin Buttin",
-          "on": [],
-          "off": [],
+          "on": [
+            10,
+            26
+          ],
+          "off": [
+            16
+          ],
           "reds": [],
           "yellows": []
         },
         "23": {
           "name": "Cl\u00e9ment Ric",
-          "on": [],
+          "on": [
+            61
+          ],
           "off": [],
           "reds": [],
           "yellows": []
@@ -34383,7 +34457,68 @@
     },
     "home": {
       "score": 37,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Try",
+          "player": "Frankie Fainifo",
+          "value": 5
+        },
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "Felipe Contepomi",
+          "value": 5
+        },
+        {
+          "minute": 37,
+          "type": "Try",
+          "player": "Paul Williams",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Conversion",
+          "player": "Felipe Contepomi",
+          "value": 2
+        },
+        {
+          "minute": 43,
+          "type": "Penalty",
+          "player": "Felipe Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 48,
+          "type": "Penalty",
+          "player": "Felipe Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 51,
+          "type": "Try",
+          "player": "Jerome Fillol",
+          "value": 5
+        },
+        {
+          "minute": 52,
+          "type": "Conversion",
+          "player": "Felipe Contepomi",
+          "value": 2
+        },
+        {
+          "minute": 68,
+          "type": "Try",
+          "player": "Pascal Pape",
+          "value": 5
+        },
+        {
+          "minute": 70,
+          "type": "Conversion",
+          "player": "Felipe Contepomi",
+          "value": 2
+        }
+      ],
       "team": "Stade Francais",
       "lineup": {
         "15": {
@@ -34427,7 +34562,9 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            76
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34445,7 +34582,9 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            45
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34454,7 +34593,9 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            77
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34463,16 +34604,22 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            72
+          ],
           "reds": [],
-          "yellows": []
+          "yellows": [
+            54
+          ]
         },
         "3": {
           "name": "David Attoub",
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            20
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34481,7 +34628,9 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            50
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34499,7 +34648,9 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            59
+          ],
           "reds": [],
           "yellows": []
         },
@@ -34517,62 +34668,83 @@
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            78
+          ],
           "reds": [],
           "yellows": []
         },
         "16": {
           "name": "Aled de Malmanche",
-          "on": [],
-          "off": [],
+          "on": [
+            59,
+            72
+          ],
+          "off": [
+            64
+          ],
           "reds": [],
           "yellows": []
         },
         "17": {
           "name": "Rabah Slimani",
-          "on": [],
+          "on": [
+            77
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "18": {
           "name": "Tom Palmer",
-          "on": [],
+          "on": [
+            50
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "19": {
           "name": "Scott LaValla",
-          "on": [],
+          "on": [
+            78
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "20": {
           "name": "Antoine Burban",
-          "on": [],
+          "on": [
+            64
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "21": {
           "name": "Jerome Fillol",
-          "on": [],
+          "on": [
+            45
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "22": {
           "name": "Morgan Turinui",
-          "on": [],
+          "on": [
+            76
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "23": {
           "name": "Stan Wright",
-          "on": [],
+          "on": [
+            20
+          ],
           "off": [],
           "reds": [],
           "yellows": []
@@ -34581,7 +34753,8 @@
     },
     "date": "2011-11-05T00:00:00",
     "stadium": "Stade Jean Bouin",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "events_source": "espn"
   },
   {
     "away": {

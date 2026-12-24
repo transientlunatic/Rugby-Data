@@ -45,6 +45,19 @@ ESPN_LEAGUES: Dict[str, Dict] = {
     'npc': {'slug': 270563, 'calendar_year': True},
 }
 
+# Competitions that only `enrich-events` fills. The weekly update leaves them
+# alone. Their files don't follow one season calendar (six-nations-2020-2021
+# starts in February 2020), so `calendar_year` None means "take the dates from
+# the file", which is why they can't be used to add missing matches.
+ESPN_DETAIL_ONLY: Dict[str, Dict] = {
+    'rugby-world-cup': {'slug': 164205, 'calendar_year': None},
+    'six-nations': {'slug': 180659, 'calendar_year': None},
+    'rugby-championship': {'slug': 244293, 'calendar_year': None},
+    'mid-year-internationals': {'slug': 289234, 'calendar_year': None},
+    'end-of-year-internationals': {'slug': 289234, 'calendar_year': None},
+    'currie-cup': {'slug': 270555, 'calendar_year': None},
+}
+
 
 def _get(url: str, **params) -> Optional[dict]:
     for attempt in range(3):
@@ -55,7 +68,7 @@ def _get(url: str, **params) -> Optional[dict]:
             continue
         if r.status_code == 200:
             return r.json()
-        if r.status_code == 429:
+        if r.status_code == 429 or r.status_code >= 500:
             time.sleep(10 * (attempt + 1))
             continue
         return None

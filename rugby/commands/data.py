@@ -18,7 +18,7 @@ from ..cleanup import clean_directory
 from ..enrich import enrich_season, season_mismatches, seasons_on_disk
 from ..espn_sync import sync_season
 from ..fix_dates import fix_directory
-from ..scrapers.espn import ESPN_LEAGUES
+from ..scrapers.espn import ESPN_DETAIL_ONLY, ESPN_LEAGUES
 from ..team_names import normalise_directory
 from ..validation import ERROR, summarise, validate_directory
 
@@ -166,7 +166,7 @@ def fix_penalty_tries(tournaments, season, dry_run):
 
 @data.command(name='enrich-events')
 @click.option('--tournament', '-t', 'tournaments', multiple=True, required=True,
-              type=click.Choice(list(ESPN_LEAGUES.keys())), help='Competition to enrich (repeatable).')
+              type=click.Choice(list(ESPN_LEAGUES) + list(ESPN_DETAIL_ONLY)), help='Competition to enrich (repeatable).')
 @click.option('--season', default=None, help='One season, e.g. "2010-2011". Default: every season on disk.')
 @click.option('--add-missing', is_flag=True, help='Also add completed matches ESPN has and the file lacks.')
 @click.option('--dry-run', is_flag=True, help='Report what would change without writing.')
@@ -178,6 +178,8 @@ def enrich_events(tournaments, season, add_missing, dry_run):
     final score are not written. Filled matches are tagged
     "events_source": "espn" (and "lineup_source": "espn").
     """
+    if add_missing and set(tournaments) & set(ESPN_DETAIL_ONLY):
+        raise click.UsageError('--add-missing is not available for ' + ', '.join(ESPN_DETAIL_ONLY))
     json_dir = find_data_dir()
     cache = {}
     for league in tournaments:

@@ -20,7 +20,7 @@ def seasons_on_disk(json_dir: Path, prefix: str) -> List[str]:
     out = []
     for p in sorted(Path(json_dir).glob(f'{prefix}-*.json')):
         tail = p.stem[len(prefix) + 1:]
-        if len(tail) == 9 and tail[4] == '-' and tail.replace('-', '').isdigit():
+        if (len(tail) == 9 and tail[4] == '-' or len(tail) == 4) and tail.replace('-', '').isdigit():
             out.append(tail)
     return out
 

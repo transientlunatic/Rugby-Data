@@ -24,7 +24,7 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 from .scrapers import espn
-from .scrapers.espn import ESPN_LEAGUES, REQUEST_PAUSE, find_event, has_minutes, same_team
+from .scrapers.espn import ESPN_DETAIL_ONLY, ESPN_LEAGUES, REQUEST_PAUSE, find_event, has_minutes, same_team
 from .team_names import canonical_team_name
 
 # Last day of the 2019-20 season where COVID pushed it into autumn 2020 (the
@@ -205,7 +205,9 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
     ``add_missing`` adds completed ESPN matches the file lacks; ``fixtures``
     also adds and re-dates unplayed ones (the weekly update uses both).
     """
-    cfg = ESPN_LEAGUES[prefix]
+    cfg = ESPN_LEAGUES.get(prefix) or ESPN_DETAIL_ONLY[prefix]
+    if cfg['calendar_year'] is None and (add_missing or fixtures):
+        raise ValueError(f"{prefix} can only be enriched: it has no season calendar")
     slug = cfg['slug']
     path = Path(json_dir) / f'{prefix}-{season}.json'
     stats: collections.Counter = collections.Counter()
@@ -215,7 +217,13 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
             return {'no_file': 1}
         matches = []
 
-    lo, hi = season_window(season, cfg['calendar_year'], prefix)
+    if cfg['calendar_year'] is None:
+        days = [_day(m['date']) for m in matches if str(m.get('date', ''))[:4].isdigit()]
+        if not days:
+            return {'no_dates': 1}
+        lo, hi = ((d + timedelta(days=n)).strftime('%Y-%m-%d') for d, n in ((min(days), -1), (max(days), 1)))
+    else:
+        lo, hi = season_window(season, cfg['calendar_year'], prefix)
     events: List[dict] = []
     for y in range(int(lo[:4]), int(hi[:4]) + 1):
         key = (slug, y, 'all')
@@ -241,6 +249,11 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
         if _is_placeholder(m) or m.get('status') == 'void':
             continue
         had_result = _has_result(m)
+        ours = m
+        # These are mostly played at neutral venues, so which side is "home" is
+        # arbitrary: view our match ESPN's way round (the side dicts are shared).
+        if prefix in ESPN_DETAIL_ONLY and had_result and find_event(m, played)[1] == 'swapped_orientation':
+            m = {**m, 'home': m['away'], 'away': m['home']}
         if had_result:
             event, why = find_event(m, played)
         else:   # fixture: pair on date and teams only
@@ -263,6 +276,8 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
             stats['skip_no_roster'] += 1
             continue
         changed |= _apply_detail(m, detail, stats)
+        if m is not ours:
+            ours.update({k: v for k, v in m.items() if k not in ('home', 'away')})
 
     # 2. ESPN matches we don't have
     if add_missing or fixtures:

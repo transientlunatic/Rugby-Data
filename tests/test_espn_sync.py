@@ -261,3 +261,17 @@ def test_same_result_on_another_date_is_not_added_again(tmp_path, fake_espn):
     fake_espn['events'] = [event('1', '2025-04-21', 'Stade Francais Paris', 'Racing 92', 19, 16)]
     stats = espn_sync.sync_season('celtic', '2024-2025', tmp_path, add_missing=True)
     assert stats.get('already_here_other_date') == 1 and len(read(tmp_path)) == 1
+
+
+def test_neutral_venue_match_listed_the_other_way_round_is_filled(tmp_path, fake_espn):
+    """ESPN's home side is ours away: its detail must land on the right team."""
+    write(tmp_path, [match('1987-05-22', 'Italy', 'New Zealand', 0, 7)], name='rugby-world-cup-1987.json')
+    fake_espn['events'] = [event('1', '1987-05-22', 'New Zealand', 'Italy', 7, 0)]
+    stats = espn_sync.sync_season('rugby-world-cup', '1987', tmp_path)
+    out = read(tmp_path, 'rugby-world-cup-1987.json')[0]
+    assert stats['events_added'] == 1 and out['events_source'] == 'espn' and out['lineup_source'] == 'espn'
+    assert out['home']['team'] == 'Italy' and out['home']['scores'] == []
+    assert sum(s['value'] for s in out['away']['scores']) == 7
+    assert out['away']['lineup']['1']['name'] == 'H Player1'
+    with pytest.raises(ValueError):
+        espn_sync.sync_season('rugby-world-cup', '1987', tmp_path, add_missing=True)

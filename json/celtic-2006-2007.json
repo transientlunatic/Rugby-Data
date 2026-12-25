@@ -94,18 +94,70 @@
     "home": {
       "team": "Connacht Rugby",
       "score": 15,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 9,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": 47,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": 53,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": 75,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Ospreys",
       "score": 10,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 29,
+          "type": "Penalty",
+          "player": "Hook",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Marshall",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Hook",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Galway Sportsgrounds|Sportsground",
     "attendance": 1587,
-    "source": "wikipedia"
+    "source": "wikipedia",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2006/09/08/match-tracker-connacht-15-ospreys-10"
   },
   {
     "date": "2006-09-08T19:10:00",
@@ -130,54 +182,252 @@
     "home": {
       "team": "Edinburgh Rugby",
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Penalty",
+          "player": "Paterson",
+          "value": 3
+        },
+        {
+          "minute": 27,
+          "type": "Penalty",
+          "player": "Paterson",
+          "value": 3
+        },
+        {
+          "minute": 57,
+          "type": "Try",
+          "player": "Hogg",
+          "value": 5
+        },
+        {
+          "minute": 57,
+          "type": "Conversion",
+          "player": "Paterson",
+          "value": 2
+        },
+        {
+          "minute": 69,
+          "type": "Try",
+          "player": "Hodge",
+          "value": 5
+        },
+        {
+          "minute": 69,
+          "type": "Conversion",
+          "player": "Paterson",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Leinster Rugby",
       "score": 14,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 1,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 10,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 39,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "McCormack",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Murrayfield Stadium|Murrayfield",
     "attendance": 2479,
-    "source": "wikipedia"
+    "source": "wikipedia",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2006/09/08/match-tracker-edinburgh-20-leinster-14"
   },
   {
     "date": "2006-09-09T17:30:00",
     "home": {
       "team": "Dragons RFC",
       "score": 25,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Try",
+          "player": "Fitisemanu",
+          "value": 5
+        },
+        {
+          "minute": 4,
+          "type": "Conversion",
+          "player": "Sweeney",
+          "value": 2
+        },
+        {
+          "minute": 19,
+          "type": "Try",
+          "player": "Brew",
+          "value": 5
+        },
+        {
+          "minute": 19,
+          "type": "Conversion",
+          "player": "Sweeney",
+          "value": 2
+        },
+        {
+          "minute": 29,
+          "type": "Penalty",
+          "player": "Sweeney",
+          "value": 3
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Brew",
+          "value": 5
+        },
+        {
+          "minute": 47,
+          "type": "Penalty",
+          "player": "Sweeney",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Ulster Rugby",
       "score": 32,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Try",
+          "player": "Maxwell",
+          "value": 5
+        },
+        {
+          "minute": 7,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        },
+        {
+          "minute": 12,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        },
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "Cunningham",
+          "value": 5
+        },
+        {
+          "minute": 27,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        },
+        {
+          "minute": 44,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        },
+        {
+          "minute": 56,
+          "type": "Try",
+          "player": "Cunningham",
+          "value": 5
+        },
+        {
+          "minute": 69,
+          "type": "Try",
+          "player": "Fitzpatrick",
+          "value": 5
+        },
+        {
+          "minute": 69,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Rodney Parade",
     "attendance": 5114,
-    "source": "wikipedia"
+    "source": "wikipedia",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2006/09/09/match-tracker-dragons-25-ulster-32"
   },
   {
     "date": "2006-09-09T19:30:00",
     "home": {
       "team": "Munster Rugby",
       "score": 9,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 27,
+          "type": "Penalty",
+          "player": "Manning",
+          "value": 3
+        },
+        {
+          "minute": 50,
+          "type": "Penalty",
+          "player": "Manning",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Manning",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Borders",
       "score": 8,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 19,
+          "type": "Penalty",
+          "player": "MacRae",
+          "value": 3
+        },
+        {
+          "minute": 61,
+          "type": "Try",
+          "player": "Robertson",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Thomond Park",
     "attendance": 6138,
-    "source": "wikipedia"
+    "source": "wikipedia",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2006/09/09/match-tracker-munster-9-borders-8"
   },
   {
     "date": "2006-09-12T19:10:00",
@@ -220,18 +470,112 @@
     "home": {
       "team": "Connacht Rugby",
       "score": 15,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Try",
+          "player": "Mostyn",
+          "value": 5
+        },
+        {
+          "minute": 52,
+          "type": "Try",
+          "player": "McHugh",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "McHugh",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Scarlets",
       "score": 37,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Penalty",
+          "player": "Jones",
+          "value": 3
+        },
+        {
+          "minute": 10,
+          "type": "Try",
+          "player": "Daniel",
+          "value": 5
+        },
+        {
+          "minute": 23,
+          "type": "Penalty",
+          "player": "Jones",
+          "value": 3
+        },
+        {
+          "minute": 40,
+          "type": "Try",
+          "player": "Easterby",
+          "value": 5
+        },
+        {
+          "minute": 47,
+          "type": "Penalty",
+          "player": "Jones",
+          "value": 3
+        },
+        {
+          "minute": 60,
+          "type": "Try",
+          "player": "King",
+          "value": 5
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "King",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Jones",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Jones",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Jones",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Jones",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Galway Sportsgrounds|Sportsground",
     "attendance": 1765,
-    "source": "wikipedia"
+    "source": "wikipedia",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2006/09/15/match-tracker-connacht-15-llanelli-37"
   },
   {
     "date": "2006-09-15T19:10:00",
@@ -292,36 +636,176 @@
     "home": {
       "team": "Leinster Rugby",
       "score": 16,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 23,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 32,
+          "type": "Try",
+          "player": "Berne",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Cardiff Rugby",
       "score": 9,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 18,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        },
+        {
+          "minute": 25,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Donnybrook Stadium|Donnybrook",
     "attendance": 5200,
-    "source": "wikipedia"
+    "source": "wikipedia",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2006/09/16/match-tracker-leinster-16-cardiff-9"
   },
   {
     "date": "2006-09-22T18:30:00",
     "home": {
       "team": "Connacht Rugby",
       "score": 22,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Try",
+          "player": "Mostyn",
+          "value": 5
+        },
+        {
+          "minute": 65,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": 74,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "McHugh",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Edinburgh Rugby",
       "score": 22,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Penalty",
+          "player": "Paterson",
+          "value": 3
+        },
+        {
+          "minute": 12,
+          "type": "Penalty",
+          "player": "Paterson",
+          "value": 3
+        },
+        {
+          "minute": 34,
+          "type": "Penalty",
+          "player": "Paterson",
+          "value": 3
+        },
+        {
+          "minute": 37,
+          "type": "Try",
+          "player": "Paterson",
+          "value": 5
+        },
+        {
+          "minute": 54,
+          "type": "Penalty",
+          "player": "Paterson",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Paterson",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Hodge",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Galway Sportsgrounds|Sportsground",
     "attendance": 1065,
-    "source": "wikipedia"
+    "source": "wikipedia",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2006/09/22/match-tracker-connacht-22-edinburgh-22"
   },
   {
     "date": "2006-09-22T18:40:00",
@@ -364,54 +848,324 @@
     "home": {
       "team": "Ulster Rugby",
       "score": 43,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Best",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Bowe",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Steinmetz",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "McMillan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Ospreys",
       "score": 7,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Byrne",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Hook",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Ravenhill Stadium|Ravenhill",
     "attendance": 10804,
-    "source": "wikipedia"
+    "source": "wikipedia",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2006/09/22/match-updates-ulster-v-ospreys"
   },
   {
     "date": "2006-09-23T17:30:00",
     "home": {
       "team": "Scarlets",
       "score": 33,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 58,
+          "type": "Penalty",
+          "player": "Jones",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "James",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Afeaki",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "King",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "James",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Jones",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Jones",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Jones",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Jones",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Leinster Rugby",
       "score": 21,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Hickie",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Hickie",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Hogan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Stradey Park",
     "attendance": 6721,
-    "source": "wikipedia"
+    "source": "wikipedia",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2006/09/25/blistering-start-sees-scarlets-home"
   },
   {
     "date": "2006-09-29T18:30:00",
     "home": {
       "team": "Connacht Rugby",
       "score": 16,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 38,
+          "type": "Try",
+          "player": "Yapp",
+          "value": 5
+        },
+        {
+          "minute": 38,
+          "type": "Conversion",
+          "player": "McHugh",
+          "value": 2
+        },
+        {
+          "minute": 52,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": 57,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": 67,
+          "type": "Penalty",
+          "player": "Riordan",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Leinster Rugby",
       "score": 31,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 1,
+          "type": "Try",
+          "player": "Hogan",
+          "value": 5
+        },
+        {
+          "minute": 30,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 32,
+          "type": "Try",
+          "player": "Easterby",
+          "value": 5
+        },
+        {
+          "minute": 55,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 73,
+          "type": "Drop goal",
+          "player": "D'Arcy",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Horgan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Hickie",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Galway Sportsgrounds|Sportsground",
     "attendance": 3678,
-    "source": "wikipedia"
+    "source": "wikipedia",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2006/09/29/match-tracker-connacht-16-leinster-31"
   },
   {
     "date": "2006-09-29T19:30:00",
@@ -436,18 +1190,82 @@
     "home": {
       "team": "Munster Rugby",
       "score": 21,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 18,
+          "type": "Try",
+          "player": "Wallace",
+          "value": 5
+        },
+        {
+          "minute": 18,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "Horgan",
+          "value": 5
+        },
+        {
+          "minute": 52,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        },
+        {
+          "minute": 72,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        },
+        {
+          "minute": 79,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Ulster Rugby",
       "score": 13,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 2,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        },
+        {
+          "minute": 7,
+          "type": "Try",
+          "player": "Steinmetz",
+          "value": 5
+        },
+        {
+          "minute": 7,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        },
+        {
+          "minute": 38,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Musgrave Park, Cork|Musgrave Park",
     "attendance": 8000,
-    "source": "wikipedia"
+    "source": "wikipedia",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2006/09/30/match-tracker-munster-21-ulster-13"
   },
   {
     "date": "2006-10-06T18:30:00",
@@ -922,7 +1740,44 @@
   {
     "away": {
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Connor",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Vaughton",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Connor",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Connor",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Connor",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Connor",
+          "value": 3
+        }
+      ],
       "team": "Ospreys",
       "lineup": {
         "13": {
@@ -1034,7 +1889,56 @@
     "home": {
       "team": "Munster Rugby",
       "score": 25,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 60,
+          "type": "Penalty",
+          "player": "Manning",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Coughlan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Manning",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Manning",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Manning",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Manning",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Manning",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Drop goal",
+          "player": "Manning",
+          "value": 3
+        }
+      ],
       "lineup": {
         "9": {
           "name": "Trevor Halstead",
@@ -1112,7 +2016,9 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/munster-vs-ospreys/teams/13413"
+    "url": "https://www.skysports.com/rugby-union/munster-vs-ospreys/teams/13413",
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2006/11/25/report/munsters-luck-changes"
   },
   {
     "away": {
@@ -2604,7 +3510,26 @@
   {
     "away": {
       "score": 11,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Penalty",
+          "player": "Sexton",
+          "value": 3
+        },
+        {
+          "minute": 21,
+          "type": "Try",
+          "player": "Dempsey",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Sexton",
+          "value": 3
+        }
+      ],
       "team": "Leinster Rugby",
       "lineup": {
         "12": {
@@ -2694,7 +3619,56 @@
     "home": {
       "team": "Munster Rugby",
       "score": 25,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 12,
+          "type": "Try",
+          "player": null,
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        }
+      ],
       "lineup": {
         "12": {
           "name": "Peter Stringer",
@@ -2788,7 +3762,9 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/munster-vs-leinster/teams/13597"
+    "url": "https://www.skysports.com/rugby-union/munster-vs-leinster/teams/13597",
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2006/12/27/report/munster-close-down-leinster"
   },
   {
     "away": {
@@ -4028,7 +5004,26 @@
   {
     "away": {
       "score": 12,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Try",
+          "player": "Mafi",
+          "value": 5
+        },
+        {
+          "minute": 8,
+          "type": "Conversion",
+          "player": "Manning",
+          "value": 2
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Mafi",
+          "value": 5
+        }
+      ],
       "team": "Munster Rugby",
       "lineup": {
         "9": {
@@ -4117,7 +5112,44 @@
     "home": {
       "team": "Dragons RFC",
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 36,
+          "type": "Penalty",
+          "player": "Sweeney",
+          "value": 3
+        },
+        {
+          "minute": 44,
+          "type": "Drop goal",
+          "player": "Sweeney",
+          "value": 3
+        },
+        {
+          "minute": 48,
+          "type": "Try",
+          "player": "Ringer",
+          "value": 5
+        },
+        {
+          "minute": 48,
+          "type": "Conversion",
+          "player": "Sweeney",
+          "value": 2
+        },
+        {
+          "minute": 73,
+          "type": "Penalty",
+          "player": "Sweeney",
+          "value": 3
+        },
+        {
+          "minute": 81,
+          "type": "Penalty",
+          "player": "Sweeney",
+          "value": 3
+        }
+      ],
       "lineup": {
         "12": {
           "name": "Gareth Cooper",
@@ -4219,7 +5251,9 @@
       }
     },
     "stadium": "Rodney Parade, Newport",
-    "url": "https://www.skysports.com/rugby-union/dragons-vs-munster/teams/14314"
+    "url": "https://www.skysports.com/rugby-union/dragons-vs-munster/teams/14314",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/01/05/munster-miss-out-again-in-wales"
   },
   {
     "away": {
@@ -4455,7 +5489,32 @@
   {
     "away": {
       "score": 15,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Danielli",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Law",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "MacRae",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "MacRae",
+          "value": 3
+        }
+      ],
       "team": "Borders",
       "lineup": {
         "12": {
@@ -4583,7 +5642,68 @@
     "home": {
       "team": "Cardiff Rugby",
       "score": 36,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 53,
+          "type": "Try",
+          "player": "Robinson",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Shellard",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Rush",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "White",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Shellard",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Blair",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Blair",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Blair",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        }
+      ],
       "lineup": {
         "13": {
           "name": "Rhys M Thomas",
@@ -4684,12 +5804,45 @@
       }
     },
     "stadium": "Cardiff Arms Park",
-    "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-borders/teams/14097"
+    "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-borders/teams/14097",
+    "events_source": "cardiffrugby.wales",
+    "events_url": "https://www.cardiffrugby.wales/news/blues-earn-bonus-point-win-against-borders/"
   },
   {
     "away": {
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 60,
+          "type": "Try",
+          "player": "Best",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Best",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Bowe",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Wallace",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Wallace",
+          "value": 2
+        }
+      ],
       "team": "Ulster Rugby",
       "lineup": {
         "11": {
@@ -4782,7 +5935,20 @@
     "home": {
       "team": "Glasgow Warriors",
       "score": 8,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Newman",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Parks",
+          "value": 3
+        }
+      ],
       "lineup": {
         "13": {
           "name": "Thom Evans",
@@ -4882,7 +6048,9 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-ulster/teams/13822"
+    "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-ulster/teams/13822",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/01/07/ulster-back-to-winning-ways-2"
   },
   {
     "away": {
@@ -5468,7 +6636,14 @@
   {
     "away": {
       "score": 3,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 55,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        }
+      ],
       "team": "Cardiff Rugby",
       "lineup": {
         "9": {
@@ -5542,7 +6717,44 @@
     "home": {
       "team": "Glasgow Warriors",
       "score": 22,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Thomson",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Tkachuk",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Pinder",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Gregor",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Gregor",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Gregor",
+          "value": 3
+        }
+      ],
       "lineup": {
         "13": {
           "name": "Thom Evans",
@@ -5652,12 +6864,69 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-cardiff-blues/teams/13777"
+    "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-cardiff-blues/teams/13777",
+    "events_source": "cardiffrugby.wales",
+    "events_url": "https://www.cardiffrugby.wales/news/glasgow-warriors-22-cardiff-blues-3/"
   },
   {
     "away": {
       "score": 34,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Davies",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Stoddart",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "King",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Stuart-Smith",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "James",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Davies",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Davies",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Thomas",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Thomas",
+          "value": 3
+        }
+      ],
       "team": "Scarlets",
       "lineup": {
         "13": {
@@ -5774,7 +7043,86 @@
     "home": {
       "team": "Leinster Rugby",
       "score": 44,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 58,
+          "type": "Try",
+          "player": "Brown",
+          "value": 5
+        },
+        {
+          "minute": 68,
+          "type": "Try",
+          "player": "Heaslip",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Heaslip",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Lewis",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Keogh",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        }
+      ],
       "lineup": {
         "12": {
           "name": "Jamie Heaslip",
@@ -5845,7 +7193,9 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/leinster-vs-scarlets/teams/14333"
+    "url": "https://www.skysports.com/rugby-union/leinster-vs-scarlets/teams/14333",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/01/27/leinster-v-llanelli-match-report"
   },
   {
     "away": {
@@ -6038,7 +7388,20 @@
   {
     "away": {
       "score": 7,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Brew",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Conversion",
+          "player": "Sweeney",
+          "value": 2
+        }
+      ],
       "team": "Dragons RFC",
       "lineup": {
         "12": {
@@ -6120,7 +7483,32 @@
     "home": {
       "team": "Ulster Rugby",
       "score": 14,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Try",
+          "player": "Trimble",
+          "value": 5
+        },
+        {
+          "minute": 6,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        },
+        {
+          "minute": 19,
+          "type": "Try",
+          "player": "Boss",
+          "value": 5
+        },
+        {
+          "minute": 19,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        }
+      ],
       "lineup": {
         "11": {
           "name": "David Humphreys",
@@ -6219,12 +7607,75 @@
       }
     },
     "stadium": "Ravenhill, Belfast",
-    "url": "https://www.skysports.com/rugby-union/ulster-vs-dragons/teams/14372"
+    "url": "https://www.skysports.com/rugby-union/ulster-vs-dragons/teams/14372",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/02/16/trimble-and-boss-on-target-for-ulster"
   },
   {
     "away": {
       "score": 36,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 12,
+          "type": "Penalty",
+          "player": "Manning",
+          "value": 3
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Payne",
+          "value": 5
+        },
+        {
+          "minute": 43,
+          "type": "Try",
+          "player": "Sheahan",
+          "value": 5
+        },
+        {
+          "minute": 43,
+          "type": "Conversion",
+          "player": "Manning",
+          "value": 2
+        },
+        {
+          "minute": 51,
+          "type": "Try",
+          "player": "Quinlan",
+          "value": 5
+        },
+        {
+          "minute": 51,
+          "type": "Conversion",
+          "player": "Hickey",
+          "value": 2
+        },
+        {
+          "minute": 56,
+          "type": "Try",
+          "player": "McGann",
+          "value": 5
+        },
+        {
+          "minute": 56,
+          "type": "Conversion",
+          "player": "Hickey",
+          "value": 2
+        },
+        {
+          "minute": 63,
+          "type": "Try",
+          "player": "Flannery",
+          "value": 5
+        },
+        {
+          "minute": 63,
+          "type": "Conversion",
+          "player": "Hickey",
+          "value": 2
+        }
+      ],
       "team": "Munster Rugby",
       "lineup": {
         "1": {
@@ -6409,7 +7860,9 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/borders-vs-munster/teams/14529"
+    "url": "https://www.skysports.com/rugby-union/borders-vs-munster/teams/14529",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/02/16/five-try-munster-maul-the-borders"
   },
   {
     "away": {
@@ -6625,7 +8078,20 @@
   {
     "away": {
       "score": 6,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Penalty",
+          "player": "Hodge",
+          "value": 3
+        },
+        {
+          "minute": 77,
+          "type": "Penalty",
+          "player": "Hodge",
+          "value": 3
+        }
+      ],
       "team": "Edinburgh Rugby",
       "lineup": {
         "11": {
@@ -6736,7 +8202,32 @@
     "home": {
       "team": "Leinster Rugby",
       "score": 13,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 8,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 18,
+          "type": "Try",
+          "player": "Heaslip",
+          "value": 5
+        },
+        {
+          "minute": 18,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        }
+      ],
       "lineup": {
         "12": {
           "name": "Guy Easterby",
@@ -6803,7 +8294,9 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/leinster-vs-edinburgh/teams/14257"
+    "url": "https://www.skysports.com/rugby-union/leinster-vs-edinburgh/teams/14257",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/02/16/leinster-edge-edinburgh-in-dour-battle"
   },
   {
     "away": {
@@ -7019,7 +8512,38 @@
   {
     "away": {
       "score": 17,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 11,
+          "type": "Penalty",
+          "player": "Law",
+          "value": 3
+        },
+        {
+          "minute": 49,
+          "type": "Try",
+          "player": "Flockhart",
+          "value": 5
+        },
+        {
+          "minute": 49,
+          "type": "Conversion",
+          "player": "Law",
+          "value": 2
+        },
+        {
+          "minute": 68,
+          "type": "Try",
+          "player": "Townsend",
+          "value": 5
+        },
+        {
+          "minute": 68,
+          "type": "Conversion",
+          "player": "Law",
+          "value": 2
+        }
+      ],
       "team": "Borders",
       "lineup": {
         "12": {
@@ -7106,7 +8630,44 @@
     "home": {
       "team": "Connacht Rugby",
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": 9,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": 59,
+          "type": "Try",
+          "player": "Flavin",
+          "value": 5
+        },
+        {
+          "minute": 59,
+          "type": "Conversion",
+          "player": "McHugh",
+          "value": 2
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "Lacey",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Warwick",
+          "value": 2
+        }
+      ],
       "lineup": {
         "12": {
           "name": "Chris Keane",
@@ -7215,7 +8776,9 @@
       }
     },
     "stadium": "Galway Sportsground",
-    "url": "https://www.skysports.com/rugby-union/connacht-vs-borders/teams/14515"
+    "url": "https://www.skysports.com/rugby-union/connacht-vs-borders/teams/14515",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/03/02/connacht-dig-deep-for-welcome-win"
   },
   {
     "away": {
@@ -7621,7 +9184,44 @@
   {
     "away": {
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 9,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        },
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "James",
+          "value": 5
+        },
+        {
+          "minute": 26,
+          "type": "Conversion",
+          "player": "Blair",
+          "value": 2
+        },
+        {
+          "minute": 36,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        },
+        {
+          "minute": 52,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        },
+        {
+          "minute": 79,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        }
+      ],
       "team": "Cardiff Rugby",
       "lineup": {
         "13": {
@@ -7718,7 +9318,32 @@
     "home": {
       "team": "Munster Rugby",
       "score": 12,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 43,
+          "type": "Penalty",
+          "player": "Hickey",
+          "value": 3
+        },
+        {
+          "minute": 58,
+          "type": "Penalty",
+          "player": "Hickey",
+          "value": 3
+        },
+        {
+          "minute": 63,
+          "type": "Penalty",
+          "player": "Hickey",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Hickey",
+          "value": 3
+        }
+      ],
       "lineup": {
         "9": {
           "name": "Trevor Halstead",
@@ -7799,12 +9424,33 @@
       }
     },
     "stadium": "Thomond Park, Limerick",
-    "url": "https://www.skysports.com/rugby-union/munster-vs-cardiff-blues/teams/13837"
+    "url": "https://www.skysports.com/rugby-union/munster-vs-cardiff-blues/teams/13837",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/03/02/blair-boots-the-blues-to-cork-success"
   },
   {
     "away": {
       "score": 11,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 34,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        },
+        {
+          "minute": 51,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Trimble",
+          "value": 5
+        }
+      ],
       "team": "Ulster Rugby",
       "lineup": {
         "11": {
@@ -7896,7 +9542,38 @@
     "home": {
       "team": "Scarlets",
       "score": 17,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 29,
+          "type": "Penalty",
+          "player": "Thomas",
+          "value": 3
+        },
+        {
+          "minute": 61,
+          "type": "Try",
+          "player": "Davies",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Thomas",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Thomas",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Thomas",
+          "value": 3
+        }
+      ],
       "lineup": {
         "13": {
           "name": "Nathan Thomas",
@@ -8006,7 +9683,9 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/scarlets-vs-ulster/teams/14043"
+    "url": "https://www.skysports.com/rugby-union/scarlets-vs-ulster/teams/14043",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/03/04/boss-injured-as-ulster-fall-to-the-scarlets"
   },
   {
     "away": {
@@ -8585,7 +10264,44 @@
   {
     "away": {
       "score": 21,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Penalty",
+          "player": "Warwick",
+          "value": 3
+        },
+        {
+          "minute": 9,
+          "type": "Try",
+          "player": "Flavin",
+          "value": 5
+        },
+        {
+          "minute": 9,
+          "type": "Conversion",
+          "player": "Warwick",
+          "value": 2
+        },
+        {
+          "minute": 14,
+          "type": "Penalty",
+          "player": "Warwick",
+          "value": 3
+        },
+        {
+          "minute": 20,
+          "type": "Penalty",
+          "player": "Warwick",
+          "value": 3
+        },
+        {
+          "minute": 35,
+          "type": "Try",
+          "player": "Warwick",
+          "value": 5
+        }
+      ],
       "team": "Connacht Rugby",
       "lineup": {
         "12": {
@@ -8700,7 +10416,62 @@
     "home": {
       "team": "Leinster Rugby",
       "score": 30,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 17,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 28,
+          "type": "Try",
+          "player": "Jackman",
+          "value": 5
+        },
+        {
+          "minute": 28,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": 39,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 53,
+          "type": "Try",
+          "player": "Gleeson",
+          "value": 5
+        },
+        {
+          "minute": 53,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": 63,
+          "type": "Try",
+          "player": "Horgan",
+          "value": 5
+        },
+        {
+          "minute": 63,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": 67,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        }
+      ],
       "lineup": {
         "12": {
           "name": "Guy Easterby",
@@ -8800,7 +10571,9 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/leinster-vs-connacht/teams/15441"
+    "url": "https://www.skysports.com/rugby-union/leinster-vs-connacht/teams/15441",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/03/26/connacht-test-leinsters-league-mettle"
   },
   {
     "away": {
@@ -9247,7 +11020,44 @@
   {
     "away": {
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 15,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 45,
+          "type": "Try",
+          "player": "D'Arcy",
+          "value": 5
+        },
+        {
+          "minute": 45,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": 77,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "D'Arcy",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        }
+      ],
       "team": "Leinster Rugby",
       "lineup": {
         "12": {
@@ -9341,7 +11151,50 @@
     "home": {
       "team": "Glasgow Warriors",
       "score": 26,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 12,
+          "type": "Try",
+          "player": "O'Hare",
+          "value": 5
+        },
+        {
+          "minute": 21,
+          "type": "Penalty",
+          "player": "Parks",
+          "value": 3
+        },
+        {
+          "minute": 25,
+          "type": "Try",
+          "player": "Lamont",
+          "value": 5
+        },
+        {
+          "minute": 49,
+          "type": "Penalty",
+          "player": "Parks",
+          "value": 3
+        },
+        {
+          "minute": 57,
+          "type": "Penalty",
+          "player": "Parks",
+          "value": 3
+        },
+        {
+          "minute": 62,
+          "type": "Try",
+          "player": "Evans",
+          "value": 5
+        },
+        {
+          "minute": 62,
+          "type": "Conversion",
+          "player": "Parks",
+          "value": 2
+        }
+      ],
       "lineup": {
         "13": {
           "name": "Thom Evans",
@@ -9445,12 +11298,33 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-leinster/teams/14273"
+    "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-leinster/teams/14273",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/04/06/leaders-leinster-slip-up-in-glasgow"
   },
   {
     "away": {
       "score": 12,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Ryan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Carney",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        }
+      ],
       "team": "Munster Rugby",
       "lineup": {
         "2": {
@@ -9542,7 +11416,44 @@
     "home": {
       "team": "Ospreys",
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Try",
+          "player": "Williams",
+          "value": 5
+        },
+        {
+          "minute": 8,
+          "type": "Conversion",
+          "player": "Hook",
+          "value": 2
+        },
+        {
+          "minute": 29,
+          "type": "Penalty",
+          "player": "Hook",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Marshall",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Hook",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Hook",
+          "value": 3
+        }
+      ],
       "lineup": {
         "13": {
           "name": "Steve Tandy",
@@ -9634,12 +11545,45 @@
       }
     },
     "stadium": "St Helen's",
-    "url": "https://www.skysports.com/rugby-union/ospreys-vs-munster/teams/15483"
+    "url": "https://www.skysports.com/rugby-union/ospreys-vs-munster/teams/15483",
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2007/04/07/ospreys-just-about-good-enough"
   },
   {
     "away": {
       "score": 16,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 2,
+          "type": "Try",
+          "player": "Shanklin",
+          "value": 5
+        },
+        {
+          "minute": 2,
+          "type": "Conversion",
+          "player": "Blair",
+          "value": 2
+        },
+        {
+          "minute": 35,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        },
+        {
+          "minute": 43,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        },
+        {
+          "minute": 68,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        }
+      ],
       "team": "Cardiff Rugby",
       "lineup": {
         "12": {
@@ -9741,7 +11685,38 @@
     "home": {
       "team": "Connacht Rugby",
       "score": 16,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Penalty",
+          "player": "Warwick",
+          "value": 3
+        },
+        {
+          "minute": 18,
+          "type": "Try",
+          "player": "Ofisa",
+          "value": 5
+        },
+        {
+          "minute": 18,
+          "type": "Conversion",
+          "player": "Warwick",
+          "value": 2
+        },
+        {
+          "minute": 38,
+          "type": "Penalty",
+          "player": "Warwick",
+          "value": 3
+        },
+        {
+          "minute": 59,
+          "type": "Penalty",
+          "player": "Warwick",
+          "value": 3
+        }
+      ],
       "lineup": {
         "12": {
           "name": "Chris Keane",
@@ -9836,7 +11811,9 @@
       }
     },
     "stadium": "Galway Sportsground",
-    "url": "https://www.skysports.com/rugby-union/connacht-vs-cardiff-blues/teams/15485"
+    "url": "https://www.skysports.com/rugby-union/connacht-vs-cardiff-blues/teams/15485",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/04/07/connacht-have-slice-of-luck-against-blues"
   },
   {
     "away": {
@@ -10821,7 +12798,38 @@
     "home": {
       "team": "Munster Rugby",
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Try",
+          "player": "Horan",
+          "value": 5
+        },
+        {
+          "minute": 32,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        },
+        {
+          "minute": 45,
+          "type": "Try",
+          "player": "Murphy",
+          "value": 5
+        },
+        {
+          "minute": 64,
+          "type": "Try",
+          "player": "Foley",
+          "value": 5
+        },
+        {
+          "minute": 64,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        }
+      ],
       "lineup": {
         "11": {
           "name": "Ronan O'Gara",
@@ -10907,7 +12915,9 @@
       }
     },
     "stadium": "Thomond Park, Limerick",
-    "url": "https://www.skysports.com/rugby-union/munster-vs-scarlets/teams/15523"
+    "url": "https://www.skysports.com/rugby-union/munster-vs-scarlets/teams/15523",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/04/16/munster-draw-encouragement-from-three-try-win"
   },
   {
     "away": {
@@ -11923,7 +13933,20 @@
   {
     "away": {
       "score": 7,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Thomas",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Thomas",
+          "value": 2
+        }
+      ],
       "team": "Dragons RFC",
       "lineup": {
         "13": {
@@ -12028,7 +14051,32 @@
     "home": {
       "team": "Munster Rugby",
       "score": 15,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Leamy",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Leamy",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        }
+      ],
       "lineup": {
         "11": {
           "name": "Ronan O'Gara",
@@ -12120,7 +14168,9 @@
       }
     },
     "stadium": "Thomond Park, Limerick",
-    "url": "https://www.skysports.com/rugby-union/munster-vs-dragons/teams/15602"
+    "url": "https://www.skysports.com/rugby-union/munster-vs-dragons/teams/15602",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/04/30/munster-up-to-seventh-after-downing-dragons"
   },
   {
     "away": {
@@ -12671,7 +14721,44 @@
     "home": {
       "team": "Dragons RFC",
       "score": 23,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 22,
+          "type": "Penalty",
+          "player": "Thomas",
+          "value": 3
+        },
+        {
+          "minute": 25,
+          "type": "Try",
+          "player": "Charvis",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Maule",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Fussell",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Thomas",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Thomas",
+          "value": 3
+        }
+      ],
       "lineup": {
         "11": {
           "name": "Ceri Sweeney",
@@ -12770,12 +14857,75 @@
       }
     },
     "stadium": "Rodney Parade, Newport",
-    "url": "https://www.skysports.com/rugby-union/dragons-vs-connacht/teams/13876"
+    "url": "https://www.skysports.com/rugby-union/dragons-vs-connacht/teams/13876",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/05/05/loughney-returns-but-connacht-held-scoreless-in-wales"
   },
   {
     "away": {
       "score": 35,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 5
+        },
+        {
+          "minute": 56,
+          "type": "Try",
+          "player": "Quinlan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "O'Connell",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Fogarty",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        }
+      ],
       "team": "Munster Rugby",
       "lineup": {
         "11": {
@@ -12856,7 +15006,26 @@
     "home": {
       "team": "Edinburgh Rugby",
       "score": 9,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 13,
+          "type": "Penalty",
+          "player": "Godman",
+          "value": 3
+        },
+        {
+          "minute": 17,
+          "type": "Penalty",
+          "player": "Godman",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Godman",
+          "value": 3
+        }
+      ],
       "lineup": {
         "13": {
           "name": "Lucio Lopez Fleming",
@@ -12977,7 +15146,9 @@
       }
     },
     "stadium": "BT Murrayfield, Edinburgh",
-    "url": "https://www.skysports.com/rugby-union/edinburgh-vs-munster/teams/14202"
+    "url": "https://www.skysports.com/rugby-union/edinburgh-vs-munster/teams/14202",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/05/05/munster-make-it-three-wins-on-the-trot"
   },
   {
     "away": {
@@ -13506,7 +15677,56 @@
     "home": {
       "team": "Leinster Rugby",
       "score": 31,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 14,
+          "type": "Try",
+          "player": "D'Arcy",
+          "value": 5
+        },
+        {
+          "minute": 51,
+          "type": "Try",
+          "player": "Heaslip",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Contepomi",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Blaney",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Warner",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Contepomi",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "D'Arcy",
+          "value": 2
+        }
+      ],
       "lineup": {
         "12": {
           "name": "Guy Easterby",
@@ -13607,7 +15827,9 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/leinster-vs-borders/teams/15628"
+    "url": "https://www.skysports.com/rugby-union/leinster-vs-borders/teams/15628",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/05/05/five-try-leinster-regain-top-spot"
   },
   {
     "away": {
@@ -13778,7 +16000,26 @@
   {
     "away": {
       "score": 11,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 26,
+          "type": "Penalty",
+          "player": "Contepomi",
+          "value": 3
+        },
+        {
+          "minute": 54,
+          "type": "Try",
+          "player": "Horgan",
+          "value": 5
+        }
+      ],
       "team": "Leinster Rugby",
       "lineup": {
         "12": {
@@ -13884,7 +16125,50 @@
     "home": {
       "team": "Cardiff Rugby",
       "score": 27,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Try",
+          "player": "Sowden-Taylor",
+          "value": 5
+        },
+        {
+          "minute": 18,
+          "type": "Penalty",
+          "player": "Blair",
+          "value": 3
+        },
+        {
+          "minute": 31,
+          "type": "Try",
+          "player": "Williams",
+          "value": 5
+        },
+        {
+          "minute": 47,
+          "type": "Try",
+          "player": "Williams",
+          "value": 5
+        },
+        {
+          "minute": 47,
+          "type": "Conversion",
+          "player": "Robinson",
+          "value": 2
+        },
+        {
+          "minute": 50,
+          "type": "Try",
+          "player": "Stcherbina",
+          "value": 5
+        },
+        {
+          "minute": 50,
+          "type": "Conversion",
+          "player": "Robinson",
+          "value": 2
+        }
+      ],
       "lineup": {
         "12": {
           "name": "Mike Phillips",
@@ -13978,12 +16262,33 @@
       }
     },
     "stadium": "Cardiff Arms Park",
-    "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-leinster/teams/14443"
+    "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-leinster/teams/14443",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/05/12/arms-park-collapse-ends-leinsters-title-tilt"
   },
   {
     "away": {
       "score": 10,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 19,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "Muldoon",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "McHugh",
+          "value": 2
+        }
+      ],
       "team": "Connacht Rugby",
       "lineup": {
         "12": {
@@ -14085,7 +16390,38 @@
     "home": {
       "team": "Scarlets",
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 42,
+          "type": "Try",
+          "player": "Thomas",
+          "value": 5
+        },
+        {
+          "minute": 42,
+          "type": "Conversion",
+          "player": "Thomas",
+          "value": 2
+        },
+        {
+          "minute": 48,
+          "type": "Try",
+          "player": "Thomas",
+          "value": 5
+        },
+        {
+          "minute": 74,
+          "type": "Try",
+          "player": "Evans",
+          "value": 5
+        },
+        {
+          "minute": 74,
+          "type": "Conversion",
+          "player": "Thomas",
+          "value": 2
+        }
+      ],
       "lineup": {
         "13": {
           "name": "Nathan Thomas",
@@ -14169,12 +16505,33 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/scarlets-vs-connacht/teams/13994"
+    "url": "https://www.skysports.com/rugby-union/scarlets-vs-connacht/teams/13994",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/05/12/spirited-connacht-lose-stradey-park-record"
   },
   {
     "away": {
       "score": 10,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 29,
+          "type": "Penalty",
+          "player": "Hodge",
+          "value": 3
+        },
+        {
+          "minute": 59,
+          "type": "Try",
+          "player": "Murray",
+          "value": 5
+        },
+        {
+          "minute": 59,
+          "type": "Conversion",
+          "player": "Hodge",
+          "value": 2
+        }
+      ],
       "team": "Edinburgh Rugby",
       "lineup": {
         "13": {
@@ -14287,7 +16644,38 @@
     "home": {
       "team": "Ulster Rugby",
       "score": 16,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Penalty",
+          "player": "Wallace",
+          "value": 3
+        },
+        {
+          "minute": 15,
+          "type": "Try",
+          "player": "Maxwell",
+          "value": 5
+        },
+        {
+          "minute": 15,
+          "type": "Conversion",
+          "player": "Wallace",
+          "value": 2
+        },
+        {
+          "minute": 33,
+          "type": "Penalty",
+          "player": "Wallace",
+          "value": 3
+        },
+        {
+          "minute": 78,
+          "type": "Penalty",
+          "player": "Wallace",
+          "value": 3
+        }
+      ],
       "lineup": {
         "11": {
           "name": "David Humphreys",
@@ -14369,7 +16757,9 @@
       }
     },
     "stadium": "Ravenhill, Belfast",
-    "url": "https://www.skysports.com/rugby-union/ulster-vs-edinburgh/teams/14409"
+    "url": "https://www.skysports.com/rugby-union/ulster-vs-edinburgh/teams/14409",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/05/12/wallace-inspired-ulster-secure-fifth-place-finish"
   },
   {
     "away": {
@@ -14603,7 +16993,44 @@
   {
     "away": {
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 24,
+          "type": "Penalty",
+          "player": "Parks",
+          "value": 3
+        },
+        {
+          "minute": 44,
+          "type": "Penalty",
+          "player": "Parks",
+          "value": 3
+        },
+        {
+          "minute": 76,
+          "type": "Try",
+          "player": "Beattie",
+          "value": 5
+        },
+        {
+          "minute": 76,
+          "type": "Conversion",
+          "player": "Gregor",
+          "value": 2
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Morrison",
+          "value": 5
+        },
+        {
+          "minute": 78,
+          "type": "Conversion",
+          "player": "Parks",
+          "value": 2
+        }
+      ],
       "team": "Glasgow Warriors",
       "lineup": {
         "13": {
@@ -14704,7 +17131,74 @@
     "home": {
       "team": "Munster Rugby",
       "score": 38,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 16,
+          "type": "Try",
+          "player": "Mafi",
+          "value": 5
+        },
+        {
+          "minute": 16,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": 36,
+          "type": "Try",
+          "player": "Quinlan",
+          "value": 5
+        },
+        {
+          "minute": 36,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": 54,
+          "type": "Try",
+          "player": "Quinlan",
+          "value": 5
+        },
+        {
+          "minute": 54,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": 61,
+          "type": "Try",
+          "player": "Leamy",
+          "value": 5
+        },
+        {
+          "minute": 61,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Payne",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Manning",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        }
+      ],
       "lineup": {
         "11": {
           "name": "Ronan O'Gara",
@@ -14785,6 +17279,8 @@
       }
     },
     "stadium": "Thomond Park, Limerick",
-    "url": "https://www.skysports.com/rugby-union/munster-vs-glasgow-warriors/teams/15662"
+    "url": "https://www.skysports.com/rugby-union/munster-vs-glasgow-warriors/teams/15662",
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2007/05/13/munster-impress-with-five-try-cork-win"
   }
 ]

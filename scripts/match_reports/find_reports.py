@@ -1,5 +1,5 @@
 """Find club-site match reports for Celtic League matches and keep those that state the final score."""
-import datetime as dt, html, json, re, time, pathlib, random, requests
+import collections, datetime as dt, html, json, re, time, pathlib, random, requests, threading
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
 WORK = pathlib.Path(__file__).resolve().parent / 'work'  # git-ignored: report text is copyrighted
@@ -7,8 +7,8 @@ CACHE = WORK / 'cache'
 SITES = ['www.munsterrugby.ie', 'www.irishrugby.ie', 'www.leinsterrugby.ie']
 AGENT = {'User-Agent': 'match-report-prototype'}
 
-def site_urls(host, pages=6):
-    """Article URLs from a club site's sitemap, cached. Six pages reach 2008 on irishrugby.ie."""
+def site_urls(host, pages=14):
+    """Article URLs from a club site's sitemap, cached. irishrugby.ie needs about ten pages to get past 2008."""
     f = CACHE / f'{host}.urls'
     if not f.exists():
         out = []
@@ -28,14 +28,34 @@ ALIASES = {'munster': ['munster'], 'leinster': ['leinster'], 'ulster': ['ulster'
            'swansea': ['swansea'], 'newport': ['newport', 'dragons'], 'bridgend': ['bridgend'],
            'pontypridd': ['pontypridd', 'ponty'], 'ebbw vale': ['ebbw'], 'caerphilly': ['caerphilly']}
 NOT_REPORT = re.compile(r'team-|preview|ticket|u21|u20|u19|-a-|women|schools|youth|squad|line-?up|to-face|ahead|prepare')
+def cardiff_entries():
+    """Cardiff's news URLs carry no date, so use the sitemap's lastmod (the publication date for old posts)."""
+    f = CACHE / 'www.cardiffrugby.wales.tsv'
+    if not f.exists():
+        out = []
+        for n in ('', '2'):
+            time.sleep(10)  # their robots.txt asks for this
+            xml = requests.get(f'https://www.cardiffrugby.wales/post-sitemap{n}.xml', timeout=90, headers=AGENT).text
+            out += re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<T]+)', xml)
+        CACHE.mkdir(parents=True, exist_ok=True)
+        f.write_text('\n'.join(f'{u}\t{d}' for u, d in out))
+    return [line.split('\t') for line in f.read_text().splitlines()]
+
 BY_DATE = {}
+LOCK = threading.Lock()
 
 def index():
-    if not BY_DATE:
-        for u in (u for h in SITES for u in site_urls(h)):
-            m = re.search(r'/(\d{4})/(\d\d)/(\d\d)/(.+)$', u)
-            if m and not NOT_REPORT.search(m[4]):
-                BY_DATE.setdefault(dt.date(int(m[1]), int(m[2]), int(m[3])), []).append((m[4], u))
+    with LOCK:
+        if not BY_DATE:
+            entries = []
+            for u in (u for h in SITES for u in site_urls(h)):
+                m = re.search(r'/(\d{4})/(\d\d)/(\d\d)/(.+)$', u)
+                if m:
+                    entries.append((dt.date(int(m[1]), int(m[2]), int(m[3])), m[4], u))
+            entries += [(dt.date.fromisoformat(d), u.rstrip('/').split('/')[-1], u) for u, d in cardiff_entries() if d < '2009']
+            for day, slug, u in entries:
+                if not NOT_REPORT.search(slug):
+                    BY_DATE.setdefault(day, []).append((slug, u))
     return BY_DATE
 
 def keys(team):
@@ -58,19 +78,26 @@ def candidates(m):
             if n or 'report' in u: out.append((-n, off, u))
     return [u for *_, u in sorted(out)][:6]
 
+HOSTS = collections.defaultdict(threading.Lock)
+
 def article(url):
-    cache = CACHE / (re.sub(r'\W+', '_', url.split('//')[1]) + '.txt')
-    if not cache.exists():
-        time.sleep(4)
-        r = requests.get(url, timeout=40, headers=AGENT)
-        body = re.search(r'(?s)<article.*?</article>', r.text)
-        t = body[0] if body else ''
-        t = re.sub(r'(?s)<(script|style|svg).*?</\1>', ' ', t)
-        t = re.sub(r'</(p|div|li|h\d|tr)>|<br[^>]*>', '\n', t)
-        t = html.unescape(re.sub(r'<[^>]+>', ' ', t))
-        CACHE.mkdir(parents=True, exist_ok=True)
-        cache.write_text(re.sub(r'[ \t\xa0]+', ' ', re.sub(r'\s*\n\s*', '\n', t)).strip())
-    return cache.read_text()
+    host = url.split('/')[2]
+    cache = CACHE / (re.sub(r'\W+', '_', url.split('//')[1])[:200] + '.txt')
+    with HOSTS[host]:
+        if not cache.exists():
+            time.sleep(10 if 'cardiff' in host else 3)
+            r = requests.get(url, timeout=40, headers=AGENT)
+            if r.status_code == 429:
+                raise RuntimeError(f'rate limited by {host}')
+            body = (re.search(r'(?s)<article.*?</article>', r.text)
+                    or re.search(r'(?s)<div class="entry-content.*?(?=<footer|class="wp-block-query)', r.text))
+            t = body[0] if body else ''
+            t = re.sub(r'(?s)<(script|style|svg).*?</\1>', ' ', t)
+            t = re.sub(r'</(p|div|li|h\d|tr)>|<br[^>]*>', '\n', t)
+            t = html.unescape(re.sub(r'<[^>]+>', ' ', t))
+            CACHE.mkdir(parents=True, exist_ok=True)
+            cache.write_text(re.sub(r'[ \t\xa0]+', ' ', re.sub(r'\s*\n\s*', '\n', t)).strip())
+        return cache.read_text()
 
 def states_result(text, m):
     a, b = m['home']['score'], m['away']['score']

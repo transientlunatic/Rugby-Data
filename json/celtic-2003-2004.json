@@ -42,14 +42,62 @@
     "date": "2003-09-05T19:35:00",
     "home": {
       "team": "Leinster Rugby",
-      "score": 8
+      "score": 8,
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Try",
+          "player": "Burke",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "D'Arcy",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Munster Rugby",
-      "score": 15
+      "score": 15,
+      "scores": [
+        {
+          "minute": 30,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": 49,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": 57,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": 65,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": 75,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Donnybrook Stadium|Donnybrook",
-    "attendance": 6000
+    "attendance": 6000,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2003/09/05/munster-get-the-job-done-in-donnybrook"
   },
   {
     "date": "2003-09-06T16:00:00",
@@ -107,14 +155,80 @@
     "date": "2003-09-12T19:30:00",
     "home": {
       "team": "Munster Rugby",
-      "score": 12
+      "score": 12,
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Llanelli Scarlets",
-      "score": 19
+      "score": 19,
+      "scores": [
+        {
+          "minute": 43,
+          "type": "Drop goal",
+          "player": "Bowen",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Bowen",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Bowen",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Bowen",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Bowen",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Bowen",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Thomond Park",
-    "attendance": 5500
+    "attendance": 5500,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2003/09/12/llanelli-end-munster-record"
   },
   {
     "date": "2003-09-12T19:35:00",
@@ -224,14 +338,122 @@
     "date": "2003-09-27T17:30:00",
     "home": {
       "team": "Ospreys",
-      "score": 33
+      "score": 33,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Storey",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Tiueti",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Williams",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Henson",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Henson",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Henson",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Henson",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Henson",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Henson",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Henson",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Munster Rugby",
-      "score": 26
+      "score": 26,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Staunton",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Staunton",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Wallace",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Mullins",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "O'Sullivan",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Staunton",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Staunton",
+          "value": 2
+        }
+      ]
     },
     "stadium": "St Helen's Rugby and Cricket Ground|St Helen's",
-    "attendance": 5200
+    "attendance": 5200,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2003/09/27/neath-swansea-too-strong-for-munster"
   },
   {
     "date": "2003-10-10T19:05:00",
@@ -315,14 +537,86 @@
     "date": "2003-10-17T19:05:00",
     "home": {
       "team": "Newport Gwent Dragons",
-      "score": 29
+      "score": 29,
+      "scores": [
+        {
+          "minute": 1,
+          "type": "Penalty",
+          "player": "Warlow",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Ringer",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Black",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Warlow",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Warlow",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Warlow",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Warlow",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Warlow",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Drop goal",
+          "player": "Warlow",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Munster Rugby",
-      "score": 6
+      "score": 6,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Rodney Parade",
-    "attendance": 3571
+    "attendance": 3571,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2003/10/17/munster-defeated-by-dragons"
   },
   {
     "date": "2003-10-17T19:30:00",
@@ -419,14 +713,80 @@
     "date": "2003-10-24T19:30:00",
     "home": {
       "team": "Munster Rugby",
-      "score": 26
+      "score": 26,
+      "scores": [
+        {
+          "minute": 36,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": 69,
+          "type": "Try",
+          "player": "Wallace",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Mullins",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Staunton",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Staunton",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Glasgow Warriors",
-      "score": 10
+      "score": 10,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Morrison",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Moffat",
+          "value": 5
+        }
+      ]
     },
     "stadium": "Musgrave Park, Cork|Musgrave Park",
-    "attendance": 2000
+    "attendance": 2000,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2003/10/24/munster-beat-glasgow-in-musgrave"
   },
   {
     "date": "2003-10-24T19:30:00",
@@ -497,14 +857,98 @@
     "date": "2003-10-31T19:30:00",
     "home": {
       "team": "Munster Rugby",
-      "score": 22
+      "score": 22,
+      "scores": [
+        {
+          "minute": 53,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Mullins",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Staunton",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Celtic Warriors",
-      "score": 21
+      "score": 21,
+      "scores": [
+        {
+          "minute": 30,
+          "type": "Try",
+          "player": "Booth",
+          "value": 5
+        },
+        {
+          "minute": 56,
+          "type": "Penalty",
+          "player": "Jenkins",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Havili",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Jenkins",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Jenkins",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Jenkins",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Thomond Park",
-    "attendance": 3500
+    "attendance": 3500,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2003/10/31/staunton-kicks-munster-to-victory"
   },
   {
     "date": "2003-10-31T19:30:00",
@@ -666,14 +1110,86 @@
     "date": "2003-11-28T19:35:00",
     "home": {
       "team": "Munster Rugby",
-      "score": 31
+      "score": 31,
+      "scores": [
+        {
+          "minute": 11,
+          "type": "Try",
+          "player": "Sheahan",
+          "value": 5
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Payne",
+          "value": 5
+        },
+        {
+          "minute": 37,
+          "type": "Try",
+          "player": "Mullins",
+          "value": 5
+        },
+        {
+          "minute": 54,
+          "type": "Try",
+          "player": "Sheahan",
+          "value": 5
+        },
+        {
+          "minute": 64,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "O'Gara",
+          "value": 2
+        }
+      ]
     },
     "away": {
       "team": "Cardiff Rugby",
-      "score": 10
+      "score": 10,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Robinson",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Harris",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Harris",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Musgrave Park, Cork|Musgrave Park",
-    "attendance": 5500
+    "attendance": 5500,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2003/11/28/munster-back-to-winning-ways"
   },
   {
     "date": "2003-11-28T19:35:00",
@@ -744,14 +1260,25 @@
     "date": "2004-01-02T19:00:00",
     "home": {
       "team": "Connacht Rugby",
-      "score": 0
+      "score": 0,
+      "scores": []
     },
     "away": {
       "team": "Munster Rugby",
-      "score": 3
+      "score": 3,
+      "scores": [
+        {
+          "minute": 67,
+          "type": "Penalty",
+          "player": "O'Gara",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Dubarry Park",
-    "attendance": 3500
+    "attendance": 3500,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2004/01/03/munster-slip-past-connacht"
   },
   {
     "date": "2004-01-02T19:05:00",
@@ -822,27 +1349,159 @@
     "date": "2004-02-06T19:30:00",
     "home": {
       "team": "Munster Rugby",
-      "score": 29
+      "score": 29,
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Penalty",
+          "player": "Staunton",
+          "value": 3
+        },
+        {
+          "minute": 60,
+          "type": "Try",
+          "player": "Horgan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Blaney",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Horgan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Henderson",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Holland",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Holland",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": null,
+          "value": 2
+        }
+      ]
     },
     "away": {
       "team": "Borders",
-      "score": 21
+      "score": 21,
+      "scores": [
+        {
+          "minute": 32,
+          "type": "Try",
+          "player": "Kane",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Kane",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "MacLeod",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Morton",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Morton",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Morton",
+          "value": 2
+        }
+      ]
     },
     "stadium": "Musgrave Park, Cork|Musgrave Park",
-    "attendance": 3800
+    "attendance": 3800,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2004/02/06/borders-unable-to-stop-munster"
   },
   {
     "date": "2004-02-06T19:30:00",
     "home": {
       "team": "Ulster Rugby",
-      "score": 10
+      "score": 10,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Cunningham",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Larkin",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Larkin",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Llanelli Scarlets",
-      "score": 9
+      "score": 9,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Bowen",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Bowen",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Drop goal",
+          "player": "Phillips",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Kingspan Stadium|Ravenhill",
-    "attendance": 6603
+    "attendance": 6603,
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2004/02/06/ulster-top-celtic-league-table"
   },
   {
     "date": "2004-02-07T17:30:00",
@@ -913,14 +1572,80 @@
     "date": "2004-02-13T19:35:00",
     "home": {
       "team": "Munster Rugby",
-      "score": 24
+      "score": 24,
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Try",
+          "player": "Lawlor",
+          "value": 5
+        },
+        {
+          "minute": 71,
+          "type": "Try",
+          "player": "Henderson",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Kelly",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Kelly",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Holland",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Holland",
+          "value": 2
+        }
+      ]
     },
     "away": {
       "team": "Leinster Rugby",
-      "score": 13
+      "score": 13,
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Penalty",
+          "player": "Leek",
+          "value": 3
+        },
+        {
+          "minute": 15,
+          "type": "Penalty",
+          "player": "Leek",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Kearney",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Leek",
+          "value": 2
+        }
+      ]
     },
     "stadium": "Musgrave Park, Cork|Musgrave Park",
-    "attendance": 5400
+    "attendance": 5400,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2004/02/13/munster-secure-bonus-point"
   },
   {
     "date": "2004-02-15T17:05:00",
@@ -952,14 +1677,116 @@
     "date": "2004-02-20T19:30:00",
     "home": {
       "team": "Llanelli Scarlets",
-      "score": 37
+      "score": 37,
+      "scores": [
+        {
+          "minute": 30,
+          "type": "Try",
+          "player": "Watkins",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Williams",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Rees",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Bowen",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Bowen",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Bowen",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Bowen",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Bowen",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Bowen",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Bowen",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Bowen",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Munster Rugby",
-      "score": 20
+      "score": 20,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Horgan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Horgan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Reddan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Henderson",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Henderson",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Stradey Park",
-    "attendance": 6169
+    "attendance": 6169,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2004/02/21/llanelli-37-munster-20"
   },
   {
     "date": "2004-02-20T19:30:00",
@@ -1056,14 +1883,74 @@
     "date": "2004-02-27T19:35:00",
     "home": {
       "team": "Munster Rugby",
-      "score": 15
+      "score": 15,
+      "scores": [
+        {
+          "minute": 17,
+          "type": "Penalty",
+          "player": "Henderson",
+          "value": 3
+        },
+        {
+          "minute": 46,
+          "type": "Try",
+          "player": "Reddan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Payne",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Henderson",
+          "value": 2
+        }
+      ]
     },
     "away": {
       "team": "Ospreys",
-      "score": 18
+      "score": 18,
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Drop goal",
+          "player": "Connor",
+          "value": 3
+        },
+        {
+          "minute": 44,
+          "type": "Penalty",
+          "player": "Connor",
+          "value": 3
+        },
+        {
+          "minute": 51,
+          "type": "Try",
+          "player": "Seveali'i",
+          "value": 5
+        },
+        {
+          "minute": 54,
+          "type": "Try",
+          "player": "Seveali'i",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Connor",
+          "value": 2
+        }
+      ]
     },
     "stadium": "Musgrave Park, Cork|Musgrave Park",
-    "attendance": 8000
+    "attendance": 8000,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2004/02/27/elvis-rocks-munster"
   },
   {
     "date": "2004-02-28T14:30:00",
@@ -1173,14 +2060,67 @@
     "date": "2004-03-12T19:05:00",
     "home": {
       "team": "Celtic Warriors",
-      "score": 0
+      "score": 0,
+      "scores": []
     },
     "away": {
       "team": "Ulster Rugby",
-      "score": 28
+      "score": 28,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Stewart",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "McMillan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Humphreys",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Humphreys",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Humphreys",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Brewery Field",
-    "attendance": 2000
+    "attendance": 2000,
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2004/03/13/celtic-league-ulster-win-but-munster-lose"
   },
   {
     "date": "2004-03-12T19:30:00",
@@ -1199,14 +2139,62 @@
     "date": "2004-03-12T19:30:00",
     "home": {
       "team": "Munster Rugby",
-      "score": 6
+      "score": 6,
+      "scores": [
+        {
+          "minute": 27,
+          "type": "Penalty",
+          "player": "Lawlor",
+          "value": 3
+        },
+        {
+          "minute": 32,
+          "type": "Penalty",
+          "player": "Lawlor",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Newport Gwent Dragons",
-      "score": 16
+      "score": 16,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Marinos",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Montgomery",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Montgomery",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Montgomery",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Montgomery",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Thomond Park",
-    "attendance": 4470
+    "attendance": 4470,
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2004/03/13/celtic-league-ulster-win-but-munster-lose"
   },
   {
     "date": "2004-03-12T19:30:00",
@@ -1303,14 +2291,98 @@
     "date": "2004-03-26T19:35:00",
     "home": {
       "team": "Glasgow Warriors",
-      "score": 12
+      "score": 12,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Kerr",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Morrison",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Moffat",
+          "value": 2
+        }
+      ]
     },
     "away": {
       "team": "Munster Rugby",
-      "score": 37
+      "score": 37,
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Penalty",
+          "player": "Lawlor",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Kelly",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "McPhail",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Henderson",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Lawlor",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Murphy",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Lawlor",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Lawlor",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Lawlor",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Lawlor",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Hughenden Stadium|Hughenden",
-    "attendance": 2645
+    "attendance": 2645,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2004/03/27/munster-too-strong-for-glasgow"
   },
   {
     "date": "2004-03-28T16:00:00",
@@ -1329,14 +2401,116 @@
     "date": "2004-04-02T19:05:00",
     "home": {
       "team": "Celtic Warriors",
-      "score": 29
+      "score": 29,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Jenkins",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Bryan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Sweeney",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Sweeney",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Sweeney",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Sweeney",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Sweeney",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Sweeney",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Sweeney",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Munster Rugby",
-      "score": 25
+      "score": 25,
+      "scores": [
+        {
+          "minute": 1,
+          "type": "Penalty",
+          "player": "Holland",
+          "value": 3
+        },
+        {
+          "minute": 30,
+          "type": "Try",
+          "player": "Horgan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Holland",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Cullen",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Holland",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Holland",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Holland",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Sardis Road",
-    "attendance": 4157
+    "attendance": 4157,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2004/04/03/munster-unlucky-at-sardis-road"
   },
   {
     "date": "2004-04-02T19:30:00",
@@ -1381,14 +2555,98 @@
     "date": "2004-04-03T14:30:00",
     "home": {
       "team": "Connacht Rugby",
-      "score": 24
+      "score": 24,
+      "scores": [
+        {
+          "minute": 65,
+          "type": "Penalty",
+          "player": "McHugh",
+          "value": 3
+        },
+        {
+          "minute": 72,
+          "type": "Try",
+          "player": "O'Sullivan",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "McHugh",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Farley",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "McHugh",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "McHugh",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "McHugh",
+          "value": 2
+        }
+      ]
     },
     "away": {
       "team": "Ospreys",
-      "score": 21
+      "score": 21,
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Tandy",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Bater",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Henson",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Henson",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Henson",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Henson",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Galway Sportsgrounds|Sportsground",
-    "attendance": 2964
+    "attendance": 2964,
+    "events_source": "irishrugby.ie",
+    "events_url": "https://www.irishrugby.ie/2004/04/03/celtic-league-connacht-win-in-the-sportsground"
   },
   {
     "date": "2004-04-03T17:30:00",
@@ -1446,14 +2704,92 @@
     "date": "2004-04-16T19:30:00",
     "home": {
       "team": "Munster Rugby",
-      "score": 17
+      "score": 17,
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Try",
+          "player": "Payne",
+          "value": 5
+        },
+        {
+          "minute": 43,
+          "type": "Penalty",
+          "player": "Holland",
+          "value": 3
+        },
+        {
+          "minute": 58,
+          "type": "Penalty",
+          "player": "Holland",
+          "value": 3
+        },
+        {
+          "minute": 61,
+          "type": "Penalty",
+          "player": "Holland",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Holland",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Edinburgh Rugby",
-      "score": 28
+      "score": 28,
+      "scores": [
+        {
+          "minute": 13,
+          "type": "Try",
+          "player": "Hogg",
+          "value": 5
+        },
+        {
+          "minute": 17,
+          "type": "Penalty",
+          "player": "Warnock",
+          "value": 3
+        },
+        {
+          "minute": 19,
+          "type": "Try",
+          "player": "Southwell",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Blackadder",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Strokosch",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Warnock",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Warnock",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Musgrave Park, Cork|Musgrave Park",
-    "attendance": 4935
+    "attendance": 4935,
+    "events_source": "munsterrugby.ie",
+    "events_url": "https://www.munsterrugby.ie/2004/04/17/munsters-poor-run-in-the-celtic-league-continues"
   },
   {
     "date": "2004-04-16T19:35:00",

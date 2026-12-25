@@ -1,6 +1,6 @@
 # Match report extraction (prototype)
 
-Gets scoring events out of prose match reports on club and union sites. It changes nothing in `json/`.
+Gets scoring events out of prose match reports on club and union sites.
 
 ```
 python scripts/match_reports/find_reports.py   # sample matches and fetch reports into work/
@@ -13,8 +13,14 @@ An extraction is accepted only if each side's events add up to the final score.
 
 ## Sources
 
-- Used: munsterrugby.ie, irishrugby.ie, leinsterrugby.ie. Report text stays in `work/`, which is git-ignored.
+- Used: munsterrugby.ie, irishrugby.ie, leinsterrugby.ie, cardiffrugby.wales. Report text stays in `work/`, which is git-ignored.
 - Not used: BBC. Its terms forbid scraping, building datasets and use with language models.
+
+## Full 2001-08 run (2026-12-25)
+
+`run_all.py` then Haiku agents then `apply.py`: 675 matches without events, 253 reports, 166 accepted and written to
+`json/` with `events_source` and `events_url`. The rules parser accepted 99 of them, and agreed with Haiku on each team's
+try count in all 99. None of the 166 has been compared with a second publication.
 
 ## First results (2026-12-25, Celtic League)
 

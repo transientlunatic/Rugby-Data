@@ -43,6 +43,7 @@ ESPN_LEAGUES: Dict[str, Dict] = {
     'top14': {'slug': 270559, 'calendar_year': False},
     'super-rugby': {'slug': 242041, 'calendar_year': True},
     'npc': {'slug': 270563, 'calendar_year': True},
+    'anglo-welsh-cup': {'slug': 236461, 'calendar_year': False},
 }
 
 # Competitions that only `enrich-events` fills. The weekly update leaves them

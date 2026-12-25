@@ -8,7 +8,7 @@ matching braces and the lineup tables that follow it are read as well.
 import re
 from typing import Dict, Iterator, List, Optional, Tuple
 
-from rugby.scrapers.six_nations import (extract_lineups_from_match_section, get_championship_page_wikitext,
+from rugby.scrapers.six_nations import (clean_team_name, extract_lineups_from_match_section, get_championship_page_wikitext,
                                         parse_rugbybox, transform_to_standard_format)
 from rugby.scrapers.espn import same_team
 from rugby.team_names import normalise_match_teams
@@ -121,11 +121,45 @@ def side_by_side_lineups(text: str) -> Tuple[Dict, Dict]:
     return (home, away) if full else ({}, {})
 
 
-def wiki_matches(wikitext: str, since: str = None, until: str = None):
+def _one_parameter_per_line(box: str) -> str:
+    """Start a new line at each of the template's own "|", not those in links or templates."""
+    out, depth, i = [], 0, 0
+    while i < len(box):
+        pair = box[i:i + 2]
+        if pair in ('{{', '[[', '}}', ']]'):
+            depth += 1 if pair in ('{{', '[[') else -1
+            out.append(pair)
+            i += 2
+            continue
+        out.append('\n|' if box[i] == '|' and depth == 1 else box[i])
+        i += 1
+    return ''.join(out)
+
+
+def _a_side(template) -> str:
+    """{{ruA|ARG}} is a second team: its ``name=`` if given, else "Argentina A"."""
+    code, *rest = template[1].split('|')
+    named = next((r.split('=', 1)[1].strip() for r in rest if r.strip().startswith('name=')), None)
+    return named or f"{clean_team_name('{{ru|' + code.strip() + '}}')} A"
+
+
+def tidy_box(box: str, year: int = None) -> str:
+    """Make a rugbybox readable by the parser: one parameter per line, no
+    "(1 BP)" bonus-point notes by the teams, and ``year`` on a date lacking one."""
+    box = re.sub(r'\{\{\s*ruA(?:-rt)?\s*\|([^{}]*)\}\}', _a_side, box, flags=re.I)
+    box = re.sub(r'\(\s*\d\s*(?:BP|TBP|LBP)\s*\)', '', _one_parameter_per_line(box))
+    # "New Zealand Māori|old" (an old-badge argument) and "August 23, 2025" dates
+    box = re.sub(r'(\{\{\s*ru(?:-rt)?\s*\|[^|{}]+)\|old\}\}', r'\1}}', box, flags=re.I)
+    box = re.sub(r'(\n\|\s*date\s*=[ \t]*)([A-Z][a-z]+) (\d{1,2}), (\d{4})', r'\1\3 \2 \4', box)
+    if year:
+        box = re.sub(r'(\n\|\s*date\s*=[ \t]*)(\d{1,2}\s+[A-Z][a-z]+\b)(?![ \t]*\d{4})', rf'\1\2 {year}', box)
+    return box
+
+
+def wiki_matches(wikitext: str, since: str = None, until: str = None, year: int = None, clubs: bool = False):
     out = []
     for box, after in boxes_with_lineups(wikitext):
-        # "|date = 1 June 2006|" style: the parser wants each parameter's pipe to lead its line
-        parsed = parse_rugbybox(re.sub(r'\|[ \t]*\n(?=[ \t]*[a-z0-9_]+[ \t]*=)', '\n|', box))
+        parsed = parse_rugbybox(tidy_box(box, year))
         if not parsed:
             continue
         home = away = None
@@ -145,7 +179,7 @@ def wiki_matches(wikitext: str, since: str = None, until: str = None):
         date = str(m.get('date', ''))[:10]
         if m['home'].get('score') is None or not date[:4].isdigit():
             continue
-        if NOT_A_TEST.search(m['home']['team']) or NOT_A_TEST.search(m['away']['team']):
+        if not clubs and (NOT_A_TEST.search(m['home']['team']) or NOT_A_TEST.search(m['away']['team'])):
             continue
         if (since and date < since) or (until and date > until):
             continue

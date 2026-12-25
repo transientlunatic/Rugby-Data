@@ -85,6 +85,14 @@ _TEAM_VALUE = re.compile(r'("team"\s*:\s*)("(?:[^"\\]|\\.)*")')
 _SEASON_FILE = re.compile(r"^(?P<comp>.+)-(?P<a>\d{4})-(?P<b>\d{4})(?P<ext>\.json)$")
 
 
+# Country codes some international pages leave as text
+TEAM_NAME_ALIASES.update({
+    'DEU': 'Germany', 'FJI': 'Fiji', 'MDA': 'Moldova', 'NLD': 'Netherlands', 'POL': 'Poland',
+    'PRT': 'Portugal', 'SPA': 'Spain', 'SUI': 'Switzerland', 'SWE': 'Sweden', 'UKR': 'Ukraine',
+    'URY': 'Uruguay',
+})
+
+
 def canonical_team_name(name: Optional[str]) -> Optional[str]:
     """Canonical spelling of ``name`` (stripped); ``None`` and blanks pass through."""
     if name is None:

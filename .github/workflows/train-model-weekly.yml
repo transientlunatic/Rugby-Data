@@ -1,10 +1,15 @@
-name: Train Model (Weekly VI)
+name: Train Model (Weekly)
 
 on:
   schedule:
     - cron: '30 20 * * 0'  # Sunday 20:30 UTC
   workflow_dispatch:
     inputs:
+      method:
+        description: 'exact (solver with the drift prior) or advi (the old variational fit)'
+        type: choice
+        options: [exact, advi]
+        default: exact
       training-iterations:
         description: 'VI iterations (default: 50000, matching train_model.py)'
         default: '50000'
@@ -86,8 +91,19 @@ jobs:
             echo "ℹ No checkpoint found, will train fresh"
           fi
 
-      - name: Train model
+      # Exact solver over every season since 2011. Hyperparameters are reused from the previous
+      # checkpoint if it has them; otherwise they are chosen, which takes about 20 minutes.
+      - name: Train model (exact)
+        if: github.event.inputs.method != 'advi'
         run: |
+          mkdir -p ~/.cache/rugby_ranking/weekly-model
+          python -m rugby_ranking.tools.train_exact --data-dir json --name weekly-model \
+            --hyper-file ~/.cache/rugby_ranking/weekly-model/hyper.json
+
+      - name: Train model (variational)
+        if: github.event.inputs.method == 'advi'
+        run: |
+          rm -f ~/.cache/rugby_ranking/weekly-model/hyper.json
           python -c "
           import sys
           from pathlib import Path
@@ -193,12 +209,9 @@ jobs:
         run: |
           cd ~/.cache/rugby_ranking/weekly-model
           # Include vi_approx.pkl only if it exists (it may fail to pickle)
-          if [ -f vi_approx.pkl ]; then
-            tar -czf checkpoint.tar.gz trace.nc vi_approx.pkl metadata.pkl
-          else
-            echo "⚠ vi_approx.pkl not found, creating checkpoint without it"
-            tar -czf checkpoint.tar.gz trace.nc metadata.pkl
-          fi
+          extra=""
+          for f in vi_approx.pkl hyper.json; do [ -f "$f" ] && extra="$extra $f"; done
+          tar -czf checkpoint.tar.gz trace.nc metadata.pkl $extra
 
       - name: Upload checkpoint artifact
         uses: actions/upload-artifact@v4
@@ -218,7 +231,7 @@ jobs:
       - name: Summary
         run: |
           echo "### Model Training Complete" >> $GITHUB_STEP_SUMMARY
-          echo "✅ VI training completed successfully" >> $GITHUB_STEP_SUMMARY
+          echo "✅ Training completed (${{ github.event.inputs.method || 'exact' }})" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
 
           if [ "${{ github.event.inputs.force-fresh-training }}" = "true" ]; then

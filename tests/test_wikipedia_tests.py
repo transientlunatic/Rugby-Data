@@ -106,3 +106,15 @@ def test_club_page_date_formats(date):
     match, = wiki_matches(box, clubs=True)
     assert match['date'].startswith('2002-07-19')
     assert match['home']['team'] == 'Border Bulldogs'
+
+
+@pytest.mark.parametrize("raw, name", [
+    ("{{Ru-rt|JPN|name=Japan XV}}", "Japan XV"),
+    ("{{Ru-rt|New Zealand Māori|name=Māori All Blacks}}", "Māori All Blacks"),
+    ("{{ru|New Zealand Māori}}", "New Zealand Māori"),
+    ("[[File:British and Irish Lions flag.svg|23px]] [[British & Irish Lions]]", "British & Irish Lions"),
+    ("[[British & Irish Lions]] [[File:British and Irish Lions flag.svg|23px]]", "British & Irish Lions"),
+    ("[[File:British and Irish Lions flag.svg|23px]]{{flag|British & Irish Lions}}", "British & Irish Lions"),
+])
+def test_clean_team_name_keeps_names_that_were_lost(raw, name):
+    assert clean_team_name(raw) == name

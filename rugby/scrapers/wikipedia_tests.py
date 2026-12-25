@@ -5,6 +5,7 @@ Used for pages the standard ``extract_rugbybox_templates`` only partly reads
 matching braces and the lineup tables that follow it are read as well.
 """
 
+import calendar
 import re
 from typing import Dict, Iterator, List, Optional, Tuple
 
@@ -151,6 +152,14 @@ def tidy_box(box: str, year: int = None) -> str:
     # "New Zealand Māori|old" (an old-badge argument) and "August 23, 2025" dates
     box = re.sub(r'(\{\{\s*ru(?:-rt)?\s*\|[^|{}]+)\|old\}\}', r'\1}}', box, flags=re.I)
     box = re.sub(r'(\n\|\s*date\s*=[ \t]*)([A-Z][a-z]+) (\d{1,2}), (\d{4})', r'\1\3 \2 \4', box)
+    # "19/07/2002", "18:00 2009-10-24", "31 Aug 2012" and bold club names
+    box = re.sub(r'(\n\|\s*date\s*=[ \t]*)(?:\d{1,2}:\d{2}\s+)?(\d{4})-(\d\d)-(\d\d)',
+                 lambda m: f'{m[1]}{int(m[4])} {calendar.month_name[int(m[3])]} {m[2]}', box)
+    box = re.sub(r'(\n\|\s*date\s*=[ \t]*)(\d{1,2})/(\d{1,2})/(\d{4})',
+                 lambda m: f'{m[1]}{int(m[2])} {calendar.month_name[int(m[3])]} {m[4]}', box)
+    box = re.sub(r'(\n\|\s*date\s*=[ \t]*\d{1,2} )(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\b\.?',
+                 lambda m: m[1] + calendar.month_name[list(calendar.month_abbr).index(m[2][:3])], box)
+    box = re.sub(r"(\n\|\s*(?:home|away)\s*=[^\n]*)", lambda m: m[1].replace("'''", ''), box)
     if year:
         box = re.sub(r'(\n\|\s*date\s*=[ \t]*)(\d{1,2}\s+[A-Z][a-z]+\b)(?![ \t]*\d{4})', rf'\1\2 {year}', box)
     return box

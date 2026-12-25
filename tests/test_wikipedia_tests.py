@@ -77,3 +77,23 @@ def test_two_team_table_keeps_sides_and_substitution_minutes():
     home, away = side_by_side_lineups(rows)
     assert home['15']['name'] == 'Home 15' and away['15']['off'] == [70] and home['22']['on'] == [53]
     assert side_by_side_lineups(rows.split('|-')[1]) == ({}, {})
+
+
+def test_one_line_box_with_bonus_note_and_yearless_date():
+    from rugby.scrapers.wikipedia_tests import wiki_matches
+    box = ('{{rugbybox|date=4 June|home=(1 BP) {{ru-rt|ARG}}|score=39–25|away={{ru|NAM}}'
+           '|stadium=[[Estadio Charrúa|Charrúa]]}}')
+    (m,) = wiki_matches(box, year=2019)
+    assert (m['date'][:10], m['home']['team'], m['home']['score'], m['away']['team']) == ('2019-06-04', 'Argentina', 39, 'Namibia')
+
+
+def test_club_pages_keep_rugby_in_team_names():
+    from rugby.scrapers.wikipedia_tests import wiki_matches
+    box = '{{rugbybox\n|date=29 September 2006\n|team1=[[Ospreys]]\n|score=49–19\n|team2=Gloucester Rugby\n}}'
+    assert wiki_matches(box) == [] and len(wiki_matches(box, clubs=True)) == 1
+
+
+def test_second_teams_are_named_apart_from_the_test_side():
+    from rugby.scrapers.wikipedia_tests import tidy_box
+    assert 'Argentina XV' in tidy_box('{{rugbybox|home={{RuA|ARG|name=Argentina XV}}}}')
+    assert 'Italy A' in tidy_box('{{rugbybox|away={{ruA-rt|ITA}}}}')

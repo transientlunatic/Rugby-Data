@@ -17,6 +17,8 @@ LABELS = {
     'euro-champions': 'European Champions Cup', 'euro-challenge': 'European Challenge Cup',
     'super-rugby': 'Super Rugby', 'currie-cup': 'Currie Cup', 'npc': 'NPC',
     'japan-league-one': 'Japan League One', 'rugby-europe-championship': 'Rugby Europe Championship',
+    'anglo-welsh-cup': 'Anglo-Welsh Cup', 'pacific-nations-cup': 'Pacific Nations Cup', 'nations-cup': 'Nations Cup',
+    'americas-rugby-championship': 'Americas Rugby Championship', 'tbilisi-cup': 'Tbilisi Cup',
     'six-nations': 'Six Nations', 'mid-year-internationals': 'Mid-year internationals',
     'end-of-year-internationals': 'End-of-year internationals', 'rugby-world-cup': 'Rugby World Cup',
 }

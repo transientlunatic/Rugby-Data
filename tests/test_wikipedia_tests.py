@@ -1,3 +1,4 @@
+import pytest
 from rugby.scrapers.six_nations import clean_team_name
 from rugby.scrapers.wikipedia_tests import NOT_A_TEST, rugbyboxes, wiki_matches
 
@@ -97,3 +98,11 @@ def test_second_teams_are_named_apart_from_the_test_side():
     from rugby.scrapers.wikipedia_tests import tidy_box
     assert 'Argentina XV' in tidy_box('{{rugbybox|home={{RuA|ARG|name=Argentina XV}}}}')
     assert 'Italy A' in tidy_box('{{rugbybox|away={{ruA-rt|ITA}}}}')
+
+
+@pytest.mark.parametrize('date', ['19/07/2002', '15:00 2002-07-19', '19 Jul 2002'])
+def test_club_page_date_formats(date):
+    box = "{{Rugbybox\n| date = %s\n| home = '''[[Border Bulldogs]]'''\n| score = 12 - 25\n| away = [[Falcons]]\n}}" % date
+    match, = wiki_matches(box, clubs=True)
+    assert match['date'].startswith('2002-07-19')
+    assert match['home']['team'] == 'Border Bulldogs'

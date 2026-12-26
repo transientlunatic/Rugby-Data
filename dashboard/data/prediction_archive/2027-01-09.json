@@ -100,5 +100,158 @@
     "actual_result": null,
     "result_updated_at": null,
     "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-26T17:26:50_sharks-vs-castres_2027-01-09",
+    "prediction_metadata": {
+      "timestamp": "2026-12-26T17:26:50.622161+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2027-01-09_Sharks-vs-Castres",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2027-01-09T13:00:00+00:00",
+      "home_team": "Sharks",
+      "away_team": "Castres",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Sharks",
+        "mean": 33.39,
+        "std": 16.2613006859845,
+        "median": 31.5,
+        "ci_lower": 9.900000000000006,
+        "ci_upper": 61.049999999999955
+      },
+      "away": {
+        "team": "Castres",
+        "mean": 16.046,
+        "std": 10.81757292556884,
+        "median": 14.0,
+        "ci_lower": 0.0,
+        "ci_upper": 35.0
+      },
+      "home_win_prob": 0.7380070639490133,
+      "away_win_prob": 0.2439929360509867,
+      "draw_prob": 0.018,
+      "predicted_margin": 17.344,
+      "margin_std": 19.25714579058901,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-26T17:26:50_edinburgh-rugby-vs-harlequins_2027-01-09",
+    "prediction_metadata": {
+      "timestamp": "2026-12-26T17:26:50.677832+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2027-01-09_Edinburgh Rugby-vs-Harlequins",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2027-01-09T13:00:00+00:00",
+      "home_team": "Edinburgh Rugby",
+      "away_team": "Harlequins",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Edinburgh Rugby",
+        "mean": 34.888,
+        "std": 16.643540969397108,
+        "median": 33.0,
+        "ci_lower": 11.950000000000003,
+        "ci_upper": 65.04999999999995
+      },
+      "away": {
+        "team": "Harlequins",
+        "mean": 23.572,
+        "std": 13.775369904289322,
+        "median": 21.0,
+        "ci_lower": 5.0,
+        "ci_upper": 48.049999999999955
+      },
+      "home_win_prob": 0.6332997565111635,
+      "away_win_prob": 0.34070024348883643,
+      "draw_prob": 0.026,
+      "predicted_margin": 11.316,
+      "margin_std": 21.773014122991793,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-26T17:26:50_toulon-vs-ospreys_2027-01-09",
+    "prediction_metadata": {
+      "timestamp": "2026-12-26T17:26:50.733884+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2027-01-09_Toulon-vs-Ospreys",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2027-01-09T13:00:00+00:00",
+      "home_team": "Toulon",
+      "away_team": "Ospreys",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Toulon",
+        "mean": 27.77,
+        "std": 14.134960205108468,
+        "median": 26.0,
+        "ci_lower": 7.0,
+        "ci_upper": 54.0
+      },
+      "away": {
+        "team": "Ospreys",
+        "mean": 20.848,
+        "std": 12.369999838318511,
+        "median": 19.0,
+        "ci_lower": 5.0,
+        "ci_upper": 43.0
+      },
+      "home_win_prob": 0.5920300290962244,
+      "away_win_prob": 0.3559699709037756,
+      "draw_prob": 0.052,
+      "predicted_margin": 6.922,
+      "margin_std": 18.139898456165625,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
   }
 ]

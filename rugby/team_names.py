@@ -24,6 +24,10 @@ from pathlib import Path
 from typing import Dict, Optional, Tuple
 
 TEAM_NAME_ALIASES: Dict[str, str] = {
+    'Māori All Blacks': 'New Zealand Māori',
+    'British and Irish Lions': 'British & Irish Lions',
+    'NZ Māori': 'New Zealand Māori',
+    'NZ Maori': 'New Zealand Māori',
     'Crusaders |': 'Crusaders',
     'Cheetahs |': 'Cheetahs',
     'Neath–Swansea Ospreys': 'Ospreys',

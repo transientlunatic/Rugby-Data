@@ -660,6 +660,20 @@ def clean_team_name(team_str: str) -> str:
     """
     if not team_str:
         return ""
+
+    # Flag images ("[[File:flag.svg|23px]]") carry no name
+    team_str = re.sub(r'\[\[(?:File|Image):[^\]]*\]\]', '', team_str, flags=re.I).strip()
+
+    # {{ru|...|name=Japan XV}} names the side explicitly; {{ru|New Zealand Māori}}
+    # and {{flag|Country}} use a name where a code usually goes
+    template = re.search(r'\{\{\s*(?:ru(?:-rt)?|flag)\s*\|([^{}]*)\}\}', team_str, re.I)
+    if template:
+        first, *rest = [part.strip() for part in template[1].split('|')]
+        named = next((r.split('=', 1)[1].strip() for r in rest if r.startswith('name=')), None)
+        if named:
+            return named
+        if not re.fullmatch(r'[A-Z]{2,3}', first):
+            return first
     
     # Handle {{ru|CODE}} or {{ru-rt|CODE}} format (Rugby World Cup pages)
     # Country codes used in international rugby pages
@@ -677,7 +691,7 @@ def clean_team_name(team_str: str) -> str:
         'PAR': 'Paraguay', 'ROU': 'Romania', 'SWI': 'Switzerland', 'TGA': 'Tonga',
         'UGA': 'Uganda', 'UAE': 'United Arab Emirates',
         'MNE': 'Montenegro', 'GIB': 'Gibraltar', 'CZE': 'Czech Republic', 'NLD': 'Netherlands',
-        'SUI': 'Switzerland'
+        'SUI': 'Switzerland', 'JAP': 'Japan'
     }
     
     # Handle {{ru|CODE}} or {{ru-rt|CODE}} format - try both 3-letter and 2-letter codes

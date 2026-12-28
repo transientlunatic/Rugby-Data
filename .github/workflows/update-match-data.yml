@@ -41,8 +41,8 @@ jobs:
 
       - name: Update match data
         env:
-          # Optional. Without it the club competitions update from ESPN, and
-          # Pro D2 / RFU Championship are skipped (see AUTOMATION.md).
+          # Optional. Without it the club competitions update from ESPN. Pro D2
+          # and the RFU Championship never need it (see AUTOMATION.md).
           INCROWD_APP_ID: ${{ secrets.INCROWD_APP_ID }}
         run: |
           ARGS=""

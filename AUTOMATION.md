@@ -17,9 +17,21 @@ Currently, the automation supports the following competitions, defined in `LEAGU
 > without an `X-APP-ID` header, and we don't have an app id. Until one is set
 > as the `INCROWD_APP_ID` repository secret (it is passed to the update step
 > and sent automatically), the club competitions update from **ESPN** instead:
-> URC, Premiership, Top 14, Champions Cup and Challenge Cup. **Pro D2 and the RFU
-> Championship are not on ESPN** and are skipped with a warning, so they stop
-> receiving updates. See "ESPN" under Data Sources.
+> URC, Premiership, Top 14, Champions Cup and Challenge Cup. See "ESPN" under
+> Data Sources.
+>
+> **Pro D2 and the RFU Championship** are not on ESPN and no longer use InCrowd
+> at all:
+> - **Pro D2** comes from the French league's site, `prod2.lnr.fr`: fixtures,
+>   results, tries, conversions, penalties, cards, replacements and lineups. It
+>   doesn't record missed kicks.
+> - **RFU Championship** comes from `ultimaterugby.com`: fixtures, results,
+>   scoring (missed kicks included), cards and lineups. Replacements are only
+>   recorded for some matches, rounds are counted from each club's games, and
+>   play-offs appear only once their clubs are known.
+>
+> Neither adds lineups before a match is played. Where a source's scoring events
+> don't add up to the final score, the result is kept and the events left out.
 
 InCrowd Sports API (club competitions):
 - **URC (United Rugby Championship)**: Latest season data including:

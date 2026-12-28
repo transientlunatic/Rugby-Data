@@ -12,7 +12,7 @@ from typing import List, Dict, Optional
 import click
 import requests
 
-from .espn_sync import load_matches, sync_season
+from .espn_sync import OTHER_SOURCES, load_matches, sync_season
 from .scrapers.espn import ESPN_LEAGUES
 from .scrapers.six_nations import scrape_championship
 from .team_names import canonical_team_name, normalise_match_teams
@@ -457,23 +457,25 @@ def update_wikipedia_data(league: str, season: str, league_config: Dict,
 
 def update_from_espn(league: str, season: str, league_config: Dict,
                      json_dir: Path, dry_run: bool = False) -> Dict:
-    """Update a club competition from ESPN: new results with scoring events and
-    lineups, new and re-dated fixtures. Matches already in the file keep
-    their round, venue and anything else ESPN doesn't supply."""
+    """Update a club competition from ESPN, or from its source in
+    ``OTHER_SOURCES`` if ESPN doesn't have it: new results with scoring events
+    and lineups, new and re-dated fixtures. Matches already in the file keep
+    their round, venue and anything else the source doesn't supply."""
     prefix = league_config['filename_prefix']
-    click.echo("  Source: ESPN (no InCrowd app id configured)")
+    source = OTHER_SOURCES[prefix].name if prefix in OTHER_SOURCES else 'ESPN'
+    click.echo(f"  Source: {source}")
     try:
         got = sync_season(prefix, season, json_dir, dry_run=dry_run, add_missing=True, fixtures=True)
     except Exception as e:      # network or format surprises: report, don't crash the run
         return {'new_matches': 0, 'updated_matches': 0, 'total_matches': 0,
-                'errors': [f"ESPN update failed for {league_config['name']} {season}: {e}"], 'warnings': []}
+                'errors': [f"{source} update failed for {league_config['name']} {season}: {e}"], 'warnings': []}
     if got:
         click.echo("  " + ", ".join(f"{k}={v}" for k, v in sorted(got.items())))
     warnings = []
     if got.get('no_espn_events'):
-        warnings.append(f"ESPN lists no {league_config['name']} matches for {season}")
+        warnings.append(f"{source} lists no {league_config['name']} matches for {season}")
     if got.get('events_dont_add_up'):
-        warnings.append(f"{league_config['name']} {season}: {got['events_dont_add_up']} match(es) whose ESPN "
+        warnings.append(f"{league_config['name']} {season}: {got['events_dont_add_up']} match(es) whose {source} "
                         "scoring events don't add up to the score; result kept, events left out")
     matches = load_matches(json_dir / f"{prefix}-{season}.json") or []
     return {
@@ -508,6 +510,10 @@ def update_league_data(league: str, season: str, json_dir: Path,
         if start_year < api_cutoff:
             click.echo(f"  Using Wikipedia for {season} (API data available from {api_cutoff}-{api_cutoff+1} onwards)")
             return update_wikipedia_data(league, season, league_config, json_dir, dry_run)
+
+    # Pro D2 and the RFU Championship have their own sources, app id or not
+    if league_config['filename_prefix'] in OTHER_SOURCES:
+        return update_from_espn(league, season, league_config, json_dir, dry_run)
 
     if not os.environ.get(INCROWD_APP_ID_ENV):
         if league_config['filename_prefix'] in ESPN_LEAGUES:

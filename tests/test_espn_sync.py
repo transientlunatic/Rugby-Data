@@ -213,11 +213,18 @@ class TestUpdateRouting:
         assert calls[0][0][:2] == ('celtic', '2026-2027') and calls[0][1]['fixtures'] is True
         assert stats['updated_matches'] == 2 and not stats['errors']
 
-    def test_without_app_id_uncovered_leagues_warn_not_fail(self, tmp_path, monkeypatch):
-        monkeypatch.delenv(update.INCROWD_APP_ID_ENV, raising=False)
+    @pytest.mark.parametrize('league', ['pro-d2', 'championship'])
+    @pytest.mark.parametrize('app_id', [None, 'abc'])
+    def test_leagues_with_their_own_source_never_use_incrowd(self, tmp_path, monkeypatch, league, app_id):
+        if app_id:
+            monkeypatch.setenv(update.INCROWD_APP_ID_ENV, app_id)
+        else:
+            monkeypatch.delenv(update.INCROWD_APP_ID_ENV, raising=False)
+        calls = []
         monkeypatch.setattr(update, 'fetch_with_retry', lambda *a, **k: pytest.fail('should not call InCrowd'))
-        stats = update.update_league_data('pro-d2', '2026-2027', tmp_path)
-        assert not stats['errors'] and 'app id' in stats['warnings'][0]
+        monkeypatch.setattr(update, 'sync_season', lambda *a, **k: calls.append(a) or {'results_added': 1})
+        stats = update.update_league_data(league, '2026-2027', tmp_path)
+        assert calls[0][:2] == (league, '2026-2027') and not stats['errors']
 
     def test_app_id_is_sent_to_incrowd_only(self, monkeypatch):
         seen = []

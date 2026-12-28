@@ -23,7 +23,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
-from .scrapers import espn
+from .scrapers import espn, lnr, ultimaterugby
 from .scrapers.espn import ESPN_DETAIL_ONLY, ESPN_LEAGUES, REQUEST_PAUSE, find_event, has_minutes, same_team
 from .team_names import canonical_team_name
 
@@ -36,6 +36,11 @@ COVID_SEASON_END = {
     'euro-challenge': '2020-11-01',  # final 16 Oct 2020; 2020-21 began 11 Dec
 }
 COVID_RESTART_END = COVID_SEASON_END['celtic']   # kept for existing callers
+
+
+# Competitions ESPN doesn't have, each with its own source of the same shape:
+# ``events()`` for the season and ``detail(event, match)``.
+OTHER_SOURCES = {'pro-d2': lnr.Source, 'championship': ultimaterugby.Source}
 
 
 def season_window(season: str, calendar_year: bool, prefix: str = 'celtic') -> Tuple[str, str]:
@@ -160,19 +165,20 @@ def _mark_awarded(m: dict, detail: Optional[Dict[str, dict]], stats: collections
     return True
 
 
-def _apply_detail(m: dict, detail: Dict[str, dict], stats: collections.Counter) -> bool:
+def _apply_detail(m: dict, detail: Dict[str, dict], stats: collections.Counter,
+                  source: str = 'espn') -> bool:
     """Copy scoring events and lineups from ``detail`` into ``m`` where they
     are missing or improve on what's there. Returns True if anything changed."""
     changed = lineup_changed = False
     if _mark_awarded(m, detail, stats):
         return True
     if not _has_events(m) and not (detail['home']['scores'] or detail['away']['scores']):
-        stats['no_play_by_play'] += 1              # ESPN has the match but no timeline
+        stats['no_play_by_play'] += 1              # the source has the match but no timeline
     elif not _has_events(m):
         if all(espn.scores_reconcile(detail[s]['scores'], m[s].get('score')) for s in ('home', 'away')):
             for s in ('home', 'away'):
                 m[s]['scores'] = detail[s]['scores']
-            m['events_source'] = 'espn'
+            m['events_source'] = source
             stats['events_added'] += 1
             changed = True
         else:
@@ -182,7 +188,7 @@ def _apply_detail(m: dict, detail: Dict[str, dict], stats: collections.Counter) 
         if not theirs or has_minutes(ours) or not has_minutes(theirs) and ours and len(ours) >= len(theirs):
             continue
         m[s]['lineup'] = theirs
-        m['lineup_source'] = 'espn'
+        m['lineup_source'] = source
         changed = lineup_changed = True
     stats['lineups_added'] += lineup_changed
     return changed
@@ -205,7 +211,10 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
     ``add_missing`` adds completed ESPN matches the file lacks; ``fixtures``
     also adds and re-dates unplayed ones (the weekly update uses both).
     """
-    cfg = ESPN_LEAGUES.get(prefix) or ESPN_DETAIL_ONLY[prefix]
+    other = OTHER_SOURCES[prefix](season, json_dir) if prefix in OTHER_SOURCES else None
+    name = other.name if other else 'espn'
+    cfg = {'slug': None, 'calendar_year': False} if other else (ESPN_LEAGUES.get(prefix) or ESPN_DETAIL_ONLY[prefix])
+    fetch_detail = other.detail if other else (lambda e, m: _detail(cfg['slug'], e, m))
     if cfg['calendar_year'] is None and (add_missing or fixtures):
         raise ValueError(f"{prefix} can only be enriched: it has no season calendar")
     slug = cfg['slug']
@@ -225,7 +234,9 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
     else:
         lo, hi = season_window(season, cfg['calendar_year'], prefix)
     events: List[dict] = []
-    for y in range(int(lo[:4]), int(hi[:4]) + 1):
+    if other:
+        events = [e for e in other.events() if lo <= e['date'] <= hi]
+    for y in [] if other else range(int(lo[:4]), int(hi[:4]) + 1):
         key = (slug, y, 'all')
         if events_cache is None or key not in events_cache:
             got = espn.fetch_events(slug, y, include_unplayed=True)
@@ -271,11 +282,14 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
             changed = True
         if _has_events(m) and has_minutes(m['home'].get('lineup')) and has_minutes(m['away'].get('lineup')):
             continue
-        detail = _detail(slug, event, m)
+        # these sources don't always have replacements, so don't ask again for what we hold
+        if other and _has_events(m) and m['home'].get('lineup') and m['away'].get('lineup'):
+            continue
+        detail = fetch_detail(event, m)
         if detail is None:
             stats['skip_no_roster'] += 1
             continue
-        changed |= _apply_detail(m, detail, stats)
+        changed |= _apply_detail(m, detail, stats, name)
         if m is not ours:
             ours.update({k: v for k, v in m.items() if k not in ('home', 'away')})
 
@@ -326,16 +340,17 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
                     matches.remove(p)
                     stats['placeholders_filled'] += 1
                 else:
-                    target.update(_round_from_neighbours(e['kickoff'], matches))
-                target['source'] = 'espn'
+                    target.update({k: e[k] for k in ('round', 'round_type') if k in e}
+                                  or _round_from_neighbours(e['kickoff'], matches))
+                target['source'] = name
                 matches.append(target)
                 stats['matches_added' if e['completed'] else 'fixtures_added'] += 1
             changed = True
             if e['completed'] and e['home_score'] is not None:
                 target['home']['score'], target['away']['score'] = e['home_score'], e['away_score']
-                detail = _detail(slug, e, target)
+                detail = fetch_detail(e, target)
                 if detail is not None:
-                    _apply_detail(target, detail, stats)
+                    _apply_detail(target, detail, stats, name)
                 else:
                     _mark_awarded(target, None, stats)
 

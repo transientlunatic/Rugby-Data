@@ -1,0 +1,359 @@
+[
+  {
+    "prediction_id": "2026-12-28T01:56:37_perpignan-vs-ulster-rugby_2027-01-10",
+    "prediction_metadata": {
+      "timestamp": "2026-12-28T01:56:37.508982+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2027-01-10_Perpignan-vs-Ulster Rugby",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2027-01-10T13:00:00+00:00",
+      "home_team": "Perpignan",
+      "away_team": "Ulster Rugby",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Perpignan",
+        "mean": 26.283025,
+        "std": 12.73962604825491,
+        "median": 25.0,
+        "ci_lower": 7.0,
+        "ci_upper": 49.0
+      },
+      "away": {
+        "team": "Ulster Rugby",
+        "mean": 26.79645,
+        "std": 13.122871918810302,
+        "median": 26.0,
+        "ci_lower": 7.0,
+        "ci_upper": 50.0
+      },
+      "home_win_prob": 0.4744,
+      "away_win_prob": 0.499375,
+      "draw_prob": 0.026225,
+      "predicted_margin": -0.513425,
+      "margin_std": 18.298224497731333,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-28T01:56:38_vannes-vs-black-lion_2027-01-10",
+    "prediction_metadata": {
+      "timestamp": "2026-12-28T01:56:38.046424+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2027-01-10_Vannes-vs-Black Lion",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2027-01-10T13:00:00+00:00",
+      "home_team": "Vannes",
+      "away_team": "Black Lion",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Vannes",
+        "mean": 42.099175,
+        "std": 16.510824913352298,
+        "median": 41.0,
+        "ci_lower": 17.0,
+        "ci_upper": 71.0
+      },
+      "away": {
+        "team": "Black Lion",
+        "mean": 14.1547,
+        "std": 9.287363345428023,
+        "median": 13.0,
+        "ci_lower": 0.0,
+        "ci_upper": 31.0
+      },
+      "home_win_prob": 0.9301,
+      "away_win_prob": 0.060575,
+      "draw_prob": 0.009325,
+      "predicted_margin": 27.944475,
+      "margin_std": 18.910623785966845,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-28T01:56:39_racing-92-vs-bristol-bears_2027-01-10",
+    "prediction_metadata": {
+      "timestamp": "2026-12-28T01:56:39.275822+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-champions_2027-01-10_Racing 92-vs-Bristol Bears",
+      "competition": "euro-champions",
+      "season": "2026-2027",
+      "date": "2027-01-10T13:00:00+00:00",
+      "home_team": "Racing 92",
+      "away_team": "Bristol Bears",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Racing 92",
+        "mean": 31.308475,
+        "std": 14.030777532780391,
+        "median": 30.0,
+        "ci_lower": 10.0,
+        "ci_upper": 56.0
+      },
+      "away": {
+        "team": "Bristol Bears",
+        "mean": 23.956125,
+        "std": 12.198415880120459,
+        "median": 23.0,
+        "ci_lower": 7.0,
+        "ci_upper": 45.0
+      },
+      "home_win_prob": 0.63895,
+      "away_win_prob": 0.337525,
+      "draw_prob": 0.023525,
+      "predicted_margin": 7.35235,
+      "margin_std": 18.6453747475748,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-28T01:56:39_saracens-vs-lions_2027-01-10",
+    "prediction_metadata": {
+      "timestamp": "2026-12-28T01:56:39.823272+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-champions_2027-01-10_Saracens-vs-Lions",
+      "competition": "euro-champions",
+      "season": "2026-2027",
+      "date": "2027-01-10T15:15:00+00:00",
+      "home_team": "Saracens",
+      "away_team": "Lions",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Saracens",
+        "mean": 48.0107,
+        "std": 17.487390757628766,
+        "median": 47.0,
+        "ci_lower": 21.0,
+        "ci_upper": 79.0
+      },
+      "away": {
+        "team": "Lions",
+        "mean": 17.388325,
+        "std": 10.253035096710388,
+        "median": 17.0,
+        "ci_lower": 3.0,
+        "ci_upper": 36.0
+      },
+      "home_win_prob": 0.935,
+      "away_win_prob": 0.057225,
+      "draw_prob": 0.007775,
+      "predicted_margin": 30.622375,
+      "margin_std": 20.268619202091074,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-28T01:56:40_bordeaux-begles-vs-munster-rugby_2027-01-10",
+    "prediction_metadata": {
+      "timestamp": "2026-12-28T01:56:40.374652+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-champions_2027-01-10_Bordeaux-Begles-vs-Munster Rugby",
+      "competition": "euro-champions",
+      "season": "2026-2027",
+      "date": "2027-01-10T15:15:00+00:00",
+      "home_team": "Bordeaux-Begles",
+      "away_team": "Munster Rugby",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Bordeaux-Begles",
+        "mean": 24.093125,
+        "std": 12.284325489597505,
+        "median": 23.0,
+        "ci_lower": 7.0,
+        "ci_upper": 46.0
+      },
+      "away": {
+        "team": "Munster Rugby",
+        "mean": 16.205975,
+        "std": 10.039307710164831,
+        "median": 15.0,
+        "ci_lower": 0.0,
+        "ci_upper": 35.0
+      },
+      "home_win_prob": 0.67245,
+      "away_win_prob": 0.292875,
+      "draw_prob": 0.034675,
+      "predicted_margin": 7.88715,
+      "margin_std": 15.83669835784909,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-28T01:56:41_zebre-parma-vs-cheetahs_2027-01-10",
+    "prediction_metadata": {
+      "timestamp": "2026-12-28T01:56:41.610848+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-challenge_2027-01-10_Zebre Parma-vs-Cheetahs",
+      "competition": "euro-challenge",
+      "season": "2026-2027",
+      "date": "2027-01-10T17:30:00+00:00",
+      "home_team": "Zebre Parma",
+      "away_team": "Cheetahs",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Zebre Parma",
+        "mean": 30.7966,
+        "std": 13.878482569791267,
+        "median": 29.0,
+        "ci_lower": 10.0,
+        "ci_upper": 55.0
+      },
+      "away": {
+        "team": "Cheetahs",
+        "mean": 26.56005,
+        "std": 13.008990890822393,
+        "median": 26.0,
+        "ci_lower": 7.0,
+        "ci_upper": 50.0
+      },
+      "home_win_prob": 0.57605,
+      "away_win_prob": 0.398225,
+      "draw_prob": 0.025725,
+      "predicted_margin": 4.23655,
+      "margin_std": 18.99215348762483,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-28T01:56:42_sale-sharks-vs-clermont_2027-01-10",
+    "prediction_metadata": {
+      "timestamp": "2026-12-28T01:56:42.160315+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "euro-champions_2027-01-10_Sale Sharks-vs-Clermont",
+      "competition": "euro-champions",
+      "season": "2026-2027",
+      "date": "2027-01-10T17:30:00+00:00",
+      "home_team": "Sale Sharks",
+      "away_team": "Clermont",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Sale Sharks",
+        "mean": 24.340175,
+        "std": 12.249865549032569,
+        "median": 24.0,
+        "ci_lower": 7.0,
+        "ci_upper": 46.0
+      },
+      "away": {
+        "team": "Clermont",
+        "mean": 19.13725,
+        "std": 11.030054960765154,
+        "median": 18.0,
+        "ci_lower": 3.0,
+        "ci_upper": 39.0
+      },
+      "home_win_prob": 0.607725,
+      "away_win_prob": 0.3608,
+      "draw_prob": 0.031475,
+      "predicted_margin": 5.202925,
+      "margin_std": 16.479215589474364,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  }
+]

@@ -159,8 +159,8 @@ Some sources name players as "S Simmonds" or just "Whitten", which splits a care
 `rugby data join-players` rewrites these to the full name using the reviewed table in
 `rugby/player_names.json` (one row per team, short name and span of seasons). After a backfill,
 `rugby data join-players --propose` adds the newly settleable cases to the table and lists the
-ambiguous ones; review the table diff before committing. Full names differing only in accents or
-capitals are handled the same way, from `rugby/player_spellings.json`. The rules are in `rugby/player_names.py`.
+ambiguous ones; review the table diff before committing. Full names differing only in accents, capitals,
+punctuation or spacing are handled the same way, from `rugby/player_spellings.json`. The rules are in `rugby/player_names.py`.
 
 ## Cleaning
 
@@ -197,3 +197,9 @@ seasons) can't block a run. Errors stop the job: blank or non-canonical team
 names, a team playing itself, half a result, negative scores, unparseable
 dates, duplicates. Warnings are reported only: 0-0 results and results dated
 in the future. `rugby data validate --all` audits everything (report only).
+
+## Scorers that match no player
+
+`python scripts/resolve_scorers.py [--espn]` names try and kick scorers so that each matches one player in the
+line-up: penalty tries logged as a player called "Penalty", spellings that differ from the line-up, and (with
+`--espn`) surnames two players share. The rules are in `rugby/scorers.py`.

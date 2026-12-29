@@ -82,10 +82,20 @@ def test_possible_namesakes_keep_their_spellings(tmp_path):
     d = write(tmp_path,
               sides("2017-09-01", "Bath", "Jose Lima", "Exeter", "José Lima"),     # both in one match
               sides("2017-09-01", "Sale", "Juan Gomez"), sides("2017-09-01", "Wasps", "Juan Gómez"),  # same day
-              sides("2017-09-01", "Leeds", "Andre Joubert"), sides("2017-09-08", "Ealing", "André Joubert"))
+              sides("2017-09-01", "Leeds", "Andre Joubert"), sides("2023-09-08", "Ealing", "André Joubert"))
     joins, unresolved = propose_spellings(d)
     assert joins == [] and len(unresolved) == 3
 
 
 def test_shipped_spellings_load():
     assert all({"name", "full", "teams"} <= set(r) for r in load_table(SPELLINGS))
+
+
+def test_hyphens_and_apostrophes_across_club_and_country(tmp_path):
+    d = write(tmp_path,
+              sides("2017-09-01", "Ospreys", "Alun-Wyn Jones"),
+              sides("2017-11-01", "Wales", "Alun Wyn Jones"), sides("2018-11-01", "Wales", "Alun Wyn Jones"),
+              sides("2017-09-09", "Ospreys", "Piula Faasalele"), sides("2017-09-16", "Ospreys", "Piula Fa'asalele"))
+    joins, _ = propose_spellings(d)
+    assert {(j["name"], j["full"]) for j in joins} == {("Alun-Wyn Jones", "Alun Wyn Jones"),
+                                                       ("Piula Faasalele", "Piula Fa'asalele")}

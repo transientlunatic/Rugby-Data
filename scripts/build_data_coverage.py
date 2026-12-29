@@ -22,6 +22,7 @@ LABELS = {
     'americas-rugby-championship': 'Americas Rugby Championship', 'tbilisi-cup': 'Tbilisi Cup',
     'six-nations': 'Six Nations', 'mid-year-internationals': 'Mid-year internationals',
     'end-of-year-internationals': 'End-of-year internationals', 'rugby-world-cup': 'Rugby World Cup',
+    'scottish-inter-district': 'Scottish Inter-District Championship',
 }
 
 

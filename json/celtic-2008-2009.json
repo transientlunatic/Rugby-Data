@@ -455,7 +455,8 @@
     },
     "stadium": "Galway Sportsground",
     "url": "https://www.skysports.com/rugby-union/connacht-vs-ospreys/teams/29764",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 1600
   },
   {
     "away": {
@@ -904,7 +905,8 @@
     },
     "stadium": "Rodney Parade, Newport",
     "url": "https://www.skysports.com/rugby-union/dragons-vs-glasgow-warriors/teams/29763",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 4113
   },
   {
     "away": {
@@ -1392,12 +1394,44 @@
     },
     "stadium": "BT Murrayfield, Edinburgh",
     "url": "https://www.skysports.com/rugby-union/edinburgh-vs-munster/teams/29766",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 5443
   },
   {
     "away": {
       "score": 16,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Darren Daniel",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Stephen Jones",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Stephen Jones",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Stephen Jones",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Stephen Jones",
+          "value": 3
+        }
+      ],
       "team": "Scarlets",
       "lineup": {
         "15": {
@@ -1606,7 +1640,26 @@
     "home": {
       "team": "Ulster Rugby",
       "score": 9,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Clinton Schifcofske",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Clinton Schifcofske",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Clinton Schifcofske",
+          "value": 3
+        }
+      ],
       "lineup": {
         "15": {
           "name": "Clinton Schifcofske",
@@ -1807,7 +1860,11 @@
       }
     },
     "stadium": "Ravenhill, Belfast",
-    "url": "https://www.skysports.com/rugby-union/ulster-vs-scarlets/teams/29765"
+    "url": "https://www.skysports.com/rugby-union/ulster-vs-scarlets/teams/29765",
+    "events_source": "bbc.co.uk",
+    "events_url": "http://news.bbc.co.uk/sport1/hi/rugby_union/my_club/ulster/7601410.stm",
+    "referee": "Peter Allan",
+    "attendance": 7368
   },
   {
     "away": {
@@ -2293,7 +2350,8 @@
     },
     "stadium": "Cardiff Arms Park",
     "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-leinster/teams/29845",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 8619
   },
   {
     "away": {
@@ -2795,7 +2853,8 @@
     },
     "stadium": "Liberty Stadium, Swansea",
     "url": "https://www.skysports.com/rugby-union/ospreys-vs-cardiff-blues/teams/29903",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 8499
   },
   {
     "away": {
@@ -3319,7 +3378,8 @@
     },
     "stadium": "Rodney Parade, Newport",
     "url": "https://www.skysports.com/rugby-union/dragons-vs-scarlets/teams/29923",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 5057
   },
   {
     "away": {
@@ -3803,7 +3863,9 @@
     },
     "stadium": "Cardiff Arms Park",
     "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-ulster/teams/29965",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Alan Lewis",
+    "attendance": 7431
   },
   {
     "away": {
@@ -4303,7 +4365,8 @@
     },
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-ospreys/teams/29963",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 2651
   },
   {
     "away": {
@@ -4839,7 +4902,8 @@
     },
     "stadium": "Royal Dublin Showground",
     "url": "https://www.skysports.com/rugby-union/leinster-vs-edinburgh/teams/29964",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 13000
   },
   {
     "away": {
@@ -5359,7 +5423,8 @@
     },
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/scarlets-vs-connacht/teams/30005",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 6041
   },
   {
     "away": {
@@ -6854,7 +6919,8 @@
     },
     "stadium": "BT Murrayfield, Edinburgh",
     "url": "https://www.skysports.com/rugby-union/edinburgh-vs-scarlets/teams/30085",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 2655
   },
   {
     "away": {
@@ -7330,7 +7396,8 @@
     },
     "stadium": "Ravenhill, Belfast",
     "url": "https://www.skysports.com/rugby-union/ulster-vs-dragons/teams/30083",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Andy Macpherson"
   },
   {
     "away": {
@@ -7828,7 +7895,8 @@
     },
     "stadium": "Royal Dublin Showground",
     "url": "https://www.skysports.com/rugby-union/leinster-vs-ospreys/teams/30087",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 15103
   },
   {
     "away": {
@@ -8345,7 +8413,8 @@
     },
     "stadium": "Thomond Park, Limerick",
     "url": "https://www.skysports.com/rugby-union/munster-vs-cardiff-blues/teams/30128",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Peter Allan"
   },
   {
     "away": {
@@ -8868,7 +8937,9 @@
     },
     "stadium": "Cardiff Arms Park",
     "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-connacht/teams/30185",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Carlo Damasco",
+    "attendance": 7542
   },
   {
     "away": {
@@ -9330,7 +9401,9 @@
     },
     "stadium": "Rodney Parade, Newport",
     "url": "https://www.skysports.com/rugby-union/dragons-vs-edinburgh/teams/30183",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Peter Fitzgibbon",
+    "attendance": 4676
   },
   {
     "away": {
@@ -9848,7 +9921,8 @@
     },
     "stadium": "Firhill",
     "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-scarlets/teams/30187",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 2450
   },
   {
     "away": {
@@ -10361,7 +10435,9 @@
     },
     "stadium": "Liberty Stadium, Swansea",
     "url": "https://www.skysports.com/rugby-union/ospreys-vs-ulster/teams/30222",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Peter Allan",
+    "attendance": 7225
   },
   {
     "away": {
@@ -10812,7 +10888,8 @@
     },
     "stadium": "Royal Dublin Showground",
     "url": "https://www.skysports.com/rugby-union/leinster-vs-munster/teams/30264",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Simon McDowell"
   },
   {
     "away": {
@@ -12288,7 +12365,8 @@
     },
     "stadium": "Galway Sportsground",
     "url": "https://www.skysports.com/rugby-union/connacht-vs-leinster/teams/30446",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "George Clancy"
   },
   {
     "away": {
@@ -13258,7 +13336,8 @@
     },
     "stadium": "Firhill",
     "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-leinster/teams/30746",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 2523
   },
   {
     "away": {
@@ -13744,7 +13823,8 @@
     },
     "stadium": "Ravenhill, Belfast",
     "url": "https://www.skysports.com/rugby-union/ulster-vs-munster/teams/30771",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "A Rolland"
   },
   {
     "away": {
@@ -14230,7 +14310,8 @@
     },
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/scarlets-vs-munster/teams/31306",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 8436
   },
   {
     "away": {
@@ -14764,7 +14845,8 @@
     },
     "stadium": "BT Murrayfield, Edinburgh",
     "url": "https://www.skysports.com/rugby-union/edinburgh-vs-ospreys/teams/31304",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 2670
   },
   {
     "away": {
@@ -15243,7 +15325,8 @@
     },
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-cardiff-blues/teams/31305",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 2364
   },
   {
     "away": {
@@ -16277,7 +16360,8 @@
     },
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/leinster-vs-dragons/teams/31364",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "A MacPherson"
   },
   {
     "away": {
@@ -16789,7 +16873,9 @@
     },
     "stadium": "Rodney Parade, Newport",
     "url": "https://www.skysports.com/rugby-union/dragons-vs-ospreys/teams/32196",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Peter Allan",
+    "attendance": 7138
   },
   {
     "away": {
@@ -17270,7 +17356,9 @@
     },
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/scarlets-vs-cardiff-blues/teams/31877",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Tim Hayes",
+    "attendance": 7610
   },
   {
     "away": {
@@ -17756,7 +17844,8 @@
     },
     "stadium": "Rodney Parade, Newport",
     "url": "https://www.skysports.com/rugby-union/dragons-vs-cardiff-blues/teams/31995",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 10180
   },
   {
     "away": {
@@ -18278,7 +18367,8 @@
     },
     "stadium": "BT Murrayfield, Edinburgh",
     "url": "https://www.skysports.com/rugby-union/edinburgh-vs-glasgow-warriors/teams/31850",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 12534
   },
   {
     "away": {
@@ -18744,7 +18834,8 @@
     },
     "stadium": "Liberty Stadium, Swansea",
     "url": "https://www.skysports.com/rugby-union/ospreys-vs-scarlets/teams/32269",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 20520
   },
   {
     "away": {
@@ -19234,7 +19325,9 @@
     },
     "stadium": "Ravenhill, Belfast",
     "url": "https://www.skysports.com/rugby-union/ulster-vs-leinster/teams/32140",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "George Clancy",
+    "attendance": 13500
   },
   {
     "away": {
@@ -19700,12 +19793,38 @@
     },
     "stadium": "Galway Sportsground",
     "url": "https://www.skysports.com/rugby-union/connacht-vs-munster/teams/32574",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Alain Rolland"
   },
   {
     "away": {
       "score": 16,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Lee Byrne",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Filo Tiatia",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Dan Biggar",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "James Hook",
+          "value": 3
+        }
+      ],
       "team": "Ospreys",
       "lineup": {
         "15": {
@@ -19906,7 +20025,32 @@
     "home": {
       "team": "Cardiff Rugby",
       "score": 12,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Ben Blair",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Ben Blair",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Penalty",
+          "player": "Nick Robinson",
+          "value": 3
+        },
+        {
+          "minute": null,
+          "type": "Drop goal",
+          "player": "Nick Robinson",
+          "value": 3
+        }
+      ],
       "lineup": {
         "15": {
           "name": "Ben Blair",
@@ -20107,7 +20251,11 @@
       }
     },
     "stadium": "Cardiff Arms Park",
-    "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-ospreys/teams/32108"
+    "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-ospreys/teams/32108",
+    "events_source": "bbc.co.uk",
+    "events_url": "http://news.bbc.co.uk/sport1/hi/rugby_union/welsh/7802001.stm",
+    "referee": "Nigel Owens",
+    "attendance": 12813
   },
   {
     "away": {
@@ -20625,7 +20773,9 @@
     },
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/scarlets-vs-dragons/teams/31675",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "James Jones",
+    "attendance": 7050
   },
   {
     "away": {
@@ -21147,7 +21297,8 @@
     },
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-edinburgh/teams/31681",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 6665
   },
   {
     "away": {
@@ -21634,7 +21785,8 @@
     },
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/leinster-vs-connacht/teams/32105",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 16350
   },
   {
     "away": {
@@ -22147,7 +22299,8 @@
     },
     "stadium": "Thomond Park, Limerick",
     "url": "https://www.skysports.com/rugby-union/munster-vs-ulster/teams/32054",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 26000
   },
   {
     "away": {
@@ -22619,7 +22772,8 @@
     },
     "stadium": "Galway Sportsground",
     "url": "https://www.skysports.com/rugby-union/connacht-vs-scarlets/teams/32704",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "James Jones"
   },
   {
     "away": {
@@ -23127,7 +23281,9 @@
     },
     "stadium": "Liberty Stadium, Swansea",
     "url": "https://www.skysports.com/rugby-union/ospreys-vs-munster/teams/32705",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Andy Macpherson",
+    "attendance": 9003
   },
   {
     "away": {
@@ -23635,7 +23791,9 @@
     },
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-dragons/teams/32707",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Peter Fitzgibbon",
+    "attendance": 2217
   },
   {
     "away": {
@@ -24143,7 +24301,9 @@
     },
     "stadium": "BT Murrayfield, Edinburgh",
     "url": "https://www.skysports.com/rugby-union/edinburgh-vs-ulster/teams/32706",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Gwynn Morris",
+    "attendance": 3393
   },
   {
     "away": {
@@ -24647,7 +24807,8 @@
     },
     "stadium": "The Greenyards",
     "url": "https://www.skysports.com/rugby-union/leinster-vs-cardiff-blues/teams/32281",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Peter Allan"
   },
   {
     "away": {
@@ -25183,7 +25344,8 @@
     },
     "stadium": "Cardiff Arms Park",
     "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-glasgow-warriors/teams/33224",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 7603
   },
   {
     "away": {
@@ -25701,12 +25863,38 @@
     },
     "stadium": "Parc y Scarlets, Llanelli",
     "url": "https://www.skysports.com/rugby-union/scarlets-vs-leinster/teams/32263",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 6436
   },
   {
     "away": {
       "score": 14,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Ben Cairns",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Chris Paterson",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Chris Paterson",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Chris Paterson",
+          "value": 2
+        }
+      ],
       "team": "Edinburgh Rugby",
       "lineup": {
         "15": {
@@ -25926,7 +26114,56 @@
     "home": {
       "team": "Munster Rugby",
       "score": 28,
-      "scores": [],
+      "scores": [
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Doug Howlett",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Tony Buckley",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Keith Earls",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Try",
+          "player": "Ciaran O'Boyle",
+          "value": 5
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Paul Warwick",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Paul Warwick",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Paul Warwick",
+          "value": 2
+        },
+        {
+          "minute": null,
+          "type": "Conversion",
+          "player": "Paul Warwick",
+          "value": 2
+        }
+      ],
       "lineup": {
         "15": {
           "name": "Denis Hurley",
@@ -26137,7 +26374,11 @@
       }
     },
     "stadium": "Thomond Park, Limerick",
-    "url": "https://www.skysports.com/rugby-union/munster-vs-edinburgh/teams/31730"
+    "url": "https://www.skysports.com/rugby-union/munster-vs-edinburgh/teams/31730",
+    "events_source": "bbc.co.uk",
+    "events_url": "http://news.bbc.co.uk/sport1/hi/rugby_union/7903969.stm",
+    "referee": "Nigel Owens",
+    "attendance": 6500
   },
   {
     "away": {
@@ -26633,7 +26874,8 @@
     },
     "stadium": "Liberty Stadium, Swansea",
     "url": "https://www.skysports.com/rugby-union/ospreys-vs-connacht/teams/33246",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 6127
   },
   {
     "away": {
@@ -27137,7 +27379,8 @@
     },
     "stadium": "Rodney Parade, Newport",
     "url": "https://www.skysports.com/rugby-union/dragons-vs-ulster/teams/33245",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 6112
   },
   {
     "away": {
@@ -27615,7 +27858,8 @@
     },
     "stadium": "Galway Sportsground",
     "url": "https://www.skysports.com/rugby-union/connacht-vs-cardiff-blues/teams/33385",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "G Knox"
   },
   {
     "away": {
@@ -28085,7 +28329,8 @@
     },
     "stadium": "Liberty Stadium, Swansea",
     "url": "https://www.skysports.com/rugby-union/ospreys-vs-leinster/teams/33384",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 8046
   },
   {
     "away": {
@@ -28557,7 +28802,9 @@
     },
     "stadium": "Rodney Parade, Newport",
     "url": "https://www.skysports.com/rugby-union/dragons-vs-munster/teams/31779",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Allan Lewis",
+    "attendance": 4800
   },
   {
     "away": {
@@ -29464,7 +29711,9 @@
     },
     "stadium": "Parc y Scarlets, Llanelli",
     "url": "https://www.skysports.com/rugby-union/scarlets-vs-edinburgh/teams/33404",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Alan Rowlands",
+    "attendance": 6302
   },
   {
     "away": {
@@ -30455,7 +30704,8 @@
     },
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-munster/teams/33625",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 3651
   },
   {
     "away": {
@@ -30963,7 +31213,8 @@
     },
     "stadium": "The Greenyards",
     "url": "https://www.skysports.com/rugby-union/leinster-vs-ulster/teams/33664",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Carlo Damasco"
   },
   {
     "away": {
@@ -31478,7 +31729,8 @@
     },
     "stadium": "Galway Sportsground",
     "url": "https://www.skysports.com/rugby-union/connacht-vs-dragons/teams/33764",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 1100
   },
   {
     "away": {
@@ -31944,7 +32196,8 @@
     },
     "stadium": "BT Murrayfield, Edinburgh",
     "url": "https://www.skysports.com/rugby-union/edinburgh-vs-cardiff-blues/teams/33766",
-    "events_source": "espn"
+    "events_source": "espn",
+    "attendance": 2540
   },
   {
     "away": {
@@ -32404,7 +32657,8 @@
     },
     "stadium": "Ravenhill, Belfast",
     "url": "https://www.skysports.com/rugby-union/ulster-vs-ospreys/teams/33765",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Peter Allan"
   },
   {
     "away": {
@@ -32934,7 +33188,9 @@
     },
     "stadium": "Parc y Scarlets, Llanelli",
     "url": "https://www.skysports.com/rugby-union/scarlets-vs-glasgow-warriors/teams/32210",
-    "events_source": "espn"
+    "events_source": "espn",
+    "referee": "Peter Fitzgibbon",
+    "attendance": 6103
   },
   {
     "away": {
@@ -33924,7 +34180,8 @@
     "stadium": "Firhill",
     "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-ulster/teams/31798",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "referee": "G Morris"
   },
   {
     "away": {
@@ -34438,7 +34695,8 @@
     "stadium": "BT Murrayfield, Edinburgh",
     "url": "https://www.skysports.com/rugby-union/edinburgh-vs-leinster/teams/32116",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "attendance": 2747
   },
   {
     "away": {
@@ -34945,7 +35203,8 @@
     "stadium": "Thomond Park, Limerick",
     "url": "https://www.skysports.com/rugby-union/munster-vs-connacht/teams/32550",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "referee": "J Jones"
   },
   {
     "away": {
@@ -35466,7 +35725,9 @@
     "stadium": "Thomond Park, Limerick",
     "url": "https://www.skysports.com/rugby-union/munster-vs-scarlets/teams/34244",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "referee": "Neil Paterson",
+    "attendance": 8000
   },
   {
     "away": {
@@ -36464,7 +36725,9 @@
     "stadium": "Liberty Stadium, Swansea",
     "url": "https://www.skysports.com/rugby-union/ospreys-vs-edinburgh/teams/32085",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "referee": "Alain Rolland",
+    "attendance": 6015
   },
   {
     "away": {
@@ -37499,7 +37762,9 @@
     "stadium": "Rodney Parade, Newport",
     "url": "https://www.skysports.com/rugby-union/dragons-vs-connacht/teams/34245",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "referee": "G Knox",
+    "attendance": 5233
   },
   {
     "away": {
@@ -38026,7 +38291,9 @@
     "stadium": "Liberty Stadium, Swansea",
     "url": "https://www.skysports.com/rugby-union/ospreys-vs-dragons/teams/32138",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "referee": "Andrew Small",
+    "attendance": 5010
   },
   {
     "away": {
@@ -38518,7 +38785,8 @@
     "stadium": "Cardiff Arms Park",
     "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-dragons/teams/32464",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "attendance": 6608
   },
   {
     "away": {
@@ -38959,7 +39227,8 @@
     "stadium": "Galway Sportsground",
     "url": "https://www.skysports.com/rugby-union/connacht-vs-ulster/teams/32360",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "referee": "A Lewis"
   },
   {
     "away": {
@@ -39500,7 +39769,8 @@
     "stadium": "Royal Dublin Showground",
     "url": "https://www.skysports.com/rugby-union/leinster-vs-scarlets/teams/31969",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "attendance": 14000
   },
   {
     "away": {
@@ -40034,7 +40304,8 @@
     "stadium": "BT Murrayfield, Edinburgh",
     "url": "https://www.skysports.com/rugby-union/edinburgh-vs-dragons/teams/31663",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "attendance": 2105
   },
   {
     "away": {
@@ -40575,7 +40846,8 @@
     "stadium": "Liberty Stadium, Swansea",
     "url": "https://www.skysports.com/rugby-union/ospreys-vs-glasgow-warriors/teams/31791",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "attendance": 5204
   },
   {
     "away": {
@@ -41038,7 +41310,8 @@
     "stadium": "Cardiff Arms Park",
     "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-munster/teams/31762",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "attendance": 7428
   },
   {
     "away": {
@@ -41554,7 +41827,9 @@
     "stadium": "Cardiff Arms Park",
     "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-scarlets/teams/31897",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "referee": "James Jones",
+    "attendance": 8212
   },
   {
     "away": {
@@ -42055,7 +42330,8 @@
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/glasgow-warriors-vs-connacht/teams/32215",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "attendance": 1851
   },
   {
     "away": {
@@ -42579,7 +42855,8 @@
     "stadium": "Thomond Park, Limerick",
     "url": "https://www.skysports.com/rugby-union/munster-vs-ospreys/teams/31905",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "attendance": 20000
   },
   {
     "away": {
@@ -43058,7 +43335,9 @@
     "stadium": "Rodney Parade, Newport",
     "url": "https://www.skysports.com/rugby-union/dragons-vs-leinster/teams/32325",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "referee": "Graham Knox",
+    "attendance": 5426
   },
   {
     "away": {
@@ -43608,7 +43887,9 @@
     "stadium": "",
     "url": "https://www.skysports.com/rugby-union/scarlets-vs-ulster/teams/32461",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "referee": "Neil Paterson",
+    "attendance": 6298
   },
   {
     "away": {
@@ -44132,6 +44413,7 @@
     "stadium": "Cardiff Arms Park",
     "url": "https://www.skysports.com/rugby-union/cardiff-blues-vs-edinburgh/teams/32062",
     "events_source": "espn",
-    "lineup_source": "espn"
+    "lineup_source": "espn",
+    "attendance": 11212
   }
 ]

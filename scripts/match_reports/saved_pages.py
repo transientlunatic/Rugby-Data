@@ -13,19 +13,43 @@ import collections, datetime, html, itertools, json, re, sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-sys.path[:0] = [str(Path(__file__).parent), str(REPO / 'scripts')]
-from apply import accept, events  # noqa: E402
-from fill_events_from_wikipedia import load_matches, save_matches  # noqa: E402
+sys.path[:0] = [str(Path(__file__).parent), str(REPO / 'scripts'), str(REPO)]
+from apply import accept  # noqa: E402
+from rugby.player_names import _dump  # noqa: E402
 
-ALIASES = {
-    'Borders': ['The Borders', 'Borders', 'Border Reivers'], 'Bridgend': ['Bridgend'], 'Caerphilly': ['Caerphilly'],
-    'Cardiff Rugby': ['Cardiff'], 'Connacht Rugby': ['Connacht'], 'Ebbw Vale': ['Ebbw Vale', 'Ebbw'],
-    'Edinburgh Rugby': ['Edinburgh Rugby', 'Edinburgh'], 'Glasgow Warriors': ['Glasgow Rugby', 'Glasgow'],
-    'Leinster Rugby': ['Leinster'], 'Llanelli': ['Llanelli'], 'Munster Rugby': ['Munster'], 'Neath': ['Neath'],
-    'Newport': ['Newport'], 'Pontypridd': ['Pontypridd'], 'Swansea': ['Swansea'], 'Ulster Rugby': ['Ulster'],
+# One entry per club: the names it is held under in json/ and the names the reports use for it.
+CLUBS = {
+    'Borders': ['Border Reivers', 'The Borders', 'Borders'], 'Bridgend': ['Bridgend'], 'Caerphilly': ['Caerphilly'],
+    'Cardiff Rugby': ['Cardiff Rugby', 'Cardiff Blues', 'Cardiff', 'Blues'], 'Connacht Rugby': ['Connacht Rugby', 'Connacht'],
+    'Ebbw Vale': ['Ebbw Vale', 'Ebbw'], 'Edinburgh Rugby': ['Edinburgh Rugby', 'Edinburgh Gunners', 'Edinburgh'],
+    'Glasgow Warriors': ['Glasgow Warriors', 'Glasgow Rugby', 'Glasgow'],
+    'Leinster Rugby': ['Leinster Rugby', 'Leinster Lions', 'Leinster'],
+    'Scarlets': ['Llanelli Scarlets', 'Llanelli', 'Scarlets'], 'Munster Rugby': ['Munster Rugby', 'Munster'],
+    'Neath': ['Neath'], 'Newport': ['Newport'], 'Pontypridd': ['Pontypridd'], 'Swansea': ['Swansea'],
+    'Ulster Rugby': ['Ulster Rugby', 'Ulster'], 'Ospreys': ['Neath-Swansea Ospreys', 'Neath Swansea Ospreys', 'Ospreys'],
+    'Dragons RFC': ['Newport Gwent Dragons', 'Newport-Gwent Dragons', 'Gwent Dragons', 'Dragons RFC', 'Dragons'],
+    'Celtic Warriors': ['Celtic Warriors', 'Warriors'], 'Benetton Rugby': ['Benetton Rugby', 'Benetton Treviso', 'Treviso', 'Benetton'],
+    'Aironi': ['Aironi'], 'Bath Rugby': ['Bath Rugby', 'Bath'], 'Bristol Bears': ['Bristol Bears', 'Bristol'],
+    'Exeter Chiefs': ['Exeter Chiefs', 'Exeter'], 'Gloucester Rugby': ['Gloucester Rugby', 'Gloucester'],
+    'Harlequins': ['Harlequins', 'NEC Harlequins', 'Quins'], 'Leeds Carnegie': ['Leeds Carnegie', 'Leeds Tykes', 'Leeds'],
+    'Yorkshire Carnegie': ['Yorkshire Carnegie'], 'Leicester Tigers': ['Leicester Tigers', 'Leicester'],
+    'London Irish': ['London Irish'], 'Wasps': ['London Wasps', 'Wasps'], 'Sale Sharks': ['Sale Sharks', 'Sale'],
+    'Newcastle Falcons': ['Newcastle Falcons', 'Newcastle'], 'Northampton Saints': ['Northampton Saints', 'Northampton'],
+    'Saracens': ['Saracens'], 'Worcester Warriors': ['Worcester Warriors', 'Worcester'], 'Agen': ['Agen'],
+    'Beziers': ['Beziers'], 'Biarritz': ['Biarritz Olympique', 'Biarritz'], 'Bourgoin': ['Bourgoin'], 'Brive': ['Brive'],
+    'Calvisano': ['Calvisano'], 'Castres': ['Castres Olympique', 'Castres'], 'Clermont': ['Clermont Auvergne', 'Clermont', 'Montferrand'],
+    'Montauban': ['Montauban'], 'Perpignan': ['Perpignan'], 'Racing 92': ['Racing Metro', 'Racing 92', 'Racing'],
+    'Stade Francais': ['Stade Francais'], 'Toulon': ['Toulon'], 'Toulouse': ['Stade Toulousain', 'Toulouse'], 'Viadana': ['Viadana'],
 }
-TEAM_OF = {a.lower(): team for team, al in ALIASES.items() for a in al}
-TEAM = '|'.join(sorted((a for al in ALIASES.values() for a in al), key=len, reverse=True))
+TEAM_OF = {a.lower(): club for club, al in CLUBS.items() for a in al}
+TEAM = '|'.join(sorted((a for al in CLUBS.values() for a in al), key=len, reverse=True))
+COMPETITIONS = ('celtic', 'euro-champions', 'euro-challenge', 'anglo-welsh-cup')
+
+
+def club(name):
+    return TEAM_OF.get(name.lower(), name)
+
+
 # Shirt numbers in the order the reports list them: full back first, then the forwards.
 SHIRTS = [15, 14, 13, 12, 11, 10, 9, 1, 2, 3, 4, 5, 6, 7, 8]
 LABEL = re.compile(r'(?i)(?<![A-Za-z])(penalty tries|penalty try(?=\s*:)|tries|try|conversions?|cons?|penalties|'
@@ -49,7 +73,8 @@ def tidy(name):
 
 
 def surname(name):
-    return name.split()[-1].lower() if name else ''
+    parts = (name or '').split()
+    return parts[-1].lower() if parts else ''
 
 
 def find(name, names):
@@ -63,7 +88,33 @@ def find(name, names):
     return hits[0] if len(hits) == 1 else None
 
 
-def lineup(starters, bench):
+def unit(shirt):
+    return 'front row' if shirt <= 3 else 'forward' if shirt <= 8 else 'half back' if shirt <= 10 else 'back'
+
+
+ORDERS = {'backs first': SHIRTS, 'forwards first': list(range(1, 16)), 'full back to loose head': list(range(15, 0, -1))}
+
+
+def order(starters, names, prior):
+    """Shirt numbers for names as listed, or None if the order of the list cannot be told.
+
+    Semicolons group a list by lines of the team, so the size of the first group settles it. Otherwise the
+    positions each player has elsewhere in the data decide.
+    """
+    first = starters.split(';')[0].count(',') + 1 if ';' in starters else None
+    if first in (1, 5, 7):
+        return SHIRTS
+    if first in (3, 8):
+        return ORDERS['forwards first']
+    fits = []
+    for shirts in ORDERS.values():
+        seen = [prior(n)[unit(k)] / sum(prior(n).values()) for k, n in zip(shirts, names) if prior(n)]
+        fits.append((sum(seen) / len(seen) if len(seen) >= 5 else 0, shirts))
+    fits.sort(key=lambda f: -f[0])
+    return fits[0][1] if fits[0][0] >= 0.4 and fits[0][0] - fits[1][0] >= 0.12 else None
+
+
+def lineup(starters, bench, prior):
     """Stored line-up from the text after 'Team:' and after 'Replacements:'."""
     subs = []  # (player on, player off, minute)
 
@@ -80,8 +131,11 @@ def lineup(starters, bench):
         names = [n for name in names for n in re.split(r'(?<=[a-z]{2}) (?=(?:[A-Z] ){1,2}[A-Z][a-z])', name)]
     if len(names) != 15:
         return None
+    shirts = order(starters, names, prior)
+    if not shirts:
+        return None
     out, known = {}, []
-    for shirt, name in zip(SHIRTS, names):
+    for shirt, name in zip(shirts, names):
         if NAME.match(name) and ' or ' not in name:
             out[str(shirt)] = {'name': name, 'on': [0], 'off': [], 'reds': [], 'yellows': []}
             known.append(name)
@@ -99,9 +153,12 @@ def lineup(starters, bench):
         if m and m[3]:
             subs.append((name, tidy(m[2]), int(m[3])))
     for on, _, _ in subs:
-        if not find(on, spare + known):
+        if not find(on, spare + known) and on.lower() not in (n.lower() for n in spare + known):
             spare.append(on)
-    for i, name in enumerate(n for n in spare if n not in known):
+    spare = [n for n in spare if n.lower() not in (k.lower() for k in known)]
+    if len(spare) > 8:  # more than a bench: the text after the names was misread
+        spare, subs = [], []
+    for i, name in enumerate(spare):
         out[str(16 + i)] = {'name': name, 'on': [], 'off': [], 'reds': [], 'yellows': []}
     entries = {e['name']: e for e in out.values()}
     for on, off, minute in sorted(subs, key=lambda s: s[2]):
@@ -112,8 +169,9 @@ def lineup(starters, bench):
     return out
 
 
-def lineups(text):
-    """{team: line-up} for each 'Team: fifteen names' block, in page order."""
+def lineups(text, prior):
+    """{team: line-up} for each 'Team: fifteen names' block, in page order. prior(team, name) gives the units
+    a player has started in."""
     out = {}
     heads = list(re.finditer(rf'(?<![A-Za-z])({TEAM})\s*:', text))
     for i, m in enumerate(heads):
@@ -131,7 +189,7 @@ def lineups(text):
         bench = re.sub(r'(?i)^\W*(replacements?|reps|subs)?\s*(\(from\))?\s*:?', '', bench.strip(' :'))
         bench = re.split(r'\b(?:Referee|Att|Scorers)\b', bench)[0]
         team = TEAM_OF[m[1].lower()]
-        side = lineup(first, bench)
+        side = lineup(first, bench, lambda name: prior(team, name))
         if side and team not in out:
             out[team] = side
     return out
@@ -205,7 +263,7 @@ def match_scorers(found, match, teams):
     """Events for both sides if exactly one reading of the blocks adds up to the score."""
     options = {}
     for s in ('home', 'away'):
-        own = [b for t, b in found if t == match[s]['team']] or [b for t, b in found if t is None]
+        own = [b for t, b in found if t == club(match[s]['team'])] or [b for t, b in found if t is None]
         options[s] = own + ([{}] if match[s]['score'] == 0 else [])
     good = []
     for h, a in itertools.product(options['home'], options['away']):
@@ -213,7 +271,8 @@ def match_scorers(found, match, teams):
             continue
         ex = {}
         for s, block in (('home', h), ('away', a)):
-            names = [e['name'] for e in teams.get(match[s]['team'], {}).values()]
+            lineup_held = match[s].get('lineup') or teams.get(club(match[s]['team']), {})
+            names = [e['name'] for e in lineup_held.values()]
             ex[s] = {k: [None if k == 'penalty_tries' else [find(n, names) or n, None] for n in v]
                      for k, v in block.items()}
         ev = accept(ex, match)
@@ -226,43 +285,88 @@ def summary(ev):
     return sorted((e['type'], surname(e['player'] or '')) for e in ev)
 
 
+def positions():
+    """prior(team, name) from the line-ups held in json/ that did not come from these reports."""
+    seen = collections.defaultdict(collections.Counter)
+    for path in (REPO / 'json').glob('*.json'):
+        data = json.loads(path.read_text(encoding='utf-8'))
+        for m in (data.get('matches', []) if isinstance(data, dict) else data):
+            if m.get('lineup_source') == 'bbc.co.uk':
+                continue
+            for s in ('home', 'away'):
+                side = m.get(s) if isinstance(m.get(s), dict) else {}
+                team = side.get('team')
+                if not isinstance(team, str):
+                    continue
+                for shirt, player in (side.get('lineup') or {}).items():
+                    if player.get('name') and str(shirt).isdigit() and 1 <= int(shirt) <= 15:
+                        seen[club(team), surname(player['name'])][unit(int(shirt))] += 1
+    return seen
+
+
+def learn(seen, texts):
+    """A prior which also counts the line-ups these reports settle, so those settle others."""
+    def prior(team, name):
+        return counts.get((team, surname(name)))
+
+    counts = seen
+    for _ in range(3):
+        found = collections.defaultdict(collections.Counter, {k: v.copy() for k, v in seen.items()})
+        for text in texts:
+            for team, side in lineups(text, prior).items():
+                for shirt, player in side.items():
+                    if int(shirt) <= 15:
+                        found[team, surname(player['name'])][unit(int(shirt))] += 1
+        counts = found
+    return prior
+
+
 def main(folder, dry_run):
-    seasons = {p.stem: load_matches(p) for p in sorted((REPO / 'json').glob('celtic-200[1-8]-*.json'))}
-    stats = collections.Counter()
-    done = set()
+    saved = [clean(p.read_text(encoding='latin-1')) for p in sorted(Path(folder).rglob('*.stm'))]
+    prior = learn(positions(), saved)
+    files, texts = {}, {}
+    for path in sorted((REPO / 'json').glob('*.json')):
+        season = re.fullmatch(r'(.+)-(\d{4})-\d{4}', path.stem)
+        if season and season[1] in COMPETITIONS and 2001 <= int(season[2]) <= 2011:
+            texts[path] = path.read_text(encoding='utf-8')
+            files[path] = json.loads(texts[path])
+    held_matches = collections.defaultdict(list)
+    for path, data in files.items():
+        for m in (data.get('matches', []) if isinstance(data, dict) else data):
+            if isinstance(m.get('home'), dict) and isinstance(m['home'].get('score'), int):
+                held_matches[frozenset((club(m['home']['team']), club(m['away']['team'])))].append((path, m))
+
+    pages = []
     for path in sorted(Path(folder).rglob('*.stm')):
         raw = path.read_text(encoding='latin-1')
         date = re.search(r'OriginalPublicationDate" content="(\d{4})/(\d\d)/(\d\d)', raw)
         if not date:
             continue
-        date = datetime.date(*map(int, date.groups()))
         text = clean(raw)
-        teams = lineups(text)
-        found = blocks(text)
+        teams, found = lineups(text, prior), blocks(text)
+        if teams or found:
+            pages.append((not found, path, datetime.date(*map(int, date.groups())), text, teams, found))
+
+    stats = collections.Counter()
+    done, changed = set(), set()
+    for _, path, date, text, teams, found in sorted(pages, key=lambda p: (p[0], str(p[1]))):
         labelled = set(teams) if len(teams) == 2 else set(teams) | {t for t, _ in found if t}
-        near = [(season, m) for season, ms in seasons.items() for m in ms
-                if {m['home']['team'], m['away']['team']} >= labelled and len(labelled) == 2
-                and abs((datetime.date.fromisoformat(m['date'][:10]) - date).days) <= 3]
+        # Reports only: a page published before the match can only be a preview.
+        near = [(f, m) for f, m in held_matches.get(frozenset(labelled), [])
+                if len(labelled) == 2 and 0 <= (date - datetime.date.fromisoformat(m['date'][:10])).days <= 2]
         if len(near) != 1:
-            if teams or found:
-                print('no match held:', path.stem, date, sorted(labelled))
-                stats['report without a match'] += 1
+            stats['pages without a match held'] += 1
             continue
-        season, m = near[0]
-        key = (season, m['date'], m['home']['team'])
-        if key in done:
-            continue
-        done.add(key)
-        stats['matches'] += 1
+        source_file, m = near[0]
+        done.add((source_file, m['date'], m['home']['team']))
         url = 'http://news.bbc.co.uk/' + path.as_posix().split('news.bbc.co.uk/', 1)[-1]
         for s in ('home', 'away'):
-            side = teams.get(m[s]['team'])
+            side = teams.get(club(m[s]['team']))
             if side and not m[s].get('lineup'):
                 m[s]['lineup'] = side
                 m['lineup_source'], m['lineup_url'] = 'bbc.co.uk', url
                 stats['line-ups added'] += 1
-            elif not side:
-                print('no line-up:', path.stem, m['date'][:10], m[s]['team'])
+                changed.add(source_file)
         ev = match_scorers(found, m, teams)
         held = any(m[s].get('scores') for s in ('home', 'away'))
         if ev and not held:
@@ -270,16 +374,14 @@ def main(folder, dry_run):
                 m[s]['scores'] = ev[s]
             m['events_source'], m['events_url'] = 'bbc.co.uk', url
             stats['matches given scorers'] += 1
+            changed.add(source_file)
         elif ev:
             same = all(summary(ev[s]) == summary(m[s].get('scores', [])) for s in ev)
             stats['scorers already held, ' + ('agree' if same else 'differ')] += 1
             if not same:
                 print('differs from held:', path.stem, m['date'][:10], m['home']['team'], m['away']['team'])
         else:
-            stats['no scorers that add up' + (' (already held)' if held else '')] += 1
-            if found and not held:
-                print('scorers do not add up:', path.stem, m['date'][:10], m['home']['team'], m['home']['score'],
-                      m['away']['score'], m['away']['team'])
+            stats['pages with no scorers that add up'] += 1
         for field, pattern in (('referee', r"(?m)Referee\s*:?\s*:\s*([A-Z][A-Za-z'’ ]+?)\s*(?:\(|\.|$)"),
                                ('attendance', r'(?m)\bAtt(?:endance)?\s*:\s*([\d,]{3,})')):
             hit = re.search(pattern, text)
@@ -287,10 +389,11 @@ def main(folder, dry_run):
                 value = hit[1].strip()
                 m[field] = int(value.replace(',', '')) if field == 'attendance' else value
                 stats[f'{field} added'] += 1
+                changed.add(source_file)
+    stats['matches'] = len(done)
     if not dry_run:
-        for season, matches in seasons.items():
-            if any(k[0] == season for k in done):
-                save_matches(REPO / 'json' / f'{season}.json', matches)
+        for path in changed:
+            path.write_text(_dump(files[path], texts[path]), encoding='utf-8')
     for k, v in sorted(stats.items()):
         print(f'{k}: {v}')
 

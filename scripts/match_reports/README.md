@@ -31,8 +31,9 @@ try count in all 99. None of the 166 has been compared with a second publication
 - The Haiku figures came from a Claude Code Haiku agent following `PROMPT.md`. `extract.py` has not been run.
 - The rules parser reads labelled scorer blocks and running-score timelines. It was tuned on this gap sample, so its figure is optimistic.
 
-## Saved pages: Celtic League 2001-03 (2026-12-29)
+## Saved pages: Celtic League 2001-11 (2026-12-29)
 
-`python scripts/match_reports/saved_pages.py <folder>` added 217 line-ups and scorers for 78 matches. Five sides are a
-player short where the report gave two names for one shirt. Names are as printed (often an initial and surname).
+`python scripts/match_reports/saved_pages.py <folder>` reads the saved pages. Line-ups are listed full back first in most
+reports and loose head first in some later ones; semicolons or the positions players hold elsewhere decide which, and a
+list that cannot be settled is skipped. Names are as printed, then joined with the `join-players` rules.
 Scorers that do not add up to the score are left out, and scorers already held are never replaced.

@@ -160,6 +160,9 @@ def _spelling_key(name: str) -> str:
 def _preferred(spellings: list[str], used: collections.Counter) -> str:
     """Not in block capitals; with accents or apostrophes if that is a usual spelling; otherwise the commonest."""
     plain = [n for n in spellings if not any(len(p) > 2 and p.isupper() for p in n.split())] or spellings
+    # "Shota matsuoka" is a slip; a short particle ("del Fava") is not.
+    plain = [n for n in plain if not (n.split()[-1][0].islower()
+                                      or len(n.split()[0]) > 3 and n.split()[0][0].islower())] or plain
     total = sum(used[n] for n in spellings)
     accented = [n for n in plain if (not n.isascii() or "'" in n) and used[n] >= MIN_ACCENTED_SHARE * total]
     return max(accented or plain, key=lambda n: (used[n], n))

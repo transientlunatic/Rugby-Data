@@ -9,7 +9,7 @@ import calendar
 import re
 from typing import Dict, Iterator, List, Optional, Tuple
 
-from rugby.scrapers.six_nations import (clean_team_name, extract_lineups_from_match_section, get_championship_page_wikitext,
+from rugby.scrapers.six_nations import (cell_events, clean_team_name, extract_lineups_from_match_section, get_championship_page_wikitext,
                                         lineup_player_name,
                                         parse_rugbybox, transform_to_standard_format)
 from rugby.scrapers.espn import same_team
@@ -93,7 +93,7 @@ def inline_lineups(text: str) -> List[Tuple[str, Dict]]:
 # Some tour pages give both sides in one table:
 # |home name||POS||number||POS||away name, with {{suboff|74}} and the like by the name.
 SIDE_BY_SIDE_ROW = re.compile(r'^\|(?P<home>[^\n]*?)\|\|[^\n|]*\|?\s*[A-Z0-9]{1,3}\s*\|\|[^\n|]*\|?\s*(?P<number>\d{1,2})\s*\|\|[^\n|]*?\|\|(?P<away>[^\n]*)$', re.M)
-MARKS = {'suboff': 'off', 'subon': 'on', 'yel': 'yellows', 'sent off': 'reds'}
+MARKS = {'substitution_off': 'off', 'substitution_on': 'on', 'yellow_card': 'yellows', 'red_card': 'reds'}
 
 
 def _table_player(cell: str, number: int) -> Optional[Dict]:
@@ -101,8 +101,11 @@ def _table_player(cell: str, number: int) -> Optional[Dict]:
     if not name:
         return None
     player = {'name': name.strip(), 'on': [0] if number <= 15 else [], 'off': [], 'reds': [], 'yellows': []}
-    for mark, minute in re.findall(r'\{\{\s*(suboff|subon|yel|sent off)\s*\|\s*(\d+)', cell, re.I):
-        player[MARKS[mark.lower()]].append(int(minute))
+    for event in cell_events(cell):
+        if event['minute'] is not None:
+            player[MARKS[event['type']]].append(event['minute'])
+        elif event['type'] == 'substitution_on':
+            player['on_unknown'] = True
     if number <= 15:
         player['position'] = POSITIONS[number - 1]
     return player

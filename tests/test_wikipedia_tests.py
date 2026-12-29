@@ -143,3 +143,15 @@ def test_captain_mark_is_not_the_name():
     assert lineup_player_name('Arthur Bergo ([[Captain (sports)|c]])') == 'Arthur Bergo'
     assert lineup_player_name(' [[Martín Sigren|M. Sigren]] (c)') == 'M. Sigren'
     assert lineup_player_name('([[Captain (sports)|c]])') == ''
+
+
+def test_replacement_is_never_on_from_kickoff():
+    from rugby.scrapers.six_nations import cell_events, transform_lineup_to_standard
+    out = transform_lineup_to_standard([
+        {'number': 9, 'player': 'Starter', 'events': []},
+        {'number': 21, 'player': 'Unused', 'events': []},
+        {'number': 22, 'player': 'Late', 'events': cell_events('{{Sub on|40+2}}')},
+        {'number': 23, 'player': 'Untimed', 'events': cell_events('{{subon|}}')},
+    ])
+    assert [out[n]['on'] for n in ('9', '21', '22', '23')] == [[0], [], [42], []]
+    assert out['23']['on_unknown'] and 'on_unknown' not in out['21']

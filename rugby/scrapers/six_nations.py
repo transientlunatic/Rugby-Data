@@ -1058,6 +1058,22 @@ def lineup_player_name(cell: str) -> str:
     return name if re.search(r'[^\W\d_]{2}', name) else ''
 
 
+# {{suboff|50}}, {{Sub on|40+2}}, {{yel|12}}; a mark may carry no minute, or a second one
+MARK = re.compile(r'\{\{\s*(sub ?on|sub ?off|yel|red|sent ?off)\b([^{}]*)\}\}', re.I)
+MARK_TYPES = {'subon': 'substitution_on', 'suboff': 'substitution_off', 'yel': 'yellow_card',
+              'red': 'red_card', 'sentoff': 'red_card'}
+
+
+def cell_events(cell: str) -> List[Dict[str, Any]]:
+    """Substitution and card marks in a lineup cell. ``minute`` is ``None`` if not given."""
+    events = []
+    for mark, args in MARK.findall(cell):
+        kind = MARK_TYPES[mark.lower().replace(' ', '')]
+        minutes = [int(a) + int(b or 0) for a, b in re.findall(r'\|\s*(\d+)(?:\s*\+\s*(\d+))?', args)]
+        events.extend({'type': kind, 'minute': minute} for minute in minutes or [None])
+    return events
+
+
 def parse_lineup_table(table_wikitext: str) -> List[Dict[str, Any]]:
     """Parse a lineup table from wikitext."""
     
@@ -1093,26 +1109,12 @@ def parse_lineup_table(table_wikitext: str) -> List[Dict[str, Any]]:
             continue
         
         events = []
-        for cell in cells[3:]:
+        for cell in cells[2:]:   # a mark is sometimes in the name's own cell
             cell = cell.strip()
             if not cell:
                 continue
             
-            yel_match = re.search(r'{{yel\|(\d+)}}', cell)
-            if yel_match:
-                events.append({'type': 'yellow_card', 'minute': int(yel_match.group(1))})
-            
-            red_match = re.search(r'{{red\|(\d+)}}', cell)
-            if red_match:
-                events.append({'type': 'red_card', 'minute': int(red_match.group(1))})
-            
-            suboff_match = re.search(r'{{suboff\|(\d+)}}', cell)
-            if suboff_match:
-                events.append({'type': 'substitution_off', 'minute': int(suboff_match.group(1))})
-            
-            subon_match = re.search(r'{{subon\|(\d+)}}', cell)
-            if subon_match:
-                events.append({'type': 'substitution_on', 'minute': int(subon_match.group(1))})
+            events.extend(cell_events(cell))
         
         is_captain = '(c)' in player_cell or '([[Captain' in player_cell
         
@@ -1582,28 +1584,38 @@ def transform_lineup_to_standard(lineup: List[Dict[str, Any]]) -> Dict[str, Dict
         if not number:
             continue
         
+        # A replacement is on the pitch only if the source says when they came on
+        starter = int(number) <= 15
         player_data = {
             "name": player.get("player", ""),
-            "on": [0],  # Assume starting lineup
+            "on": [0] if starter else [],
             "off": [],
             "reds": [],
             "yellows": []
         }
         
         # Extract substitution/card events if present
-        events = player.get("events", [])
-        for event in events:
+        ons = []
+        for event in player.get("events", []):
             event_type = event.get("type", "")
-            minute = event.get("minute", 0)
+            minute = event.get("minute")
             
-            if event_type == "substitution_on" and minute > 0:
-                player_data["on"] = [minute]
+            if minute is None:
+                # came on, but the source does not say when
+                if event_type == "substitution_on":
+                    player_data["on_unknown"] = True
+            elif event_type == "substitution_on":
+                ons.append(minute)
             elif event_type == "substitution_off":
                 player_data["off"].append(minute)
             elif event_type == "yellow_card":
                 player_data["yellows"].append(minute)
             elif event_type == "red_card":
                 player_data["reds"].append(minute)
+        
+        if ons:
+            player_data["on"] = sorted(ons) if not starter else [0] + sorted(ons)
+            player_data.pop("on_unknown", None)
         
         # Add position if available
         if player.get("position"):

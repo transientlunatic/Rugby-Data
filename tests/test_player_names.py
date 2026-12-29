@@ -99,3 +99,10 @@ def test_hyphens_and_apostrophes_across_club_and_country(tmp_path):
     joins, _ = propose_spellings(d)
     assert {(j["name"], j["full"]) for j in joins} == {("Alun-Wyn Jones", "Alun Wyn Jones"),
                                                        ("Piula Faasalele", "Piula Fa'asalele")}
+
+
+def test_an_uncapitalised_slip_is_never_preferred(tmp_path):
+    d = write(tmp_path, sides("2017-09-01", "Canon", "Shota matsuoka"), sides("2017-09-08", "Canon", "Shota matsuoka"),
+              sides("2017-09-15", "Canon", "Shota Matsuoka"))
+    joins, _ = propose_spellings(d)
+    assert [j["full"] for j in joins] == ["Shota Matsuoka"]

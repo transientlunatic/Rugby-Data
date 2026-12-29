@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from rugby import player_names  # noqa: E402
 from rugby.scrapers import japan  # noqa: E402
 from rugby.team_names import canonical_team_name  # noqa: E402
 
@@ -39,10 +40,13 @@ ALIASES = {
     "Luteru Elric Laulala": "Luteru Laulala", "Matthew Philip": "Matt Philip", "Micthell Hunt": "Mitchell Hunt",
     "Mitchell Chapman": "Mitch Chapman", "Nicholas Ealey": "Nick Ealey",
     "Pieter Lappies Labuschagne": "Pieter Labuschagne", "Piter-Steph du Toit": "Pieter-Steph du Toit",
-    "Sam Kieron Jeffries": "Sam Jeffries", "Sam Phillip Jeffries": "Sam Jeffries", "Samiu Kaufusi Vahafolau": "Samiu Vahafolau",
+    "Sam Kieron Jeffries": "Sam Jeffries", "Sam Phillip Jeffries": "Sam Jeffries",
+    "Seung-hyuk Lee": "Seunghyuk Lee", "Seung-sin Lee": "Seungsin Lee", "Samiu Kaufusi Vahafolau": "Samiu Vahafolau",
     "Sione Likuata Teaupa": "Sione Teaupa", "Joseph Tupe": "Joe Tupe", "Joshua Basham": "Josh Basham", "Joshua Bekhuis": "Josh Bekhuis",
     "Thompson Luke": "Luke Thompson", "Timothy Bond": "Tim Bond", "Tony Eion Brown": "Tony Brown",
 }
+
+PREFERRED = {"Ma'ama Molitika", "Miracle Faiʻilagi", "Seungsin Lee", "Seunghyuk Lee", "Toetuʻu Taufa"}
 
 
 def fetch(url: str, path: Path) -> str:
@@ -187,8 +191,12 @@ def unify_names(check: bool) -> int:
                     (inside if japanese else outside)[name] += 1
                     together[name].add((path.name, number))
 
+    # Spellings already reviewed for the whole repository take precedence.
+    reviewed = PREFERRED | {row["full"] for row in player_names.load_table(player_names.SPELLINGS)}
+
     def rank(name: str) -> tuple:
-        return name != name.upper(), outside[name], inside[name], name
+        proper = name != name.upper() and not any(w.islower() and len(w) > 3 for w in name.split())
+        return proper, name in reviewed, outside[name], inside[name], name
 
     spelling = {name: name for name in inside}
     for key in (japan.name_key, japan.romaji_key):

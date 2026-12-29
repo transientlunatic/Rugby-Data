@@ -1042,6 +1042,22 @@ def parse_lineup_text(lineup_text: str, team_name: str = '') -> List[Dict[str, A
     return players
 
 
+# "(c)", "([[Captain (sports)|c]])" and "{{small|(c)}}" after a name; not the name itself
+CAPTAIN_MARK = re.compile(r"\[\[\s*(?:Captain[^\]|]*\|)\s*(?:c|capt\.?|captain|vc)\s*\]\]|\(\s*(?:c|capt\.?|vc)\s*\)", re.I)
+
+
+def lineup_player_name(cell: str) -> str:
+    """The player in a lineup-table cell: the linked name, else the plain text."""
+    cell = CAPTAIN_MARK.sub('', cell)
+    link = re.search(r'\[\[(?:[^\]|]+\|)?([^\]]+)\]\]', cell)
+    if link:
+        return link.group(1).strip()
+    cell = re.sub(r'\{\{[^{}]*\}\}|<ref[^>]*/>|<ref.*?</ref>|<[^>]*>', '', cell)
+    cell = re.sub(r'^\s*align\s*=\s*\w+\s*\|', '', cell)
+    name = re.sub(r"''+|\(\s*\)", '', cell).strip(' |,')
+    return name if re.search(r'[^\W\d_]{2}', name) else ''
+
+
 def parse_lineup_table(table_wikitext: str) -> List[Dict[str, Any]]:
     """Parse a lineup table from wikitext."""
     
@@ -1072,11 +1088,9 @@ def parse_lineup_table(table_wikitext: str) -> List[Dict[str, Any]]:
         number = int(number_str)
         
         player_cell = cells[2].strip()
-        player_match = re.search(r'\[\[(?:[^\]|]+\|)?([^\]]+)\]\]', player_cell)
-        if not player_match:
+        player_name = lineup_player_name(player_cell)
+        if not player_name:
             continue
-        
-        player_name = player_match.group(1)
         
         events = []
         for cell in cells[3:]:

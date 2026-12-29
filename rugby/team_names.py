@@ -277,6 +277,9 @@ TEAM_NAME_ALIASES.update({
     'DEU': 'Germany', 'FJI': 'Fiji', 'MDA': 'Moldova', 'NLD': 'Netherlands', 'POL': 'Poland',
     'PRT': 'Portugal', 'SPA': 'Spain', 'SUI': 'Switzerland', 'SWE': 'Sweden', 'UKR': 'Ukraine',
     'URY': 'Uruguay',
+    'ALB': 'Albania', 'COK': 'Cook Islands', 'COL': 'Colombia', 'GRE': 'Greece', 'JAP': 'Japan',
+    'MEX': 'Mexico', 'NOR': 'Norway', 'PER': 'Peru', 'SEN': 'Senegal', 'TUN': 'Tunisia',
+    'WSM': 'Samoa', 'ZAM': 'Zambia',
 })
 
 

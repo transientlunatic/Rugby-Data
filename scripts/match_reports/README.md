@@ -14,7 +14,9 @@ An extraction is accepted only if each side's events add up to the final score.
 ## Sources
 
 - Used: munsterrugby.ie, irishrugby.ie, leinsterrugby.ie, cardiffrugby.wales. Report text stays in `work/`, which is git-ignored.
-- Not used: BBC. Its terms forbid scraping, building datasets and use with language models.
+- BBC: nothing is fetched from it, and its terms forbid scraping, building datasets and use with language models.
+  `saved_pages.py` reads pages that were already saved by hand, by rules only, and writes only facts to `json/`.
+  The pages are never committed. Data from them carries `lineup_source` / `events_source` of `bbc.co.uk`.
 
 ## Full 2001-08 run (2026-12-25)
 
@@ -28,3 +30,9 @@ try count in all 99. None of the 166 has been compared with a second publication
 - 16 later matches with known events: 5 accepted from Haiku, all matching the held counts and try scorers. 5 of the 16 pages were photo or highlight pages rather than reports.
 - The Haiku figures came from a Claude Code Haiku agent following `PROMPT.md`. `extract.py` has not been run.
 - The rules parser reads labelled scorer blocks and running-score timelines. It was tuned on this gap sample, so its figure is optimistic.
+
+## Saved pages: Celtic League 2001-03 (2026-12-29)
+
+`python scripts/match_reports/saved_pages.py <folder>` added 217 line-ups and scorers for 78 matches. Five sides are a
+player short where the report gave two names for one shirt. Names are as printed (often an initial and surname).
+Scorers that do not add up to the score are left out, and scorers already held are never replaced.

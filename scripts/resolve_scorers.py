@@ -19,8 +19,8 @@ from rugby.player_names import _dump, _matches, _season  # noqa: E402
 from rugby.scorers import fix_penalty_try, lineup_name, plain, settle_shared  # noqa: E402
 from rugby.scrapers import espn  # noqa: E402
 
-# Other people are adding data to these.
-SKIP = re.compile(r"japan|celtic-200[123]-")
+# Another branch is rewriting these.
+SKIP = re.compile(r"japan")
 
 
 def candidates(lineup: list, scorer: str) -> list:

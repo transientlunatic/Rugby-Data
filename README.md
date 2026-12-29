@@ -153,6 +153,15 @@ idempotent, and `rugby data validate` now reports a `season_date` error for any
 new northern-hemisphere match dated outside its season (2019-20 is exempt, as
 it ran into autumn 2020).
 
+## Players recorded by initial or surname
+
+Some sources name players as "S Simmonds" or just "Whitten", which splits a career in two.
+`rugby data join-players` rewrites these to the full name using the reviewed table in
+`rugby/player_names.json` (one row per team, short name and span of seasons). After a backfill,
+`rugby data join-players --propose` adds the newly settleable cases to the table and lists the
+ambiguous ones; review the table diff before committing. Full names differing only in accents or
+capitals are handled the same way, from `rugby/player_spellings.json`. The rules are in `rugby/player_names.py`.
+
 ## Cleaning
 
 ```bash

@@ -10,6 +10,7 @@ import re
 from typing import Dict, Iterator, List, Optional, Tuple
 
 from rugby.scrapers.six_nations import (clean_team_name, extract_lineups_from_match_section, get_championship_page_wikitext,
+                                        lineup_player_name,
                                         parse_rugbybox, transform_to_standard_format)
 from rugby.scrapers.espn import same_team
 from rugby.team_names import normalise_match_teams
@@ -96,9 +97,7 @@ MARKS = {'suboff': 'off', 'subon': 'on', 'yel': 'yellows', 'sent off': 'reds'}
 
 
 def _table_player(cell: str, number: int) -> Optional[Dict]:
-    cell = re.sub(r'^\s*align\s*=\s*\w+\s*\|', '', cell)
-    link = re.search(r'\[\[(?:[^\]|]*\|)?([^\]|]+)\]\]', cell)
-    name = link[1] if link else _plain(re.sub(r'\(capt\.?\)', '', cell))
+    name = lineup_player_name(cell)
     if not name:
         return None
     player = {'name': name.strip(), 'on': [0] if number <= 15 else [], 'off': [], 'reds': [], 'yellows': []}

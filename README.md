@@ -197,3 +197,9 @@ seasons) can't block a run. Errors stop the job: blank or non-canonical team
 names, a team playing itself, half a result, negative scores, unparseable
 dates, duplicates. Warnings are reported only: 0-0 results and results dated
 in the future. `rugby data validate --all` audits everything (report only).
+
+## Scorers that match no player
+
+`python scripts/resolve_scorers.py [--espn]` names try and kick scorers so that each matches one player in the
+line-up: penalty tries logged as a player called "Penalty", spellings that differ from the line-up, and (with
+`--espn`) surnames two players share. The rules are in `rugby/scorers.py`.

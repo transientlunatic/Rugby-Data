@@ -159,8 +159,8 @@ Some sources name players as "S Simmonds" or just "Whitten", which splits a care
 `rugby data join-players` rewrites these to the full name using the reviewed table in
 `rugby/player_names.json` (one row per team, short name and span of seasons). After a backfill,
 `rugby data join-players --propose` adds the newly settleable cases to the table and lists the
-ambiguous ones; review the table diff before committing. Full names differing only in accents or
-capitals are handled the same way, from `rugby/player_spellings.json`. The rules are in `rugby/player_names.py`.
+ambiguous ones; review the table diff before committing. Full names differing only in accents, capitals,
+punctuation or spacing are handled the same way, from `rugby/player_spellings.json`. The rules are in `rugby/player_names.py`.
 
 ## Cleaning
 

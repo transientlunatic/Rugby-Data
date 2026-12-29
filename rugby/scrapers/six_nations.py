@@ -872,7 +872,7 @@ def parse_try_scorers(line: str) -> List[Dict[str, Any]]:
         
         player_name = player_match.group(1)
         times_section = entry[player_match.end():]
-        time_pattern = r'(\d+)(?:\+(\d+))?[\'′]\s*([cm]?)'
+        time_pattern = r'(\d+)(?:\+(\d+))?\s*[\'′]\s*([cm]?)'
         
         for time_match in re.finditer(time_pattern, times_section):
             minutes = int(time_match.group(1))
@@ -891,6 +891,16 @@ def parse_try_scorers(line: str) -> List[Dict[str, Any]]:
 
 def parse_conversion_line(line: str) -> List[Dict[str, Any]]:
     """Parse conversion line from wikitext."""
+    
+    conversions = []
+    
+    # Several kickers share one parameter, separated by <br />
+    for entry in re.split(r'<br\s*/?>', line):
+        conversions.extend(_parse_kicker(entry))
+    return conversions
+
+def _parse_kicker(line: str) -> List[Dict[str, Any]]:
+    """One kicker's part of a conversion or penalty line."""
     
     conversions = []
     
@@ -1477,6 +1487,19 @@ def transform_to_standard_format(match_data: Dict[str, Any],
                 'player': try_obj.get('player', ''),
                 'value': 0
             })
+    
+    # Some pages do not mark tries "c"/"m": take the conversions from their own line
+    for side, scores in (('home', home_scores), ('away', away_scores)):
+        if any(t.get('converted') or t.get('missed') for t in match_data.get(f'{side}_tries', [])):
+            continue
+        for con_obj in match_data.get(f'{side}_conversions', []):
+            for time_obj in con_obj.get('times', []):
+                scores.append({
+                    'minute': time_obj.get('minutes', 0),
+                    'type': 'Conversion',
+                    'player': con_obj.get('player', ''),
+                    'value': 2
+                })
     
     # Add penalties
     for pen_obj in match_data.get('home_penalties', []):

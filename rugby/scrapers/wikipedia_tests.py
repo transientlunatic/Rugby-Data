@@ -149,6 +149,8 @@ def tidy_box(box: str, year: int = None) -> str:
     "(1 BP)" bonus-point notes by the teams, and ``year`` on a date lacking one."""
     box = re.sub(r'\{\{\s*ruA(?:-rt)?\s*\|([^{}]*)\}\}', _a_side, box, flags=re.I)
     box = re.sub(r'\(\s*\d\s*(?:BP|TBP|LBP)\s*\)', '', _one_parameter_per_line(box))
+    # Some pages end each line with "|" and name the parameter on the next one
+    box = re.sub(r'\n\|\s+(?=\w+\s*=)', '\n|', box)
     # "New Zealand Māori|old" (an old-badge argument) and "August 23, 2025" dates
     box = re.sub(r'(\{\{\s*ru(?:-rt)?\s*\|[^|{}]+)\|old\}\}', r'\1}}', box, flags=re.I)
     box = re.sub(r'(\n\|\s*date\s*=[ \t]*)([A-Z][a-z]+) (\d{1,2}), (\d{4})', r'\1\3 \2 \4', box)
@@ -193,6 +195,9 @@ def wiki_matches(wikitext: str, since: str = None, until: str = None, year: int 
         if (since and date < since) or (until and date > until):
             continue
         for side in ('home', 'away'):
+            for event in m[side].get('scores') or []:
+                if event.get('type') == 'Try' and str(event.get('player', '')).lower() == 'penalty try':
+                    event['type'] = 'Penalty Try'   # 5 here; fix-penalty-tries adds the conversion
             m[side].setdefault('scores', [])
             m[side].setdefault('lineup', {})
         out.append(m)

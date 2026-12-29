@@ -13,6 +13,12 @@ A short name is joined to a full name only when, at the same team:
 * they play in the same part of the team (front row, back five of the scrum, half-backs or outside backs).
 
 Everything else is left alone and returned for a person to look at.
+
+Full names that differ only in accents or capitals ("Gael Fickou", "Gaël Fickou") are handled separately, by
+:func:`propose_spellings` and ``player_spellings.json``.  Two such spellings are taken to be one player only when
+they play in the same part of the team in overlapping or adjacent seasons, for the same team or for a country and
+a club, and never both in one match or for different teams on one day.  Spellings differing only in capitals need
+just the last two conditions.  The rename applies only to the teams listed in the row.
 """
 from __future__ import annotations
 
@@ -24,6 +30,11 @@ from pathlib import Path
 from typing import Iterator
 
 TABLE = Path(__file__).with_name("player_names.json")
+SPELLINGS = Path(__file__).with_name("player_spellings.json")
+_INTERNATIONAL = re.compile(r"internationals|six-nations|rugby-championship|tri-nations|rugby-world-cup|home-nations|"
+                            r"five-nations|four-nations|nations")
+# An accented spelling is preferred if it has at least this share of a player's appearances.
+MIN_ACCENTED_SHARE = 0.2
 SIDES = ("home", "away")
 # Share of a short name's starts that must be in a unit where the full name has also started.
 MIN_POSITION_MATCH = 0.5
@@ -136,6 +147,126 @@ def propose(directory: Path) -> tuple[list[dict], list[dict]]:
                 del row["candidates"]
                 joins.append({**row, "full": other})
     return joins, unresolved
+
+
+def _spelling_key(name: str) -> str:
+    """The name without accents or capitals; punctuation and spacing still count."""
+    decomposed = unicodedata.normalize("NFKD", name)
+    return " ".join("".join(c for c in decomposed if not unicodedata.combining(c)).casefold().split())
+
+
+def _preferred(spellings: list[str], used: collections.Counter) -> str:
+    """Not in block capitals; accented if that is a usual spelling; otherwise the commonest."""
+    plain = [n for n in spellings if not any(len(p) > 2 and p.isupper() for p in n.split())] or spellings
+    total = sum(used[n] for n in spellings)
+    accented = [n for n in plain if not n.isascii() and used[n] >= MIN_ACCENTED_SHARE * total]
+    return max(accented or plain, key=lambda n: (used[n], n))
+
+
+def propose_spellings(directory: Path) -> tuple[list[dict], list[list[str]]]:
+    """Return ``(joins, unresolved)`` for full names that differ only in accents or capitals."""
+    used: collections.Counter = collections.Counter()
+    teams = collections.defaultdict(lambda: collections.defaultdict(set))   # name -> team -> seasons
+    days = collections.defaultdict(lambda: collections.defaultdict(set))    # name -> date -> teams
+    units = collections.defaultdict(set)
+    matches = collections.defaultdict(set)                                  # name -> matches played
+    nations: set[str] = set()
+    for path in sorted(Path(directory).glob("*.json")):
+        for number, match in enumerate(_matches(json.loads(path.read_text(encoding="utf-8")))):
+            date = str(match.get("date") or "")
+            if not re.match(r"(18|19|20)\d\d-\d\d", date):
+                continue
+            for team, _, block in _sides(match):
+                if _INTERNATIONAL.search(path.name):
+                    nations.add(team)
+                for jersey, player in (block.get("lineup") or {}).items():
+                    name = player.get("name")
+                    if not name or len(name.split()) < 2 or _kind(name) != "full":
+                        continue
+                    used[name] += 1
+                    teams[name][team].add(_season(date))
+                    days[name][date[:10]].add(team)
+                    matches[name].add((path.name, number))
+                    if str(jersey).isdigit() and int(jersey) in _UNITS:
+                        units[name].add(_UNITS[int(jersey)])
+
+    def same_player(a: str, b: str) -> bool:
+        if matches[a] & matches[b]:
+            return False
+        if any(days[a][d] != days[b][d] for d in days[a].keys() & days[b].keys()):
+            return False
+        # Capitals are only a source's style, and names spelt identically are already one player.
+        if a.casefold() == b.casefold():
+            return True
+        if units[a] and units[b] and not units[a] & units[b]:
+            return False
+        def close(t: str, u: str) -> bool:
+            return any(abs(x - y) <= 1 for x in teams[a][t] for y in teams[b][u])
+
+        if any(close(t, t) for t in teams[a].keys() & teams[b].keys()):
+            return True
+        # Sources for Tests and for clubs often differ, so a country and a club may be matched on position.
+        return bool(units[a] & units[b]) and any((t in nations) != (u in nations) and close(t, u)
+                                                 for t in teams[a] for u in teams[b])
+
+    groups = collections.defaultdict(list)
+    for name in sorted(used):
+        groups[_spelling_key(name)].append(name)
+
+    joins, unresolved = [], []
+    for spellings in (g for g in groups.values() if len(g) > 1):
+        clusters: list[list[str]] = []
+        for name in spellings:
+            linked = [c for c in clusters if any(same_player(name, other) for other in c)]
+            merged = [name] + [n for c in linked for n in c]
+            # A clash between any two keeps the clusters apart, however they are linked.
+            if any(matches[a] & matches[b] for i, a in enumerate(merged) for b in merged[i + 1:]):
+                clusters.append([name])
+                continue
+            clusters = [c for c in clusters if c not in linked] + [merged]
+        if len(clusters) > 1:
+            unresolved.append(spellings)
+        for cluster in clusters:
+            if len(cluster) < 2:
+                continue
+            full = _preferred(cluster, used)
+            sides = sorted({t for n in cluster for t in teams[n]})
+            joins.extend({"name": n, "full": full, "teams": sides, "appearances": used[n]}
+                         for n in sorted(cluster) if n != full)
+    return joins, unresolved
+
+
+def apply_spellings(directory: Path, rows: list[dict] | None = None, check: bool = False) -> dict[str, int]:
+    """Rewrite variant spellings in lineups and scorers.  Returns ``{filename: values changed}``."""
+    table = {(t, r["name"]): r["full"] for r in (load_table(SPELLINGS) if rows is None else rows)
+             for t in r["teams"]}
+    report = {}
+    for path in sorted(Path(directory).glob("*.json")):
+        text = path.read_text(encoding="utf-8")
+        data = json.loads(text)
+        changed = 0
+        for match in _matches(data):
+            squads = {p.get("name") for _, _, block in _sides(match) for p in (block.get("lineup") or {}).values()}
+            for team, _, block in _sides(match):
+                players = list((block.get("lineup") or {}).values())
+                for player in players:
+                    full = table.get((team, player.get("name")))
+                    if full and full not in squads:
+                        player["name"] = full
+                        changed += 1
+                # A scorer spelt differently from the lineup would not be matched to the player.
+                lineup = {_spelling_key(p["name"]): p["name"] for p in players if p.get("name")}
+                for event in block.get("scores") or []:
+                    who = event.get("player")
+                    full = table.get((team, who)) or (lineup.get(_spelling_key(who)) if who else None)
+                    if full and full != who:
+                        event["player"] = full
+                        changed += 1
+        if changed:
+            report[path.name] = changed
+            if not check:
+                path.write_text(_dump(data, text), encoding="utf-8")
+    return report
 
 
 def load_table(path: Path = TABLE) -> list[dict]:

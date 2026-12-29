@@ -1,6 +1,6 @@
 import json
 
-from rugby.player_names import apply_table, load_table, propose
+from rugby.player_names import SPELLINGS, apply_spellings, apply_table, load_table, propose, propose_spellings
 
 
 def match(date, players, scorers=()):
@@ -54,3 +54,38 @@ def test_spellings_differing_by_accent_are_one_player(tmp_path):
 
 def test_shipped_table_loads():
     assert all({"team", "name", "full", "first_season", "last_season"} <= set(r) for r in load_table())
+
+
+def sides(date, home, home_name, away="Bath", away_name=None, scorers=()):
+    def side(team, name):
+        return {"team": team, "lineup": {"10": {"name": name}} if name else {},
+                "scores": [{"type": "try", "player": p} for p in scorers] if team == home else []}
+    return {"date": date, "home": side(home, home_name), "away": side(away, away_name)}
+
+
+def test_accent_and_capital_variants_are_joined(tmp_path):
+    d = write(tmp_path,
+              sides("2017-09-01", "Stade", "Gael Fickou", scorers=["Gaël Fickou"]),
+              sides("2017-09-08", "Stade", "Gaël Fickou"),
+              sides("2017-11-01", "France", "Gaël Fickou"),
+              sides("2023-11-01", "Kobe", "GAËL FICKOU"))           # capitals alone need no shared team
+    joins, unresolved = propose_spellings(d)
+    assert {(j["name"], j["full"]) for j in joins} == {("Gael Fickou", "Gaël Fickou"), ("GAËL FICKOU", "Gaël Fickou")}
+    assert unresolved == []
+    apply_spellings(d, joins)
+    first = json.loads((d / "a-2017-2018.json").read_text())[0]["home"]
+    assert first["lineup"]["10"]["name"] == first["scores"][0]["player"] == "Gaël Fickou"
+    assert apply_spellings(d, joins) == {}
+
+
+def test_possible_namesakes_keep_their_spellings(tmp_path):
+    d = write(tmp_path,
+              sides("2017-09-01", "Bath", "Jose Lima", "Exeter", "José Lima"),     # both in one match
+              sides("2017-09-01", "Sale", "Juan Gomez"), sides("2017-09-01", "Wasps", "Juan Gómez"),  # same day
+              sides("2017-09-01", "Leeds", "Andre Joubert"), sides("2017-09-08", "Ealing", "André Joubert"))
+    joins, unresolved = propose_spellings(d)
+    assert joins == [] and len(unresolved) == 3
+
+
+def test_shipped_spellings_load():
+    assert all({"name", "full", "teams"} <= set(r) for r in load_table(SPELLINGS))

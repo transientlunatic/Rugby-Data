@@ -221,9 +221,10 @@ def fix_dates(dry_run, no_espn):
               help='Add newly found joins to rugby/player_names.json and list the names that cannot be settled.')
 @click.option('--check', is_flag=True, help='Report what would change and exit 1 if anything would; write no match files.')
 def join_players(add, check):
-    """Give players recorded by initial or surname ("S Simmonds") their full name.
+    """Give players recorded by initial or surname ("S Simmonds") their full name, and one spelling to names
+    differing only in accents or capitals.
 
-    Applies the reviewed table in rugby/player_names.json. Safe to re-run.
+    Applies the reviewed tables rugby/player_names.json and rugby/player_spellings.json. Safe to re-run.
     """
     directory = find_data_dir()
     rows = player_names.load_table()
@@ -240,9 +241,27 @@ def join_players(add, check):
             lines = ',\n'.join(' ' + json.dumps(r, ensure_ascii=False) for r in rows)
             player_names.TABLE.write_text(f'[\n{lines}\n]\n', encoding='utf-8')
     report = player_names.apply_table(directory, rows, check=check)
+
+    spellings = player_names.load_table(player_names.SPELLINGS)
+    if add:
+        joins, unresolved = player_names.propose_spellings(directory)
+        by_name = {(r['name'], r['full']): r for r in spellings}
+        for j in joins:
+            old = by_name.get((j['name'], j['full']))
+            if old:
+                old['teams'] = sorted(set(old['teams']) | set(j['teams']))
+            else:
+                spellings.append(j)
+        for names in unresolved:
+            click.echo(f"  unresolved spellings: {', '.join(names)}")
+        if not check:
+            lines = ',\n'.join(' ' + json.dumps(r, ensure_ascii=False) for r in spellings)
+            player_names.SPELLINGS.write_text(f'[\n{lines}\n]\n', encoding='utf-8')
+    for name, n in player_names.apply_spellings(directory, spellings, check=check).items():
+        report[name] = report.get(name, 0) + n
     for name, n in report.items():
-        click.echo(f"  {name}: {n} appearance(s) renamed")
-    click.echo(f"{sum(report.values())} appearance(s) in {len(report)} file(s) {'would change' if check else 'updated'}.")
+        click.echo(f"  {name}: {n} name(s) changed")
+    click.echo(f"{sum(report.values())} name(s) in {len(report)} file(s) {'would change' if check else 'updated'}.")
     if check and report:
         sys.exit(1)
 

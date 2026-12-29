@@ -93,7 +93,8 @@ def lineup(starters, bench):
         name = tidy(m[1] if m else re.sub(r'\(.*?\)', '', part))
         if not name or not NAME.match(name) or ' or ' in name or name.lower() == 'a n other':
             continue
-        if name not in spare:
+        name = name[0].upper() + name[1:]
+        if name.lower() not in (n.lower() for n in spare):
             spare.append(name)
         if m and m[3]:
             subs.append((name, tidy(m[2]), int(m[3])))

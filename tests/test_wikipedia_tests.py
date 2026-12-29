@@ -118,3 +118,20 @@ def test_club_page_date_formats(date):
 ])
 def test_clean_team_name_keeps_names_that_were_lost(raw, name):
     assert clean_team_name(raw) == name
+
+
+def test_kickers_split_by_br_penalty_tries_and_unmarked_tries():
+    box = """{{rugbybox |
+date = 7 June 2008|
+home = {{ru-rt|ARG}} |
+score = 17-9 |
+away = {{ru|SCO}} |
+try1 = [[Penalty try]] 10'<br />[[A Player|Player]] 49 'm |
+pen2 = [[One Kicker|One]] (1/1) 5'<br />[[Two Kicker|Two]] (2/2) 20', 30' |
+}}"""
+    m = wiki_matches(box)[0]
+    assert [e['type'] for e in m['home']['scores']] == ['Penalty Try', 'Try', 'Missed conversion']
+    assert [e['player'] for e in m['away']['scores']] == ['One', 'Two', 'Two']
+    unmarked = box.replace("49 'm", "49'").replace('pen2', "con1 = [[K Kicker|Kicker]] 50' |\npen2")
+    home = wiki_matches(unmarked)[0]['home']['scores']
+    assert [(e['type'], e['player']) for e in home][-1] == ('Conversion', 'Kicker')

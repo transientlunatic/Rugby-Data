@@ -135,3 +135,11 @@ pen2 = [[One Kicker|One]] (1/1) 5'<br />[[Two Kicker|Two]] (2/2) 20', 30' |
     unmarked = box.replace("49 'm", "49'").replace('pen2', "con1 = [[K Kicker|Kicker]] 50' |\npen2")
     home = wiki_matches(unmarked)[0]['home']['scores']
     assert [(e['type'], e['player']) for e in home][-1] == ('Conversion', 'Kicker')
+
+
+def test_captain_mark_is_not_the_name():
+    from rugby.scrapers.six_nations import lineup_player_name
+    assert lineup_player_name('[[Arthur Bergo]] ([[Captain (sports)|c]])') == 'Arthur Bergo'
+    assert lineup_player_name('Arthur Bergo ([[Captain (sports)|c]])') == 'Arthur Bergo'
+    assert lineup_player_name(' [[Martín Sigren|M. Sigren]] (c)') == 'M. Sigren'
+    assert lineup_player_name('([[Captain (sports)|c]])') == ''

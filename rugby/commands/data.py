@@ -2,6 +2,7 @@
 Data management CLI commands: update, scrape, scrape-squads, info.
 """
 
+import json
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -13,6 +14,7 @@ from ..update import (
     update_league_data, default_season_for_league, seasons_to_update
 )
 from ..data_loader import find_data_dir, show_data_info
+from .. import player_names
 from ..scrapers.squads import scrape_squads, get_page_title
 from ..cleanup import clean_directory
 from ..enrich import enrich_season, season_mismatches, seasons_on_disk
@@ -212,6 +214,56 @@ def fix_dates(dry_run, no_espn):
             bits.append(f"renamed to {r['renamed_to']}")
         click.echo(f"  {r['file']}: " + '; '.join(bits))
     click.echo(f"{len(report)} file(s) {'would change' if dry_run else 'updated'}.")
+
+
+@data.command(name='join-players')
+@click.option('--propose', 'add', is_flag=True,
+              help='Add newly found joins to rugby/player_names.json and list the names that cannot be settled.')
+@click.option('--check', is_flag=True, help='Report what would change and exit 1 if anything would; write no match files.')
+def join_players(add, check):
+    """Give players recorded by initial or surname ("S Simmonds") their full name, and one spelling to names
+    differing only in accents or capitals.
+
+    Applies the reviewed tables rugby/player_names.json and rugby/player_spellings.json. Safe to re-run.
+    """
+    directory = find_data_dir()
+    rows = player_names.load_table()
+    if add:
+        joins, unresolved = player_names.propose(directory)
+        known = {(r['team'], r['name'], r['first_season']) for r in rows}
+        new = [j for j in joins if (j['team'], j['name'], j['first_season']) not in known]
+        for r in unresolved:
+            click.echo(f"  unresolved: {r['name']} ({r['team']}, {r['first_season']}-{r['last_season']}, "
+                       f"{r['appearances']}): {r['reason']} {', '.join(r['candidates'])}")
+        click.echo(f"{len(new)} new join(s), {len(unresolved)} unresolved.")
+        rows = rows + new
+        if not check:
+            lines = ',\n'.join(' ' + json.dumps(r, ensure_ascii=False) for r in rows)
+            player_names.TABLE.write_text(f'[\n{lines}\n]\n', encoding='utf-8')
+    report = player_names.apply_table(directory, rows, check=check)
+
+    spellings = player_names.load_table(player_names.SPELLINGS)
+    if add:
+        joins, unresolved = player_names.propose_spellings(directory)
+        by_name = {(r['name'], r['full']): r for r in spellings}
+        for j in joins:
+            old = by_name.get((j['name'], j['full']))
+            if old:
+                old['teams'] = sorted(set(old['teams']) | set(j['teams']))
+            else:
+                spellings.append(j)
+        for names in unresolved:
+            click.echo(f"  unresolved spellings: {', '.join(names)}")
+        if not check:
+            lines = ',\n'.join(' ' + json.dumps(r, ensure_ascii=False) for r in spellings)
+            player_names.SPELLINGS.write_text(f'[\n{lines}\n]\n', encoding='utf-8')
+    for name, n in player_names.apply_spellings(directory, spellings, check=check).items():
+        report[name] = report.get(name, 0) + n
+    for name, n in report.items():
+        click.echo(f"  {name}: {n} name(s) changed")
+    click.echo(f"{sum(report.values())} name(s) in {len(report)} file(s) {'would change' if check else 'updated'}.")
+    if check and report:
+        sys.exit(1)
 
 
 @data.command()

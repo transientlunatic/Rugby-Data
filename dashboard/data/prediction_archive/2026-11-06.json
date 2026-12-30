@@ -46,9 +46,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 71,
+      "away_score": 28,
+      "home_tries": 10,
+      "away_tries": 4,
+      "result_fetched_at": "2026-12-30T22:41:50.499197+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.538844+00:00",
+    "calibration_metrics": {
+      "home_score_error": 34.166,
+      "away_score_error": 6.515999999999998,
+      "margin_error": 27.65,
+      "outcome_correct": true,
+      "home_in_ci": false,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-23T21:16:46_aurillac-vs-montauban_2026-11-06",
@@ -97,9 +111,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 60,
+      "away_score": 8,
+      "home_tries": 8,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:50.646380+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.686725+00:00",
+    "calibration_metrics": {
+      "home_score_error": 9.857999999999997,
+      "away_score_error": -14.652000000000001,
+      "margin_error": 24.51,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-23T21:16:46_colomiers-vs-beziers_2026-11-06",
@@ -148,9 +176,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 53,
+      "away_score": 19,
+      "home_tries": 8,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:50.794612+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.835141+00:00",
+    "calibration_metrics": {
+      "home_score_error": 12.57,
+      "away_score_error": -0.379999999999999,
+      "margin_error": 12.95,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-23T21:16:46_narbonne-vs-nissa-rugby_2026-11-06",
@@ -199,9 +241,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 26,
+      "away_score": 29,
+      "home_tries": 2,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:50.943283+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.983205+00:00",
+    "calibration_metrics": {
+      "home_score_error": -12.356000000000002,
+      "away_score_error": 2.3659999999999997,
+      "margin_error": -14.722,
+      "outcome_correct": false,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-23T21:16:46_valence-romans-vs-nevers_2026-11-06",
@@ -250,9 +306,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 46,
+      "away_score": 12,
+      "home_tries": 7,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:51.090034+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.130009+00:00",
+    "calibration_metrics": {
+      "home_score_error": 10.405999999999999,
+      "away_score_error": -8.59,
+      "margin_error": 18.996000000000002,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-23T21:16:46_soyaux-angouleme-vs-grenoble_2026-11-06",
@@ -301,9 +371,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 30,
+      "away_score": 24,
+      "home_tries": 3,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:51.237011+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.275984+00:00",
+    "calibration_metrics": {
+      "home_score_error": -0.9660000000000011,
+      "away_score_error": 2.9319999999999986,
+      "margin_error": -3.8979999999999997,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-24T15:35:34_brive-vs-dax_2026-11-06",
@@ -352,9 +436,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 71,
+      "away_score": 28,
+      "home_tries": 10,
+      "away_tries": 4,
+      "result_fetched_at": "2026-12-30T22:41:50.499197+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.542051+00:00",
+    "calibration_metrics": {
+      "home_score_error": 35.3,
+      "away_score_error": 7.574000000000002,
+      "margin_error": 27.726,
+      "outcome_correct": true,
+      "home_in_ci": false,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-24T15:35:34_aurillac-vs-montauban_2026-11-06",
@@ -403,9 +501,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 60,
+      "away_score": 8,
+      "home_tries": 8,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:50.646380+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.689975+00:00",
+    "calibration_metrics": {
+      "home_score_error": 8.482,
+      "away_score_error": -14.828,
+      "margin_error": 23.31,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-24T15:35:34_colomiers-vs-beziers_2026-11-06",
@@ -454,9 +566,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 53,
+      "away_score": 19,
+      "home_tries": 8,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:50.794612+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.838377+00:00",
+    "calibration_metrics": {
+      "home_score_error": 12.582,
+      "away_score_error": -0.40800000000000125,
+      "margin_error": 12.989999999999998,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-24T15:35:34_narbonne-vs-nissa-rugby_2026-11-06",
@@ -505,9 +631,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 26,
+      "away_score": 29,
+      "home_tries": 2,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:50.943283+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.986457+00:00",
+    "calibration_metrics": {
+      "home_score_error": -12.814,
+      "away_score_error": 3.161999999999999,
+      "margin_error": -15.976,
+      "outcome_correct": false,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-24T15:35:34_valence-romans-vs-nevers_2026-11-06",
@@ -556,9 +696,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 46,
+      "away_score": 12,
+      "home_tries": 7,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:51.090034+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.133233+00:00",
+    "calibration_metrics": {
+      "home_score_error": 11.219999999999999,
+      "away_score_error": -8.565999999999999,
+      "margin_error": 19.786,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-24T15:35:34_soyaux-angouleme-vs-grenoble_2026-11-06",
@@ -607,9 +761,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 30,
+      "away_score": 24,
+      "home_tries": 3,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:51.237011+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.279185+00:00",
+    "calibration_metrics": {
+      "home_score_error": -1.5620000000000012,
+      "away_score_error": 3.2020000000000017,
+      "margin_error": -4.763999999999999,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-24T15:35:34_provence-vs-oyonnax_2026-11-06",
@@ -658,9 +826,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 32,
+      "away_score": 23,
+      "home_tries": 4,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:51.381374+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.420638+00:00",
+    "calibration_metrics": {
+      "home_score_error": -1.1580000000000013,
+      "away_score_error": -2.9319999999999986,
+      "margin_error": 1.774,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-25T23:44:22_brive-vs-dax_2026-11-06",
@@ -709,9 +891,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 71,
+      "away_score": 28,
+      "home_tries": 10,
+      "away_tries": 4,
+      "result_fetched_at": "2026-12-30T22:41:50.499197+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.545047+00:00",
+    "calibration_metrics": {
+      "home_score_error": 34.936,
+      "away_score_error": 6.75,
+      "margin_error": 28.186,
+      "outcome_correct": true,
+      "home_in_ci": false,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-25T23:44:22_aurillac-vs-montauban_2026-11-06",
@@ -760,9 +956,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 60,
+      "away_score": 8,
+      "home_tries": 8,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:50.646380+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.693033+00:00",
+    "calibration_metrics": {
+      "home_score_error": 10.259999999999998,
+      "away_score_error": -14.251999999999999,
+      "margin_error": 24.512,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-25T23:44:22_colomiers-vs-beziers_2026-11-06",
@@ -811,9 +1021,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 53,
+      "away_score": 19,
+      "home_tries": 8,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:50.794612+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.841354+00:00",
+    "calibration_metrics": {
+      "home_score_error": 14.665999999999997,
+      "away_score_error": 0.565999999999999,
+      "margin_error": 14.100000000000001,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-25T23:44:22_narbonne-vs-nissa-rugby_2026-11-06",
@@ -862,9 +1086,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 26,
+      "away_score": 29,
+      "home_tries": 2,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:50.943283+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.989445+00:00",
+    "calibration_metrics": {
+      "home_score_error": -12.491999999999997,
+      "away_score_error": 2.7920000000000016,
+      "margin_error": -15.284,
+      "outcome_correct": false,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-25T23:44:22_valence-romans-vs-nevers_2026-11-06",
@@ -913,9 +1151,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 46,
+      "away_score": 12,
+      "home_tries": 7,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:51.090034+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.136208+00:00",
+    "calibration_metrics": {
+      "home_score_error": 12.213999999999999,
+      "away_score_error": -8.565999999999999,
+      "margin_error": 20.78,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-25T23:44:22_soyaux-angouleme-vs-grenoble_2026-11-06",
@@ -964,9 +1216,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 30,
+      "away_score": 24,
+      "home_tries": 3,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:51.237011+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.282129+00:00",
+    "calibration_metrics": {
+      "home_score_error": -0.6099999999999994,
+      "away_score_error": 2.4499999999999993,
+      "margin_error": -3.0600000000000005,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-25T23:44:22_provence-vs-oyonnax_2026-11-06",
@@ -1015,9 +1281,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 32,
+      "away_score": 23,
+      "home_tries": 4,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:51.381374+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.423893+00:00",
+    "calibration_metrics": {
+      "home_score_error": -0.9819999999999993,
+      "away_score_error": -3.5100000000000016,
+      "margin_error": 2.5279999999999996,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-29T19:01:14_brive-vs-dax_2026-11-06",
@@ -1066,9 +1346,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 71,
+      "away_score": 28,
+      "home_tries": 10,
+      "away_tries": 4,
+      "result_fetched_at": "2026-12-30T22:41:50.499197+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.547973+00:00",
+    "calibration_metrics": {
+      "home_score_error": 33.432,
+      "away_score_error": 8.982,
+      "margin_error": 24.45,
+      "outcome_correct": true,
+      "home_in_ci": false,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-29T19:01:14_aurillac-vs-montauban_2026-11-06",
@@ -1117,9 +1411,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 60,
+      "away_score": 8,
+      "home_tries": 8,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:50.646380+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.696007+00:00",
+    "calibration_metrics": {
+      "home_score_error": 3.235999999999997,
+      "away_score_error": -14.623999999999999,
+      "margin_error": 17.86,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-29T19:01:14_colomiers-vs-beziers_2026-11-06",
@@ -1168,9 +1476,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 53,
+      "away_score": 19,
+      "home_tries": 8,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:50.794612+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.844284+00:00",
+    "calibration_metrics": {
+      "home_score_error": 10.491999999999997,
+      "away_score_error": -0.09600000000000009,
+      "margin_error": 10.588000000000001,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-29T19:01:14_narbonne-vs-nissa-rugby_2026-11-06",
@@ -1219,9 +1541,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 26,
+      "away_score": 29,
+      "home_tries": 2,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:50.943283+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.992416+00:00",
+    "calibration_metrics": {
+      "home_score_error": -16.131999999999998,
+      "away_score_error": -0.3619999999999983,
+      "margin_error": -15.77,
+      "outcome_correct": false,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-29T19:01:14_valence-romans-vs-nevers_2026-11-06",
@@ -1270,9 +1606,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 46,
+      "away_score": 12,
+      "home_tries": 7,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:51.090034+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.139155+00:00",
+    "calibration_metrics": {
+      "home_score_error": 9.792000000000002,
+      "away_score_error": -7.175999999999998,
+      "margin_error": 16.968,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-29T19:01:14_soyaux-angouleme-vs-grenoble_2026-11-06",
@@ -1321,9 +1671,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 30,
+      "away_score": 24,
+      "home_tries": 3,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:51.237011+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.285070+00:00",
+    "calibration_metrics": {
+      "home_score_error": -3.485999999999997,
+      "away_score_error": 2.372,
+      "margin_error": -5.8580000000000005,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-29T19:01:14_provence-vs-oyonnax_2026-11-06",
@@ -1372,9 +1736,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 32,
+      "away_score": 23,
+      "home_tries": 4,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:51.381374+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.426849+00:00",
+    "calibration_metrics": {
+      "home_score_error": -1.7280000000000015,
+      "away_score_error": -1.184000000000001,
+      "margin_error": -0.5440000000000005,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-30T22:03:27_brive-vs-dax_2026-11-06",
@@ -1423,9 +1801,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 71,
+      "away_score": 28,
+      "home_tries": 10,
+      "away_tries": 4,
+      "result_fetched_at": "2026-12-30T22:41:50.499197+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.550876+00:00",
+    "calibration_metrics": {
+      "home_score_error": 34.674,
+      "away_score_error": 8.100000000000001,
+      "margin_error": 26.574,
+      "outcome_correct": true,
+      "home_in_ci": false,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-30T22:03:27_aurillac-vs-montauban_2026-11-06",
@@ -1474,9 +1866,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 60,
+      "away_score": 8,
+      "home_tries": 8,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:50.646380+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.698945+00:00",
+    "calibration_metrics": {
+      "home_score_error": 2.622,
+      "away_score_error": -14.501999999999999,
+      "margin_error": 17.124000000000002,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-30T22:03:27_colomiers-vs-beziers_2026-11-06",
@@ -1525,9 +1931,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 53,
+      "away_score": 19,
+      "home_tries": 8,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:50.794612+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.847203+00:00",
+    "calibration_metrics": {
+      "home_score_error": 11.363999999999997,
+      "away_score_error": -0.05799999999999983,
+      "margin_error": 11.422,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-30T22:03:27_narbonne-vs-nissa-rugby_2026-11-06",
@@ -1576,9 +1996,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 26,
+      "away_score": 29,
+      "home_tries": 2,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:50.943283+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.995336+00:00",
+    "calibration_metrics": {
+      "home_score_error": -17.276000000000003,
+      "away_score_error": -0.9420000000000002,
+      "margin_error": -16.334,
+      "outcome_correct": false,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-30T22:03:27_valence-romans-vs-nevers_2026-11-06",
@@ -1627,9 +2061,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 46,
+      "away_score": 12,
+      "home_tries": 7,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:51.090034+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.142097+00:00",
+    "calibration_metrics": {
+      "home_score_error": 10.387999999999998,
+      "away_score_error": -8.341999999999999,
+      "margin_error": 18.73,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-30T22:03:27_soyaux-angouleme-vs-grenoble_2026-11-06",
@@ -1678,9 +2126,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 30,
+      "away_score": 24,
+      "home_tries": 3,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:51.237011+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.287995+00:00",
+    "calibration_metrics": {
+      "home_score_error": -1.5839999999999996,
+      "away_score_error": 3.844000000000001,
+      "margin_error": -5.428000000000001,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-30T22:03:27_provence-vs-oyonnax_2026-11-06",
@@ -1729,9 +2191,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 32,
+      "away_score": 23,
+      "home_tries": 4,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:51.381374+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.429804+00:00",
+    "calibration_metrics": {
+      "home_score_error": -2.9939999999999998,
+      "away_score_error": -0.847999999999999,
+      "margin_error": -2.146000000000001,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-31T16:52:21_brive-vs-dax_2026-11-06",
@@ -1780,9 +2256,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 71,
+      "away_score": 28,
+      "home_tries": 10,
+      "away_tries": 4,
+      "result_fetched_at": "2026-12-30T22:41:50.499197+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.553815+00:00",
+    "calibration_metrics": {
+      "home_score_error": 32.712,
+      "away_score_error": 8.347999999999999,
+      "margin_error": 24.364,
+      "outcome_correct": true,
+      "home_in_ci": false,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-31T16:52:21_aurillac-vs-montauban_2026-11-06",
@@ -1831,9 +2321,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 60,
+      "away_score": 8,
+      "home_tries": 8,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:50.646380+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.701865+00:00",
+    "calibration_metrics": {
+      "home_score_error": 2.387999999999998,
+      "away_score_error": -14.373999999999999,
+      "margin_error": 16.762,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-31T16:52:21_colomiers-vs-beziers_2026-11-06",
@@ -1882,9 +2386,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 53,
+      "away_score": 19,
+      "home_tries": 8,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:50.794612+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.850118+00:00",
+    "calibration_metrics": {
+      "home_score_error": 9.362000000000002,
+      "away_score_error": -0.28000000000000114,
+      "margin_error": 9.642,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-31T16:52:21_narbonne-vs-nissa-rugby_2026-11-06",
@@ -1933,9 +2451,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 26,
+      "away_score": 29,
+      "home_tries": 2,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:50.943283+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.998265+00:00",
+    "calibration_metrics": {
+      "home_score_error": -16.438000000000002,
+      "away_score_error": 0.12399999999999878,
+      "margin_error": -16.561999999999998,
+      "outcome_correct": false,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-31T16:52:21_valence-romans-vs-nevers_2026-11-06",
@@ -1984,9 +2516,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 46,
+      "away_score": 12,
+      "home_tries": 7,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:51.090034+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.145021+00:00",
+    "calibration_metrics": {
+      "home_score_error": 10.537999999999997,
+      "away_score_error": -7.507999999999999,
+      "margin_error": 18.046,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-31T16:52:21_soyaux-angouleme-vs-grenoble_2026-11-06",
@@ -2035,9 +2581,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 30,
+      "away_score": 24,
+      "home_tries": 3,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:51.237011+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.290885+00:00",
+    "calibration_metrics": {
+      "home_score_error": -1.9860000000000007,
+      "away_score_error": 3.437999999999999,
+      "margin_error": -5.4239999999999995,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-10-31T16:52:21_provence-vs-oyonnax_2026-11-06",
@@ -2086,9 +2646,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 32,
+      "away_score": 23,
+      "home_tries": 4,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:51.381374+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.432760+00:00",
+    "calibration_metrics": {
+      "home_score_error": -0.902000000000001,
+      "away_score_error": -1.218,
+      "margin_error": 0.3160000000000007,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-02T01:09:36_brive-vs-dax_2026-11-06",
@@ -2137,9 +2711,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 71,
+      "away_score": 28,
+      "home_tries": 10,
+      "away_tries": 4,
+      "result_fetched_at": "2026-12-30T22:41:50.499197+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.556749+00:00",
+    "calibration_metrics": {
+      "home_score_error": 34.146,
+      "away_score_error": 8.484000000000002,
+      "margin_error": 25.662,
+      "outcome_correct": true,
+      "home_in_ci": false,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-02T01:09:36_aurillac-vs-montauban_2026-11-06",
@@ -2188,9 +2776,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 60,
+      "away_score": 8,
+      "home_tries": 8,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:50.646380+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.704803+00:00",
+    "calibration_metrics": {
+      "home_score_error": 5.5,
+      "away_score_error": -15.546,
+      "margin_error": 21.046,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-02T01:09:36_colomiers-vs-beziers_2026-11-06",
@@ -2239,9 +2841,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 53,
+      "away_score": 19,
+      "home_tries": 8,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:50.794612+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.853044+00:00",
+    "calibration_metrics": {
+      "home_score_error": 13.561999999999998,
+      "away_score_error": 1.315999999999999,
+      "margin_error": 12.245999999999999,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-02T01:09:36_narbonne-vs-nissa-rugby_2026-11-06",
@@ -2290,9 +2906,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 26,
+      "away_score": 29,
+      "home_tries": 2,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:50.943283+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.001190+00:00",
+    "calibration_metrics": {
+      "home_score_error": -15.497999999999998,
+      "away_score_error": -3.1799999999999997,
+      "margin_error": -12.318,
+      "outcome_correct": false,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-02T01:09:36_valence-romans-vs-nevers_2026-11-06",
@@ -2341,9 +2971,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 46,
+      "away_score": 12,
+      "home_tries": 7,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:51.090034+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.147951+00:00",
+    "calibration_metrics": {
+      "home_score_error": 11.079999999999998,
+      "away_score_error": -8.126000000000001,
+      "margin_error": 19.206,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-02T01:09:36_soyaux-angouleme-vs-grenoble_2026-11-06",
@@ -2392,9 +3036,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 30,
+      "away_score": 24,
+      "home_tries": 3,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:51.237011+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.293786+00:00",
+    "calibration_metrics": {
+      "home_score_error": -2.8699999999999974,
+      "away_score_error": 3.5040000000000013,
+      "margin_error": -6.3740000000000006,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-02T01:09:36_provence-vs-oyonnax_2026-11-06",
@@ -2443,9 +3101,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 32,
+      "away_score": 23,
+      "home_tries": 4,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:51.381374+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.435670+00:00",
+    "calibration_metrics": {
+      "home_score_error": -3.7120000000000033,
+      "away_score_error": 0.48999999999999844,
+      "margin_error": -4.202,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-05T20:44:19_brive-vs-dax_2026-11-06",
@@ -2494,9 +3166,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 71,
+      "away_score": 28,
+      "home_tries": 10,
+      "away_tries": 4,
+      "result_fetched_at": "2026-12-30T22:41:50.499197+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.559642+00:00",
+    "calibration_metrics": {
+      "home_score_error": 33.246,
+      "away_score_error": 8.61,
+      "margin_error": 24.636,
+      "outcome_correct": true,
+      "home_in_ci": false,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-05T20:44:19_aurillac-vs-montauban_2026-11-06",
@@ -2545,9 +3231,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 60,
+      "away_score": 8,
+      "home_tries": 8,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:50.646380+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.707685+00:00",
+    "calibration_metrics": {
+      "home_score_error": 4.268000000000001,
+      "away_score_error": -15.068000000000001,
+      "margin_error": 19.336,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-05T20:44:19_colomiers-vs-beziers_2026-11-06",
@@ -2596,9 +3296,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 53,
+      "away_score": 19,
+      "home_tries": 8,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:50.794612+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:50.855954+00:00",
+    "calibration_metrics": {
+      "home_score_error": 13.607999999999997,
+      "away_score_error": 0.5440000000000005,
+      "margin_error": 13.064,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-05T20:44:19_narbonne-vs-nissa-rugby_2026-11-06",
@@ -2647,9 +3361,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 26,
+      "away_score": 29,
+      "home_tries": 2,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:50.943283+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.004136+00:00",
+    "calibration_metrics": {
+      "home_score_error": -16.226,
+      "away_score_error": -3.0700000000000003,
+      "margin_error": -13.156,
+      "outcome_correct": false,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-05T20:44:19_valence-romans-vs-nevers_2026-11-06",
@@ -2698,9 +3426,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 46,
+      "away_score": 12,
+      "home_tries": 7,
+      "away_tries": 2,
+      "result_fetched_at": "2026-12-30T22:41:51.090034+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.150854+00:00",
+    "calibration_metrics": {
+      "home_score_error": 11.079999999999998,
+      "away_score_error": -7.469999999999999,
+      "margin_error": 18.55,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-05T20:44:19_soyaux-angouleme-vs-grenoble_2026-11-06",
@@ -2749,9 +3491,23 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 30,
+      "away_score": 24,
+      "home_tries": 3,
+      "away_tries": 3,
+      "result_fetched_at": "2026-12-30T22:41:51.237011+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.296695+00:00",
+    "calibration_metrics": {
+      "home_score_error": -2.2340000000000018,
+      "away_score_error": 4.106000000000002,
+      "margin_error": -6.34,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   },
   {
     "prediction_id": "2026-11-05T20:44:19_provence-vs-oyonnax_2026-11-06",
@@ -2800,8 +3556,22 @@
     "model_inputs": {
       "season": "2026-2027"
     },
-    "actual_result": null,
-    "result_updated_at": null,
-    "calibration_metrics": null
+    "actual_result": {
+      "home_score": 32,
+      "away_score": 23,
+      "home_tries": 4,
+      "away_tries": 1,
+      "result_fetched_at": "2026-12-30T22:41:51.381374+00:00",
+      "result_source": "rugby-data-json"
+    },
+    "result_updated_at": "2026-12-30T22:41:51.438591+00:00",
+    "calibration_metrics": {
+      "home_score_error": -3.5319999999999965,
+      "away_score_error": -0.2579999999999991,
+      "margin_error": -3.273999999999999,
+      "outcome_correct": true,
+      "home_in_ci": true,
+      "away_in_ci": true
+    }
   }
 ]

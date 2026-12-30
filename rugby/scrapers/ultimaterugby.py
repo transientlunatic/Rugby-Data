@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Dict, List, Optional
 from zoneinfo import ZoneInfo
 
-from .common import NameBook, find_player, get_page, new_player, penalty_try, scoring
+from .common import NameBook, find_player, get_page, new_player, penalty_try, scoring, unique_lineup
 
 BASE = 'https://www.ultimaterugby.com'
 UK = ZoneInfo('Europe/London')
@@ -99,7 +99,7 @@ def parse_lineups(page: str, names: NameBook) -> Dict[str, dict]:
             if name and _text(name.group(1)):
                 lineup[str(number)] = new_player(names(_text(name.group(1))), number)
                 number += 1
-    return sides
+    return {side: unique_lineup(lineup) for side, lineup in sides.items()}
 
 
 def parse_commentary(page: str) -> List[dict]:
@@ -137,6 +137,11 @@ def build_detail(entries: List[dict], lineups: Dict[str, dict], names: NameBook)
             for field, player in zip(('on', 'off'), players):
                 if player:
                     player[field].append(at)
+    for key, side in detail.items():
+        if not any(e['kind'] == 'substitution' and e['side'] == key for e in entries):
+            for number, player in side['lineup'].items():
+                if int(number) > 15:    # no replacements recorded: who came on isn't known
+                    player['on_unknown'] = True
     return detail
 
 

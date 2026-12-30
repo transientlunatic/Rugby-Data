@@ -41,7 +41,9 @@ ESPN_LEAGUES: Dict[str, Dict] = {
     'euro-champions': {'slug': 271937, 'calendar_year': False},
     'euro-challenge': {'slug': 272073, 'calendar_year': False},
     'top14': {'slug': 270559, 'calendar_year': False},
-    'super-rugby': {'slug': 242041, 'calendar_year': True},
+    # 'also': ESPN files the 2020-21 COVID replacements (Aotearoa, AU,
+    # Trans-Tasman) as separate leagues
+    'super-rugby': {'slug': 242041, 'calendar_year': True, 'also': (289271, 289272, 289277)},
     'npc': {'slug': 270563, 'calendar_year': True},
     'anglo-welsh-cup': {'slug': 236461, 'calendar_year': False},
 }

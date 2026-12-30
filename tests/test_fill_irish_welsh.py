@@ -23,7 +23,7 @@ def test_lineup_with_replacements():
     side = lineup(FIFTEEN + ".<br />Replacements: A Smith (for Player Axx 45'), B Jones.")
     assert side['1'] == {'name': 'Player Axx', 'on': [0], 'off': [45], 'reds': [], 'yellows': [], 'position': 'LP'}
     assert side['16']['name'] == 'A Smith' and side['16']['on'] == [45]
-    assert side['17']['name'] == 'B Jones' and side['17']['on'] == []
+    assert side['17']['name'] == 'B Jones' and side['17']['on'] == [] and side['17']['on_unknown']
 
 
 def test_incomplete_and_empty_lineups():

@@ -67,7 +67,7 @@ def player(name: str, number: int, on: list) -> dict:
 
 def lineup(text: str) -> dict:
     """A numbered starting fifteen, then any replacements. A replacement has an
-    ``on`` minute only where the page gives one. Empty unless all 15 are there."""
+    ``on`` minute only where the page gives one, and ``on_unknown`` otherwise. Empty unless all 15 are there."""
     text = text.split('|lineup')[0]  # an empty field runs on into the next
     text = plain(re.sub(r'<br\s*/?>', ' ', text)).replace("'''", '')
     text = re.sub(r'\b([A-Z]), (?=[A-Z])', r'\1. ', text)  # "J, Fitzgerald"
@@ -92,6 +92,8 @@ def lineup(text: str) -> dict:
                 if len(out) == 1:
                     out[0]['off'] += came_on
             side[str(number)] = player(name, number, came_on)
+            if not came_on and not label.lower().startswith('unused'):
+                side[str(number)]['on_unknown'] = True  # came on, minute not given
             number += 1
     return side
 

@@ -14,13 +14,17 @@ from pathlib import Path
 from typing import Dict, List, Optional
 from zoneinfo import ZoneInfo
 
-from .common import LINEUP_SIZE, NameBook, find_player, get_page, new_player, penalty_try, scoring
+from .common import LINEUP_SIZE, NameBook, find_player, get_page, new_player, penalty_try, scoring, unique_lineup
 
 BASE = 'https://prod2.lnr.fr'
 PARIS = ZoneInfo('Europe/Paris')
 
-# the site's club names -> ours (current and recently relegated or promoted clubs)
+# the site's club names -> ours
 TEAMS = {
+    'Aviron Bayonnais': 'Bayonne', 'LOU Rugby': 'Lyon', 'Périgueux': 'Perigueux', 'RC Massy Essonne': 'Massy',
+    'RC Toulon': 'Toulon', 'Rouen Normandie Rugby': 'Rouen', 'Section Paloise': 'Pau',
+    'Stade Rochelais': 'La Rochelle', 'US Carcassonnaise': 'Carcassonne',
+    'Union Bordeaux-Bègles': 'Bordeaux-Begles',
     'AS Béziers Hérault': 'Beziers', 'Biarritz Olympique PB': 'Biarritz', 'CA Brive': 'Brive',
     'Colomiers Rugby': 'Colomiers', 'FC Grenoble Rugby': 'Grenoble', 'Oyonnax Rugby': 'Oyonnax',
     'RC Narbonnais': 'Narbonne', 'SU Agen': 'Agen', 'Soyaux-Angoulême XV': 'Soyaux Angouleme',
@@ -95,7 +99,7 @@ def parse_timeline(page: str) -> Dict[str, list]:
     out = {'facts': json.loads(html.unescape(facts.group(1))) if facts else [], 'subs': []}
     for items in re.findall(r'<vertical-timeline\s[^<>]*?:items="([^"]*)"', page):
         items = json.loads(html.unescape(items))
-        if any(i.get('type') == 'Remplacement' for i in items):
+        if any(i.get('in') for i in items):     # typed Remplacement, Tactique, Blessure...
             out['subs'] = items
     return out
 
@@ -117,7 +121,7 @@ def parse_lineups(page: str, names: NameBook) -> Dict[str, dict]:
         lineups.reverse()
     if any(len(l) < 15 for l in lineups):
         return {}
-    return {'home': lineups[0], 'away': lineups[1]}
+    return {'home': unique_lineup(lineups[0]), 'away': unique_lineup(lineups[1])}
 
 
 def _person(entry: Optional[dict], lineup: dict, names: NameBook) -> Optional[str]:
@@ -155,12 +159,17 @@ def build_detail(timeline: Dict[str, list], lineups: Dict[str, dict], names: Nam
                 player['yellows' if kind == 'Jaune' else 'reds'].append(at)
     for e in sorted(timeline['subs'], key=minute):
         side = detail.get(e.get('club'))
-        if side is None or e.get('type') != 'Remplacement':
+        if side is None or not e.get('in'):
             continue
         for field, key in (('on', 'in'), ('off', 'out')):
             player = find_player(side['lineup'], _person(e.get(key), side['lineup'], names))
             if player:
                 player[field].append(minute(e))
+    for club, side in detail.items():
+        if not any(e.get('club') == club and e.get('in') for e in timeline['subs']):
+            for number, player in side['lineup'].items():
+                if int(number) > 15:    # no replacements recorded: who came on isn't known
+                    player['on_unknown'] = True
     return detail
 
 

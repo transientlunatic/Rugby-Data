@@ -111,6 +111,18 @@ def find_player(lineup: Dict[str, dict], name: Optional[str]) -> Optional[dict]:
     return hits[0] if len(hits) == 1 else None
 
 
+def unique_lineup(lineup: Dict[str, dict]) -> Dict[str, dict]:
+    """The lineup without unnamed placeholders ("Prenom_1286 Nom_1286") or a
+    second listing of a name under a later shirt number."""
+    kept: Dict[str, dict] = {}
+    seen = set()
+    for number, player in sorted(lineup.items(), key=lambda item: int(item[0])):
+        if not re.match(r'(?i)prenom[_ ]?\d', player['name']) and player['name'] not in seen:
+            seen.add(player['name'])
+            kept[number] = player
+    return kept
+
+
 def scoring(minute: int, kind: str, player: Optional[str], value: int) -> dict:
     return {'minute': minute, 'type': kind, 'player': player, 'value': value}
 

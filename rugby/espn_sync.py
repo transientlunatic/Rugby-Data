@@ -214,7 +214,7 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
     other = OTHER_SOURCES[prefix](season, json_dir) if prefix in OTHER_SOURCES else None
     name = other.name if other else 'espn'
     cfg = {'slug': None, 'calendar_year': False} if other else (ESPN_LEAGUES.get(prefix) or ESPN_DETAIL_ONLY[prefix])
-    fetch_detail = other.detail if other else (lambda e, m: _detail(cfg['slug'], e, m))
+    fetch_detail = other.detail if other else (lambda e, m: _detail(e.get('league', cfg['slug']), e, m))
     if cfg['calendar_year'] is None and (add_missing or fixtures):
         raise ValueError(f"{prefix} can only be enriched: it has no season calendar")
     slug = cfg['slug']
@@ -237,15 +237,16 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
     if other:
         events = [e for e in other.events() if lo <= e['date'] <= hi]
     for y in [] if other else range(int(lo[:4]), int(hi[:4]) + 1):
-        key = (slug, y, 'all')
-        if events_cache is None or key not in events_cache:
-            got = espn.fetch_events(slug, y, include_unplayed=True)
-            time.sleep(REQUEST_PAUSE)
-            if events_cache is not None:
-                events_cache[key] = got
-        else:
-            got = events_cache[key]
-        events += [e for e in got if lo <= e['date'] <= hi]
+        for league in (slug, *cfg.get('also', ())):
+            key = (league, y, 'all')
+            if events_cache is None or key not in events_cache:
+                got = espn.fetch_events(league, y, include_unplayed=True)
+                time.sleep(REQUEST_PAUSE)
+                if events_cache is not None:
+                    events_cache[key] = got
+            else:
+                got = events_cache[key]
+            events += [{**e, 'league': league} for e in got if lo <= e['date'] <= hi]
     # ESPN marks a few never-played matches completed at 0-0
     events = [e for e in events if not (e['completed'] and e['home_score'] == 0 and e['away_score'] == 0)]
     if not events:
@@ -309,7 +310,7 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
                     for m in matches):
                 stats['already_here_other_date'] += 1      # same teams and score, our date differs
                 continue
-            same = [m for m in matches if _same_fixture(m, e)]
+            same = [m for m in matches if _same_fixture(m, e) and m.get('status') != 'void']
             if same:
                 m = same[0]
                 if e['completed']:
@@ -322,6 +323,7 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
                 continue
             # an unplayed fixture of ours with these teams, moved by more than a day
             moved = [m for m in matches if not _has_result(m) and not _is_placeholder(m)
+                     and m.get('status') != 'void'        # cancelled, not moved
                      and same_team(m['home']['team'], e['home']) and same_team(m['away']['team'], e['away'])
                      and abs((_day(m['date']) - _day(e['date'])).days) <= 60]
             if len(moved) == 1:

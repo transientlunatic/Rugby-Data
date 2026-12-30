@@ -91,6 +91,7 @@ TEAM_NAME_ALIASES: Dict[str, str] = {
     'Golden Cats': 'Cats',
     'Fijian Drua': 'Drua',
     'Sharks (Currie Cup)': 'Sharks',
+    'Stormers XXIII': 'Western Province',
     'Canterbury Crusaders': 'Crusaders',
     'Neath-Swansea Ospreys': 'Ospreys',
     'Free State Cheetahs': 'Cheetahs',

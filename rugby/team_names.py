@@ -72,6 +72,24 @@ TEAM_NAME_ALIASES: Dict[str, str] = {
     'Castres Olympique': 'Castres',
     'Biarritz Olympique': 'Biarritz',
     'Bourgoin-Jallieu': 'Bourgoin',
+    # Super Rugby franchises: the short name, not the region-prefixed one. The
+    # Cats (1998-2006) are deliberately not folded into the Lions.
+    'Auckland Blues': 'Blues',
+    'Blues |': 'Blues',
+    'Waikato Chiefs': 'Chiefs',
+    'Wellington Hurricanes': 'Hurricanes',
+    'Otago Highlanders': 'Highlanders',
+    'ACT Brumbies': 'Brumbies',
+    'Queensland Reds': 'Reds',
+    'NSW Waratahs': 'Waratahs',
+    'New South Wales Waratahs': 'Waratahs',
+    'Western Force': 'Force',
+    'Melbourne Rebels': 'Rebels',
+    'Coastal Sharks': 'Sharks',
+    'Northern Bulls': 'Bulls',
+    'Western Stormers': 'Stormers',
+    'Golden Cats': 'Cats',
+    'Fijian Drua': 'Drua',
     'Canterbury Crusaders': 'Crusaders',
     'Neath-Swansea Ospreys': 'Ospreys',
     'Free State Cheetahs': 'Cheetahs',
@@ -292,7 +310,7 @@ TEAM_NAME_ALIASES: Dict[str, str] = {
     'Houston Sabercats': 'Houston SaberCats',
     'Rugby Football Club Los Angeles': 'RFC Los Angeles',
     'Anthem RC': 'Anthem Rugby Carolina',
-    'Queensland': 'Queensland Reds',
+    'Queensland': 'Reds',
     'Counties': 'Counties Manukau',
 }
 

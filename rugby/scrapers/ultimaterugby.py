@@ -112,7 +112,8 @@ def parse_commentary(page: str) -> List[dict]:
         kind = re.search(r'class="text-muted">(.*?)</div>', part, re.S)
         if side and minute and kind:
             names = [_text(n) for n in re.split(r'<br\s*/?>', who.group(1))] if who else []
-            entries.append({'side': side.group(1), 'kind': _text(kind.group(1)).lower(),
+            entries.append({'side': side.group(1), # older matches number the kinds ("Try 1")
+                            'kind': re.sub(r'\s+\d+$', '', _text(kind.group(1)).lower()),
                             'minute': int(minute.group(1)) + int(minute.group(2) or 0),
                             'names': [n for n in names if n]})
     return entries[::-1]      # the page lists the latest first
@@ -170,3 +171,12 @@ class Source:
         page = get_page(event['url'] + '/lineup')
         lineups = parse_lineups(page, self.names) if page else {}
         return build_detail(parse_commentary(commentary), lineups, self.names)
+
+
+class UnlockedSource(Source):
+    """Super Rugby Unlocked, South Africa's replacement domestic season of
+    2020. Same pages as the Championship, under another slug."""
+
+    def __init__(self, season: str, json_dir: Path):
+        self.url = f'{BASE}/super-rugby-unlocked'     # only ever played once
+        self.names = NameBook(json_dir, 'super-rugby')

@@ -40,7 +40,8 @@ COVID_RESTART_END = COVID_SEASON_END['celtic']   # kept for existing callers
 
 # Competitions ESPN doesn't have, each with its own source of the same shape:
 # ``events()`` for the season and ``detail(event, match)``.
-OTHER_SOURCES = {'pro-d2': lnr.Source, 'championship': ultimaterugby.Source}
+OTHER_SOURCES = {'pro-d2': lnr.Source, 'championship': ultimaterugby.Source,
+                 'super-rugby-unlocked': ultimaterugby.UnlockedSource}
 
 
 def season_window(season: str, calendar_year: bool, prefix: str = 'celtic') -> Tuple[str, str]:

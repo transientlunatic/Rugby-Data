@@ -129,6 +129,8 @@ def _person(entry: Optional[dict], lineup: dict, names: NameBook) -> Optional[st
         return None
     name = names(f"{entry.get('firstName', '')} {entry.get('lastName', '')}")
     player = find_player(lineup, name)
+    if re.match(r'(?i)prenom[_ ]?\d', name):     # a placeholder, not a person
+        return None
     return player['name'] if player else name
 
 

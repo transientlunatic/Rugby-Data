@@ -63,6 +63,9 @@ jobs:
           )
           "
 
+      - name: List per-season data files
+        run: python scripts/build_dashboard_manifest.py
+
       - name: Check for changes
         id: check-changes
         run: |
@@ -109,6 +112,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: master
+
+      - name: List per-season data files
+        run: python3 scripts/build_dashboard_manifest.py
 
       - name: Setup Pages
         uses: actions/configure-pages@v4

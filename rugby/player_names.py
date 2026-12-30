@@ -14,10 +14,11 @@ A short name is joined to a full name only when, at the same team:
 
 Everything else is left alone and returned for a person to look at.
 
-Full names that differ only in accents or capitals ("Gael Fickou", "Gaël Fickou") are handled separately, by
+Full names that differ only in accents, capitals, punctuation or spacing ("Gael Fickou" and "Gaël Fickou",
+"Alun Wyn Jones" and "Alun-Wyn Jones") are handled separately, by
 :func:`propose_spellings` and ``player_spellings.json``.  Two such spellings are taken to be one player only when
-they play in the same part of the team in overlapping or adjacent seasons, for the same team or for a country and
-a club, and never both in one match or for different teams on one day.  Spellings differing only in capitals need
+they play in the same part of the team, either for the same team in overlapping or adjacent seasons or with careers
+no more than two seasons apart, and never both in one match or for different teams on one day.  Spellings differing only in capitals need
 just the last two conditions.  The rename applies only to the teams listed in the row.
 """
 from __future__ import annotations
@@ -31,8 +32,8 @@ from typing import Iterator
 
 TABLE = Path(__file__).with_name("player_names.json")
 SPELLINGS = Path(__file__).with_name("player_spellings.json")
-_INTERNATIONAL = re.compile(r"internationals|six-nations|rugby-championship|tri-nations|rugby-world-cup|home-nations|"
-                            r"five-nations|four-nations|nations")
+# Seasons allowed between two spellings' careers when they share no team.
+MAX_SEASON_GAP = 2
 # An accented spelling is preferred if it has at least this share of a player's appearances.
 MIN_ACCENTED_SHARE = 0.2
 SIDES = ("home", "away")
@@ -150,35 +151,36 @@ def propose(directory: Path) -> tuple[list[dict], list[dict]]:
 
 
 def _spelling_key(name: str) -> str:
-    """The name without accents or capitals; punctuation and spacing still count."""
+    """Letters and digits only: accents, capitals, hyphens, apostrophes, stops and spaces don't count."""
     decomposed = unicodedata.normalize("NFKD", name)
-    return " ".join("".join(c for c in decomposed if not unicodedata.combining(c)).casefold().split())
+    return "".join(c for c in decomposed.casefold()
+                   if c.isalnum() and c != "\u02bb" and not unicodedata.combining(c))
 
 
 def _preferred(spellings: list[str], used: collections.Counter) -> str:
-    """Not in block capitals; accented if that is a usual spelling; otherwise the commonest."""
+    """Not in block capitals; with accents or apostrophes if that is a usual spelling; otherwise the commonest."""
     plain = [n for n in spellings if not any(len(p) > 2 and p.isupper() for p in n.split())] or spellings
+    # "Shota matsuoka" is a slip; a short particle ("del Fava") is not.
+    plain = [n for n in plain if not (n.split()[-1][0].islower()
+                                      or len(n.split()[0]) > 3 and n.split()[0][0].islower())] or plain
     total = sum(used[n] for n in spellings)
-    accented = [n for n in plain if not n.isascii() and used[n] >= MIN_ACCENTED_SHARE * total]
+    accented = [n for n in plain if (not n.isascii() or "'" in n) and used[n] >= MIN_ACCENTED_SHARE * total]
     return max(accented or plain, key=lambda n: (used[n], n))
 
 
 def propose_spellings(directory: Path) -> tuple[list[dict], list[list[str]]]:
-    """Return ``(joins, unresolved)`` for full names that differ only in accents or capitals."""
+    """Return ``(joins, unresolved)`` for full names that differ only in accents, capitals, punctuation or spacing."""
     used: collections.Counter = collections.Counter()
     teams = collections.defaultdict(lambda: collections.defaultdict(set))   # name -> team -> seasons
     days = collections.defaultdict(lambda: collections.defaultdict(set))    # name -> date -> teams
     units = collections.defaultdict(set)
     matches = collections.defaultdict(set)                                  # name -> matches played
-    nations: set[str] = set()
     for path in sorted(Path(directory).glob("*.json")):
         for number, match in enumerate(_matches(json.loads(path.read_text(encoding="utf-8")))):
             date = str(match.get("date") or "")
             if not re.match(r"(18|19|20)\d\d-\d\d", date):
                 continue
             for team, _, block in _sides(match):
-                if _INTERNATIONAL.search(path.name):
-                    nations.add(team)
                 for jersey, player in (block.get("lineup") or {}).items():
                     name = player.get("name")
                     if not name or len(name.split()) < 2 or _kind(name) != "full":
@@ -205,9 +207,10 @@ def propose_spellings(directory: Path) -> tuple[list[dict], list[list[str]]]:
 
         if any(close(t, t) for t in teams[a].keys() & teams[b].keys()):
             return True
-        # Sources for Tests and for clubs often differ, so a country and a club may be matched on position.
-        return bool(units[a] & units[b]) and any((t in nations) != (u in nations) and close(t, u)
-                                                 for t in teams[a] for u in teams[b])
+        # Sources for Tests and for clubs often differ, as do two clubs' after a transfer, so no shared team is
+        # needed where the position agrees and the careers touch.
+        first, last = ({n: f(s for t in teams[n].values() for s in t) for n in (a, b)} for f in (min, max))
+        return max(first.values()) - min(last.values()) <= MAX_SEASON_GAP
 
     groups = collections.defaultdict(list)
     for name in sorted(used):

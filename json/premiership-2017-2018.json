@@ -1689,7 +1689,7 @@
         },
         {
           "type": "try",
-          "player": "Curry",
+          "player": "Ben Curry",
           "value": 5,
           "minute": 35
         },
@@ -3403,8 +3403,8 @@
       "score": 13,
       "scores": [
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 74
         },
@@ -4542,8 +4542,8 @@
           "minute": 12
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 25
         },
@@ -6176,75 +6176,6 @@
         }
       ],
       "lineup": {
-        "15": {
-          "name": "Josh Adams",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Perry Humphreys",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Jackson Willison",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Ben Te'o",
-          "on": [
-            0
-          ],
-          "off": [
-            67
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Bryce Heem",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Tom Heathcote",
-          "on": [
-            0
-          ],
-          "off": [
-            43
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Johnny Arr",
-          "on": [
-            0
-          ],
-          "off": [
-            65
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Ryan Bower",
           "on": [
@@ -6325,6 +6256,75 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Johnny Arr",
+          "on": [
+            0
+          ],
+          "off": [
+            65
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Tom Heathcote",
+          "on": [
+            0
+          ],
+          "off": [
+            43
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Bryce Heem",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Ben Te'o",
+          "on": [
+            0
+          ],
+          "off": [
+            67
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Jackson Willison",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Perry Humphreys",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Josh Adams",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Joseph Taufete'e",
           "on": [
@@ -6347,6 +6347,7 @@
           "name": "Biyi Alo",
           "on": [],
           "off": [
+            1,
             61
           ],
           "reds": [],
@@ -6400,7 +6401,8 @@
       }
     },
     "stadium": "Sixways Stadium",
-    "url": "https://www.skysports.com/rugby-union/worcester-vs-wasps/teams/82923"
+    "url": "https://www.skysports.com/rugby-union/worcester-vs-wasps/teams/82923",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -7451,8 +7453,8 @@
       "score": 7,
       "scores": [
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 66
         },
@@ -8092,7 +8094,7 @@
           "reds": [],
           "yellows": []
         },
-        "4": {
+        "5": {
           "name": "Edward Slater",
           "on": [
             0
@@ -8101,7 +8103,7 @@
           "reds": [],
           "yellows": []
         },
-        "5": {
+        "4": {
           "name": "Jeremy Thrush",
           "on": [
             0
@@ -8112,7 +8114,7 @@
           "reds": [],
           "yellows": []
         },
-        "6": {
+        "7": {
           "name": "Lewis Ludlow",
           "on": [
             0
@@ -8123,7 +8125,7 @@
           "reds": [],
           "yellows": []
         },
-        "7": {
+        "6": {
           "name": "Jacob Rowan",
           "on": [
             0
@@ -8172,6 +8174,7 @@
           "name": "Tom Savage",
           "on": [],
           "off": [
+            66,
             75
           ],
           "reds": [],
@@ -8222,13 +8225,13 @@
       "scores": [
         {
           "type": "try",
-          "player": "Youngs",
+          "player": "Ben Youngs",
           "value": 5,
           "minute": 9
         },
         {
           "type": "try",
-          "player": "Youngs",
+          "player": "Ben Youngs",
           "value": 5,
           "minute": 15
         },
@@ -8482,7 +8485,11 @@
       }
     },
     "stadium": "Welford Road",
-    "url": "https://www.skysports.com/rugby-union/leicester-tigers-vs-gloucester/teams/82927"
+    "url": "https://www.skysports.com/rugby-union/leicester-tigers-vs-gloucester/teams/82927",
+    "positions_inferred": [
+      "away"
+    ],
+    "lineup_source": "skysports"
   },
   {
     "away": {
@@ -10549,73 +10556,6 @@
       ],
       "team": "Leicester Tigers",
       "lineup": {
-        "15": {
-          "name": "Telusa Veainu",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Nick Malouf",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Matt Smith",
-          "on": [
-            0
-          ],
-          "off": [
-            65
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "M Toomua",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Johnny May",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "George Ford",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Ben Youngs",
-          "on": [
-            0
-          ],
-          "off": [
-            75
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Ellis Genge",
           "on": [
@@ -10696,6 +10636,73 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Ben Youngs",
+          "on": [
+            0
+          ],
+          "off": [
+            75
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "George Ford",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Johnny May",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "M Toomua",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Matt Smith",
+          "on": [
+            0
+          ],
+          "off": [
+            65
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Nick Malouf",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Telusa Veainu",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Harry Thacker",
           "on": [
@@ -10759,6 +10766,7 @@
           "name": "Mathew Tait",
           "on": [],
           "off": [
+            65,
             74
           ],
           "reds": [],
@@ -11041,7 +11049,8 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/harlequins-vs-leicester-tigers/teams/82932"
+    "url": "https://www.skysports.com/rugby-union/harlequins-vs-leicester-tigers/teams/82932",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -11068,72 +11077,6 @@
       ],
       "team": "Sale Sharks",
       "lineup": {
-        "15": {
-          "name": "Mike Haley",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Denny Solomona",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Sam James",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Mark Jennings",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Bryon McGuigan",
-          "on": [
-            63,
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Alan MacGinty",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Francois de Klerk",
-          "on": [
-            0
-          ],
-          "off": [
-            57
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Ross Harrison",
           "on": [
@@ -11196,6 +11139,15 @@
           "reds": [],
           "yellows": []
         },
+        "7": {
+          "name": "Tom Curry",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "8": {
           "name": "Josh Strauss",
           "on": [
@@ -11207,19 +11159,74 @@
           "reds": [],
           "yellows": []
         },
-        "20": {
-          "name": "Tom Curry",
-          "on": [],
+        "9": {
+          "name": "William Cliff",
+          "on": [
+            0
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
-        "7": {
-          "name": "Ben Curry",
+        "10": {
+          "name": "Francois de Klerk",
           "on": [
-            57,
             0
           ],
+          "off": [
+            57
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Josh Charnley",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Mark Jennings",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Sam James",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Denny Solomona",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Mike Haley",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "16": {
+          "name": "Cameron Neild",
+          "on": [],
           "off": [],
           "reds": [],
           "yellows": []
@@ -11249,6 +11256,15 @@
           "reds": [],
           "yellows": []
         },
+        "20": {
+          "name": "Ben Curry",
+          "on": [
+            57
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "21": {
           "name": "TJ Ioane",
           "on": [
@@ -11259,8 +11275,17 @@
           "yellows": []
         },
         "22": {
-          "name": "William Cliff",
+          "name": "Luke James",
           "on": [],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "23": {
+          "name": "Bryon McGuigan",
+          "on": [
+            63
+          ],
           "off": [],
           "reds": [],
           "yellows": []
@@ -11346,35 +11371,8 @@
         }
       ],
       "lineup": {
-        "15": {
-          "name": "Alex Goode",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Sean Maitland",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Duncan Taylor",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Ben Spencer",
+        "1": {
+          "name": "Mako Vunipola",
           "on": [
             0
           ],
@@ -11385,9 +11383,28 @@
           "yellows": []
         },
         "2": {
-          "name": "Schalk Brits",
+          "name": "Jamie George",
           "on": [
-            51,
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "3": {
+          "name": "Juan Figallo",
+          "on": [
+            0
+          ],
+          "off": [
+            51
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "4": {
+          "name": "Nick Isiekwe",
+          "on": [
             0
           ],
           "off": [],
@@ -11412,7 +11429,7 @@
           "reds": [],
           "yellows": []
         },
-        "8": {
+        "7": {
           "name": "Jackson Wray",
           "on": [
             0
@@ -11421,79 +11438,148 @@
           "reds": [],
           "yellows": []
         },
-        "17": {
-          "name": "Mako Vunipola",
-          "on": [],
+        "8": {
+          "name": "Billy Vunipola",
+          "on": [
+            0
+          ],
+          "off": [
+            38
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "9": {
+          "name": "Ben Spencer",
+          "on": [
+            0
+          ],
           "off": [
             61
           ],
           "reds": [],
           "yellows": []
         },
-        "18": {
-          "name": "Juan Figallo",
-          "on": [],
+        "10": {
+          "name": "Owen Farrell",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Liam Williams",
+          "on": [
+            0
+          ],
           "off": [
+            65
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Duncan Taylor",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Marcelo Bosch",
+          "on": [
+            0
+          ],
+          "off": [
+            57
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Sean Maitland",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Alex Goode",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "16": {
+          "name": "Schalk Brits",
+          "on": [
             51
           ],
-          "reds": [],
-          "yellows": []
-        },
-        "22": {
-          "name": "Owen Farrell",
-          "on": [],
           "off": [],
           "reds": [],
           "yellows": []
         },
-        "10": {
-          "name": "Alex Lozowski",
-          "on": [
-            61,
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "1": {
+        "17": {
           "name": "Hayden Thompson-Stringer",
           "on": [
-            61,
-            0
+            61
           ],
           "off": [],
           "reds": [],
           "yellows": []
         },
-        "3": {
+        "18": {
           "name": "Vincent Koch",
           "on": [
-            57,
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "7": {
-          "name": "Calum Clark",
-          "on": [
-            38,
-            0
+            57
           ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "19": {
-          "name": "Nick Isiekwe",
+          "name": "Dominic Day",
           "on": [],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "20": {
+          "name": "Calum Clark",
+          "on": [
+            38
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "21": {
+          "name": "Henry Taylor",
+          "on": [
+            65
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "22": {
+          "name": "Alex Lozowski",
+          "on": [
+            61
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "23": {
           "name": "Nathan Earle",
           "on": [
             44
@@ -11505,7 +11591,8 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/saracens-vs-sale-sharks/teams/82933"
+    "url": "https://www.skysports.com/rugby-union/saracens-vs-sale-sharks/teams/82933",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -12607,7 +12694,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Gilsenan",
+          "player": "Conor Gilsnan",
           "value": 5,
           "minute": 67
         },
@@ -12786,7 +12873,7 @@
           "yellows": []
         },
         "16": {
-          "name": "Saia Faingaa",
+          "name": "Saia Fainga'a",
           "on": [
             62
           ],
@@ -12862,7 +12949,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Socino",
+          "player": "Juan Pablo Socino",
           "value": 5,
           "minute": 19
         },
@@ -13984,73 +14071,6 @@
         }
       ],
       "lineup": {
-        "15": {
-          "name": "Mike Haley",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Denny Solomona",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Sam James",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Mark Jennings",
-          "on": [
-            0
-          ],
-          "off": [
-            41
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Bryon McGuigan",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Alan MacGinty",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Francois de Klerk",
-          "on": [
-            0
-          ],
-          "off": [
-            58
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Ross Harrison",
           "on": [
@@ -14131,6 +14151,73 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Francois de Klerk",
+          "on": [
+            0
+          ],
+          "off": [
+            58
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Alan MacGinty",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Bryon McGuigan",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Mark Jennings",
+          "on": [
+            0
+          ],
+          "off": [
+            41
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Sam James",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Denny Solomona",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Mike Haley",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Marc Jones",
           "on": [],
@@ -14169,6 +14256,7 @@
           "name": "Tom Curry",
           "on": [],
           "off": [
+            45,
             53
           ],
           "reds": [],
@@ -14204,15 +14292,16 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/sale-sharks-vs-gloucester/teams/82938"
+    "url": "https://www.skysports.com/rugby-union/sale-sharks-vs-gloucester/teams/82938",
+    "lineup_source": "espn"
   },
   {
     "away": {
       "score": 13,
       "scores": [
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 57
         },
@@ -16104,73 +16193,6 @@
         }
       ],
       "lineup": {
-        "15": {
-          "name": "Aaron Morris",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Marland Yarde",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Joe Marchant",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Jamie Roberts",
-          "on": [
-            0
-          ],
-          "off": [
-            66
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Tim Visser",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Marcus Smith",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Danny Care",
-          "on": [
-            0
-          ],
-          "off": [
-            71
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Joe Marler",
           "on": [
@@ -16208,7 +16230,7 @@
           "yellows": []
         },
         "5": {
-          "name": "Tim Horan",
+          "name": "Charlie Matthews",
           "on": [
             0
           ],
@@ -16247,6 +16269,73 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Danny Care",
+          "on": [
+            0
+          ],
+          "off": [
+            71
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Marcus Smith",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Tim Visser",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Jamie Roberts",
+          "on": [
+            0
+          ],
+          "off": [
+            66
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Joe Marchant",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Marland Yarde",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Aaron Morris",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Elia Elia",
           "on": [
@@ -16273,14 +16362,14 @@
           "yellows": []
         },
         "19": {
-          "name": "Charlie Matthews",
+          "name": "Dino Lamb",
           "on": [],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "20": {
-          "name": "Ben Glynn",
+          "name": "Archie White",
           "on": [],
           "off": [],
           "reds": [],
@@ -16298,7 +16387,8 @@
         "22": {
           "name": "Tim Swiel",
           "on": [
-            71
+            71,
+            79
           ],
           "off": [],
           "reds": [],
@@ -16308,6 +16398,7 @@
           "name": "Alofa Alofa",
           "on": [],
           "off": [
+            66,
             71
           ],
           "reds": [],
@@ -16316,7 +16407,8 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/harlequins-vs-sale-sharks/teams/85132"
+    "url": "https://www.skysports.com/rugby-union/harlequins-vs-sale-sharks/teams/85132",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -16857,7 +16949,7 @@
         },
         {
           "type": "try",
-          "player": "Socino",
+          "player": "Juan Pablo Socino",
           "value": 5,
           "minute": 38
         },
@@ -17139,9 +17231,9 @@
           "minute": 34
         },
         {
-          "type": "try",
-          "player": "Penalty",
-          "value": 5,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7,
           "minute": 63
         },
         {
@@ -18476,7 +18568,7 @@
         },
         {
           "type": "try",
-          "player": "Willis",
+          "player": "Jack Willis",
           "value": 5,
           "minute": 69
         },
@@ -21710,7 +21802,7 @@
         },
         {
           "type": "try",
-          "player": "Youngs",
+          "player": "Ben Youngs",
           "value": 5,
           "minute": 18
         },
@@ -23844,7 +23936,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Chisholm",
+          "player": "James Chisholm",
           "value": 5,
           "minute": 10
         },
@@ -24101,13 +24193,13 @@
         },
         {
           "type": "try",
-          "player": "Hill",
+          "player": "Jonny Hill",
           "value": 5,
           "minute": 44
         },
         {
           "type": "try",
-          "player": "Hill",
+          "player": "Jonny Hill",
           "value": 5,
           "minute": 68
         },
@@ -24649,9 +24741,9 @@
           "minute": 77
         },
         {
-          "type": "try",
-          "player": "Penalty",
-          "value": 5,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7,
           "minute": 24
         },
         {
@@ -25437,7 +25529,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Symons",
+          "player": "Andy Symonds",
           "value": 5,
           "minute": 17
         },
@@ -25714,7 +25806,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Wilson",
+          "player": "Mark Wilson",
           "value": 5,
           "minute": 40
         },
@@ -28809,9 +28901,9 @@
           "minute": 60
         },
         {
-          "type": "try",
-          "player": "Penalty",
-          "value": 5,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7,
           "minute": 34
         },
         {
@@ -30673,7 +30765,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Youngs",
+          "player": "Tom Youngs",
           "value": 5,
           "minute": 14
         },
@@ -31722,77 +31814,8 @@
       ],
       "team": "London Irish",
       "lineup": {
-        "15": {
-          "name": "Greig Tonks",
-          "on": [
-            0
-          ],
-          "off": [
-            54
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Joe Cokanasiga",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Tom Fowlie",
-          "on": [
-            0
-          ],
-          "off": [
-            59
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Luke McLean",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Alex Lewington",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "James Marshall",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Ben Meehan",
-          "on": [
-            0
-          ],
-          "off": [
-            50
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
-          "name": "Ben Franks",
+          "name": "Gordon Reid",
           "on": [
             0
           ],
@@ -31801,7 +31824,7 @@
           "yellows": []
         },
         "2": {
-          "name": "Saia Faingaa",
+          "name": "Saia Fainga'a",
           "on": [
             0
           ],
@@ -31867,6 +31890,75 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Ben Meehan",
+          "on": [
+            0
+          ],
+          "off": [
+            50
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "James Marshall",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Alex Lewington",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Luke McLean",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Tom Fowlie",
+          "on": [
+            0
+          ],
+          "off": [
+            59
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Joe Cokanasiga",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Greig Tonks",
+          "on": [
+            0
+          ],
+          "off": [
+            54
+          ],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Tom Woolstencroft",
           "on": [
@@ -31921,6 +32013,7 @@
           "name": "Tommy Bell",
           "on": [],
           "off": [
+            59,
             67
           ],
           "reds": [],
@@ -32196,7 +32289,8 @@
       }
     },
     "stadium": "Sixways Stadium",
-    "url": "https://www.skysports.com/rugby-union/worcester-vs-london-irish/teams/85453"
+    "url": "https://www.skysports.com/rugby-union/worcester-vs-london-irish/teams/85453",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -32669,7 +32763,7 @@
         },
         {
           "type": "try",
-          "player": "Simmonds",
+          "player": "Sam Simmonds",
           "value": 5,
           "minute": 60
         },
@@ -34289,9 +34383,9 @@
           "minute": 26
         },
         {
-          "type": "try",
-          "player": "Penalty",
-          "value": 5,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7,
           "minute": 11
         },
         {
@@ -34556,9 +34650,9 @@
           "minute": 29
         },
         {
-          "type": "try",
-          "player": "Penalty",
-          "value": 5,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7,
           "minute": 58
         },
         {
@@ -35078,7 +35172,7 @@
         },
         {
           "type": "try",
-          "player": "Wilson",
+          "player": "Jack Wilson",
           "value": 5,
           "minute": 40
         },
@@ -36219,7 +36313,7 @@
           "yellows": []
         },
         "2": {
-          "name": "Saia Faingaa",
+          "name": "Saia Fainga'a",
           "on": [
             0
           ],
@@ -36737,73 +36831,6 @@
         }
       ],
       "lineup": {
-        "15": {
-          "name": "Alex Goode",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Sean Maitland",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Marcelo Bosch",
-          "on": [
-            0
-          ],
-          "off": [
-            46
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Brad Barritt",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Nathan Earle",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Owen Farrell",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Ben Spencer",
-          "on": [
-            0
-          ],
-          "off": [
-            46
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Richard Barrington",
           "on": [
@@ -36886,6 +36913,73 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Ben Spencer",
+          "on": [
+            0
+          ],
+          "off": [
+            46
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Owen Farrell",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Nathan Earle",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Brad Barritt",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Marcelo Bosch",
+          "on": [
+            0
+          ],
+          "off": [
+            46
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Sean Maitland",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Alex Goode",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Christoper Tolofua",
           "on": [
@@ -36953,6 +37047,7 @@
           "name": "Duncan Taylor",
           "on": [],
           "off": [
+            46,
             71
           ],
           "reds": [],
@@ -36961,7 +37056,8 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/saracens-vs-worcester/teams/82983"
+    "url": "https://www.skysports.com/rugby-union/saracens-vs-worcester/teams/82983",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -37006,73 +37102,6 @@
       ],
       "team": "Northampton Saints",
       "lineup": {
-        "15": {
-          "name": "Harry Mallinder",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Ahsee Tuala",
-          "on": [
-            0
-          ],
-          "off": [
-            24
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Rob Horne",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Luther Burrell",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Ben Foden",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Piers Francis",
-          "on": [
-            0
-          ],
-          "off": [
-            38
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Nic Groom",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Campese Ma'afu",
           "on": [
@@ -37151,6 +37180,73 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Nic Groom",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Piers Francis",
+          "on": [
+            0
+          ],
+          "off": [
+            38
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Ben Foden",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Luther Burrell",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Rob Horne",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Ahsee Tuala",
+          "on": [
+            0
+          ],
+          "off": [
+            24
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Harry Mallinder",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Mike Haywood",
           "on": [
@@ -37177,7 +37273,7 @@
           "yellows": []
         },
         "19": {
-          "name": "Michael Paterson",
+          "name": "David Ribbans",
           "on": [],
           "off": [],
           "reds": [],
@@ -37193,10 +37289,8 @@
           "yellows": []
         },
         "21": {
-          "name": "Jacobus Reinach",
-          "on": [
-            65
-          ],
+          "name": "Cobus Reinach",
+          "on": [],
           "off": [],
           "reds": [],
           "yellows": []
@@ -37214,8 +37308,18 @@
           "name": "George North",
           "on": [],
           "off": [
+            24,
             65
           ],
+          "reds": [],
+          "yellows": []
+        },
+        "24": {
+          "name": "Jacobus Reinach",
+          "on": [
+            65
+          ],
+          "off": [],
           "reds": [],
           "yellows": []
         }
@@ -37540,7 +37644,8 @@
       }
     },
     "stadium": "Twickenham, London",
-    "url": "https://www.skysports.com/rugby-union/harlequins-vs-northampton/teams/82981"
+    "url": "https://www.skysports.com/rugby-union/harlequins-vs-northampton/teams/82981",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -38744,7 +38849,7 @@
           "yellows": []
         },
         "2": {
-          "name": "Saia Faingaa",
+          "name": "Saia Fainga'a",
           "on": [
             0
           ],
@@ -39160,9 +39265,9 @@
           "minute": 53
         },
         {
-          "type": "try",
-          "player": "Penalty",
-          "value": 5,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7,
           "minute": 15
         },
         {
@@ -39417,9 +39522,9 @@
           "minute": 56
         },
         {
-          "type": "try",
-          "player": "Penalty",
-          "value": 5,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7,
           "minute": 80
         },
         {
@@ -39676,7 +39781,7 @@
         },
         {
           "type": "try",
-          "player": "Chisholm",
+          "player": "Ross Chisholm",
           "value": 5,
           "minute": 35
         },
@@ -40211,7 +40316,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Simmonds",
+          "player": "Sam Simmonds",
           "value": 5,
           "minute": 45
         },
@@ -42320,75 +42425,6 @@
       ],
       "team": "Leicester Tigers",
       "lineup": {
-        "15": {
-          "name": "Telusa Veainu",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Nick Malouf",
-          "on": [
-            0
-          ],
-          "off": [
-            29
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Manu Tuilagi",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "M Toomua",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Adam Thompstone",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Joe Ford",
-          "on": [
-            0
-          ],
-          "off": [
-            60
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Sam Harrison",
-          "on": [
-            0
-          ],
-          "off": [
-            67
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Greg Bateman",
           "on": [
@@ -42471,6 +42507,75 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Sam Harrison",
+          "on": [
+            0
+          ],
+          "off": [
+            67
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Joe Ford",
+          "on": [
+            0
+          ],
+          "off": [
+            60
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Adam Thompstone",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "M Toomua",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Manu Tuilagi",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Nick Malouf",
+          "on": [
+            0
+          ],
+          "off": [
+            29
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Telusa Veainu",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Tatafu Polota-Nau",
           "on": [
@@ -42538,6 +42643,7 @@
           "name": "Mathew Tait",
           "on": [],
           "off": [
+            29,
             56
           ],
           "reds": [],
@@ -42820,7 +42926,8 @@
       }
     },
     "stadium": "Kingsholm, Gloucester",
-    "url": "https://www.skysports.com/rugby-union/gloucester-vs-leicester-tigers/teams/82998"
+    "url": "https://www.skysports.com/rugby-union/gloucester-vs-leicester-tigers/teams/82998",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -43076,9 +43183,9 @@
           "minute": 75
         },
         {
-          "type": "try",
-          "player": "Penalty",
-          "value": 5,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7,
           "minute": 31
         },
         {
@@ -43356,73 +43463,6 @@
       ],
       "team": "Sale Sharks",
       "lineup": {
-        "15": {
-          "name": "Mike Haley",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Paolo Odogwu",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Will Addison",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Luke James",
-          "on": [
-            0
-          ],
-          "off": [
-            61
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Josh Charnley",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Sam James",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Francois de Klerk",
-          "on": [
-            0
-          ],
-          "off": [
-            77
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Ross Harrison",
           "on": [
@@ -43493,10 +43533,86 @@
           "yellows": []
         },
         "8": {
+          "name": "Josh Strauss",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "9": {
+          "name": "Francois de Klerk",
+          "on": [
+            0
+          ],
+          "off": [
+            77
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Sam James",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Josh Charnley",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Luke James",
+          "on": [
+            0
+          ],
+          "off": [
+            61
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Will Addison",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Paolo Odogwu",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Mike Haley",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "16": {
           "name": "Marc Jones",
           "on": [
             61,
-            0
+            71
           ],
           "off": [],
           "reds": [],
@@ -43526,17 +43642,17 @@
           "yellows": []
         },
         "20": {
-          "name": "TJ Ioane",
-          "on": [],
+          "name": "Cameron Neild",
+          "on": [
+            63
+          ],
           "off": [],
           "reds": [],
           "yellows": []
         },
         "21": {
-          "name": "Cameron Neild",
-          "on": [
-            63
-          ],
+          "name": "TJ Ioane",
+          "on": [],
           "off": [],
           "reds": [],
           "yellows": []
@@ -43734,7 +43850,7 @@
           "yellows": []
         },
         "16": {
-          "name": "Saia Faingaa",
+          "name": "Saia Fainga'a",
           "on": [
             61
           ],
@@ -43804,7 +43920,8 @@
       }
     },
     "stadium": "Madejski Stadium",
-    "url": "https://www.skysports.com/rugby-union/london-irish-vs-sale-sharks/teams/83000"
+    "url": "https://www.skysports.com/rugby-union/london-irish-vs-sale-sharks/teams/83000",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -47207,73 +47324,6 @@
         }
       ],
       "lineup": {
-        "15": {
-          "name": "Willie le Roux",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Marcus Watson",
-          "on": [
-            0
-          ],
-          "off": [
-            54
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Gabiriele Lovobalavu",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Jimmy Gopperth",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Joshua Bassett",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Danny Cipriani",
-          "on": [
-            0
-          ],
-          "off": [
-            49
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Dan Robson",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Simon McIntyre",
           "on": [
@@ -47354,6 +47404,73 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Dan Robson",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Danny Cipriani",
+          "on": [
+            0
+          ],
+          "off": [
+            49
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Joshua Bassett",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Jimmy Gopperth",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Gabiriele Lovobalavu",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Marcus Watson",
+          "on": [
+            0
+          ],
+          "off": [
+            54
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Willie le Roux",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Ashley Johnson",
           "on": [
@@ -47394,6 +47511,7 @@
           "name": "Alex Rieder",
           "on": [],
           "off": [
+            51,
             57
           ],
           "reds": [],
@@ -47427,7 +47545,8 @@
       }
     },
     "stadium": "Ricoh Arena",
-    "url": "https://www.skysports.com/rugby-union/wasps-vs-exeter/teams/86228"
+    "url": "https://www.skysports.com/rugby-union/wasps-vs-exeter/teams/86228",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -47739,9 +47858,9 @@
           "minute": 80
         },
         {
-          "type": "try",
-          "player": "Penalty",
-          "value": 5,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7,
           "minute": 17
         },
         {
@@ -51459,7 +51578,7 @@
         },
         {
           "type": "try",
-          "player": "Brussow",
+          "player": "Heinrich Brussouw",
           "value": 5,
           "minute": 70
         },
@@ -51974,14 +52093,14 @@
       "scores": [
         {
           "type": "try",
-          "player": "Dollman",
+          "player": "Dolman",
           "value": 5,
           "minute": 36
         },
         {
-          "type": "try",
-          "player": "Penalty",
-          "value": 5,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7,
           "minute": 72
         },
         {
@@ -53545,73 +53664,6 @@
         }
       ],
       "lineup": {
-        "15": {
-          "name": "Chris Pennell",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Bryce Heem",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Jackson Wilkinson",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Ryan Mills",
-          "on": [
-            0
-          ],
-          "off": [
-            22
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Josh Adams",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Jamie Shillcock",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Johnny Arr",
-          "on": [
-            0
-          ],
-          "off": [
-            55
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Ethan Waller",
           "on": [
@@ -53694,6 +53746,73 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Johnny Arr",
+          "on": [
+            0
+          ],
+          "off": [
+            55
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Jamie Shillcock",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Josh Adams",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Ryan Mills",
+          "on": [
+            0
+          ],
+          "off": [
+            22
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Jackson Willison",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Bryce Heem",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Chris Pennell",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Kurt Haupt",
           "on": [
@@ -53743,6 +53862,7 @@
           "name": "Luke Baldwin",
           "on": [],
           "off": [
+            55,
             61
           ],
           "reds": [],
@@ -53769,7 +53889,8 @@
       }
     },
     "stadium": "Sixways Stadium",
-    "url": "https://www.skysports.com/rugby-union/worcester-vs-leicester-tigers/teams/86244"
+    "url": "https://www.skysports.com/rugby-union/worcester-vs-leicester-tigers/teams/86244",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -53777,13 +53898,13 @@
       "scores": [
         {
           "type": "try",
-          "player": "Hill",
+          "player": "Jonny Hill",
           "value": 5,
           "minute": 23
         },
         {
           "type": "try",
-          "player": "Simmonds",
+          "player": "Sam Simmonds",
           "value": 5,
           "minute": 49
         },
@@ -55128,7 +55249,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Curry",
+          "player": "Ben Curry",
           "value": 5,
           "minute": 2
         },
@@ -59889,7 +60010,7 @@
         },
         {
           "type": "try",
-          "player": "Simmonds",
+          "player": "Sam Simmonds",
           "value": 5,
           "minute": 22
         },
@@ -60191,7 +60312,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Curry",
+          "player": "Ben Curry",
           "value": 5,
           "minute": 32
         },
@@ -64160,7 +64281,7 @@
           "yellows": []
         },
         "18": {
-          "name": "Halani 'Aulika",
+          "name": "Halani Aulika",
           "on": [
             50
           ],
@@ -67469,75 +67590,6 @@
       ],
       "team": "Exeter Chiefs",
       "lineup": {
-        "15": {
-          "name": "Dolman",
-          "on": [
-            0
-          ],
-          "off": [
-            71
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Santiago Cordero",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Jack Nowell",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Samuel Hill",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Olly Woodburn",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Joe Simmonds",
-          "on": [
-            0
-          ],
-          "off": [
-            56
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "White",
-          "on": [
-            0
-          ],
-          "off": [
-            55
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Ben Moon",
           "on": [
@@ -67601,11 +67653,13 @@
           "yellows": []
         },
         "7": {
-          "name": "Don Armand",
+          "name": "David Dennis",
           "on": [
             0
           ],
-          "off": [],
+          "off": [
+            59
+          ],
           "reds": [],
           "yellows": []
         },
@@ -67618,11 +67672,71 @@
           "reds": [],
           "yellows": []
         },
-        "20": {
-          "name": "David Dennis",
-          "on": [],
+        "9": {
+          "name": "White",
+          "on": [
+            0
+          ],
           "off": [
-            59
+            55
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Joe Simmonds",
+          "on": [
+            0
+          ],
+          "off": [
+            56
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Olly Woodburn",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Samuel Hill",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Jack Nowell",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Santiago Cordero",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Dolman",
+          "on": [
+            0
+          ],
+          "off": [
+            71
           ],
           "reds": [],
           "yellows": []
@@ -67663,6 +67777,15 @@
           "reds": [],
           "yellows": []
         },
+        "20": {
+          "name": "Matt Kvesic",
+          "on": [
+            59
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "21": {
           "name": "Stuart Townsend",
           "on": [
@@ -67682,9 +67805,9 @@
           "yellows": []
         },
         "23": {
-          "name": "Matt Kvesic",
+          "name": "Tom Hendrickson",
           "on": [
-            59
+            71
           ],
           "off": [],
           "reds": [],
@@ -67955,7 +68078,8 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/harlequins-vs-exeter/teams/83046"
+    "url": "https://www.skysports.com/rugby-union/harlequins-vs-exeter/teams/83046",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -69105,7 +69229,7 @@
         },
         {
           "type": "try",
-          "player": "Ford",
+          "player": "George Ford",
           "value": 5,
           "minute": 43
         },
@@ -69578,7 +69702,7 @@
           "yellows": []
         },
         "18": {
-          "name": "Halani 'Aulika",
+          "name": "Halani Aulika",
           "on": [
             49
           ],
@@ -69904,9 +70028,9 @@
           "minute": 80
         },
         {
-          "type": "try",
-          "player": "Penalty",
-          "value": 5,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7,
           "minute": 71
         },
         {
@@ -71306,7 +71430,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Vunipola",
+          "player": "Billy Vunipola",
           "value": 5,
           "minute": 15
         },

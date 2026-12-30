@@ -222,7 +222,7 @@ def fix_dates(dry_run, no_espn):
 @click.option('--check', is_flag=True, help='Report what would change and exit 1 if anything would; write no match files.')
 def join_players(add, check):
     """Give players recorded by initial or surname ("S Simmonds") their full name, and one spelling to names
-    differing only in accents or capitals.
+    differing only in accents, capitals, punctuation or spacing.
 
     Applies the reviewed tables rugby/player_names.json and rugby/player_spellings.json. Safe to re-run.
     """
@@ -251,11 +251,21 @@ def join_players(add, check):
             if old:
                 old['teams'] = sorted(set(old['teams']) | set(j['teams']))
             else:
+                # Rows that led to a spelling now being replaced must lead to its replacement.
+                for r in spellings:
+                    if r['full'] == j['name'] and set(r['teams']) & set(j['teams']):
+                        r['full'], r['teams'] = j['full'], sorted(set(r['teams']) | set(j['teams']))
+                for r in rows:
+                    if r['full'] == j['name'] and r['team'] in j['teams']:
+                        r['full'] = j['full']
                 spellings.append(j)
         for names in unresolved:
             click.echo(f"  unresolved spellings: {', '.join(names)}")
         if not check:
             lines = ',\n'.join(' ' + json.dumps(r, ensure_ascii=False) for r in spellings)
+            spellings = [r for r in spellings if r['name'] != r['full']]
+            table = ',\n'.join(' ' + json.dumps(r, ensure_ascii=False) for r in rows)
+            player_names.TABLE.write_text(f'[\n{table}\n]\n', encoding='utf-8')
             player_names.SPELLINGS.write_text(f'[\n{lines}\n]\n', encoding='utf-8')
     for name, n in player_names.apply_spellings(directory, spellings, check=check).items():
         report[name] = report.get(name, 0) + n

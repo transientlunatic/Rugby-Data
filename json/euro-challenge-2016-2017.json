@@ -1105,7 +1105,7 @@
       "scores": [],
       "team": "Newcastle Falcons",
       "lineup": {
-        "15": {
+        "10": {
           "name": "Brett Connon",
           "on": [
             0
@@ -1114,7 +1114,7 @@
           "reds": [],
           "yellows": []
         },
-        "14": {
+        "11": {
           "name": "Marcus Watson",
           "on": [
             0
@@ -1141,7 +1141,7 @@
           "reds": [],
           "yellows": []
         },
-        "11": {
+        "14": {
           "name": "Belisario Agulla",
           "on": [
             0
@@ -1152,7 +1152,7 @@
           "reds": [],
           "yellows": []
         },
-        "10": {
+        "15": {
           "name": "Joel Hodgson",
           "on": [
             0
@@ -1227,7 +1227,7 @@
           "reds": [],
           "yellows": []
         },
-        "6": {
+        "8": {
           "name": "Glen Young",
           "on": [
             0
@@ -1247,7 +1247,7 @@
           "reds": [],
           "yellows": []
         },
-        "8": {
+        "6": {
           "name": "Harrison Orr",
           "on": [
             0
@@ -1521,7 +1521,7 @@
           "yellows": []
         },
         "5": {
-          "name": "Alun-Wyn Jones",
+          "name": "Alun Wyn Jones",
           "on": [
             0
           ],
@@ -1635,7 +1635,11 @@
       }
     },
     "stadium": "Liberty Stadium, Swansea",
-    "url": "https://www.skysports.com/rugby-union/ospreys-vs-newcastle-falcons/teams/80013"
+    "url": "https://www.skysports.com/rugby-union/ospreys-vs-newcastle-falcons/teams/80013",
+    "positions_inferred": [
+      "away"
+    ],
+    "lineup_source": "skysports"
   },
   {
     "away": {
@@ -3850,8 +3854,8 @@
           "minute": 43
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 71
         },
@@ -5774,73 +5778,6 @@
         }
       ],
       "lineup": {
-        "15": {
-          "name": "Djibril Camara",
-          "on": [
-            0
-          ],
-          "off": [
-            61
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Julien Arias",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Theo Millet",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Jules Plisson",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Ratu Ratini",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Morn\u00e9 Steyn",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Clement Daguin",
-          "on": [
-            0
-          ],
-          "off": [
-            51
-          ],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Zurabi Zhvania",
           "on": [
@@ -5923,6 +5860,73 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Clement Daguin",
+          "on": [
+            0
+          ],
+          "off": [
+            51
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Morn\u00e9 Steyn",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Alipate Ratini",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Jules Plisson",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Theo Millet",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Julien Arias",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Djibril Camara",
+          "on": [
+            0
+          ],
+          "off": [
+            61
+          ],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Craig Burden",
           "on": [
@@ -5981,6 +5985,7 @@
           "name": "Meyer Bosman",
           "on": [],
           "off": [
+            61,
             68
           ],
           "reds": [],
@@ -5998,7 +6003,8 @@
       }
     },
     "stadium": "Stade Jean Bouin",
-    "url": "https://www.skysports.com/rugby-union/stade-francais-vs-timisoara-saracens/teams/80023"
+    "url": "https://www.skysports.com/rugby-union/stade-francais-vs-timisoara-saracens/teams/80023",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -6520,8 +6526,8 @@
           "minute": 43
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 76
         },
@@ -6667,7 +6673,7 @@
           "yellows": []
         },
         "6": {
-          "name": "Jean-Jo Marmouyet",
+          "name": "Jean Jo Marmouyet",
           "on": [
             0
           ],
@@ -7283,7 +7289,7 @@
           "yellows": []
         },
         "20": {
-          "name": "Giovanni Habel Kuffner",
+          "name": "Giovanni Habel-Kuffner",
           "on": [
             52
           ],
@@ -8941,8 +8947,8 @@
       "score": 24,
       "scores": [
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 28
         },
@@ -9203,14 +9209,14 @@
           "minute": 3
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 39
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 60
         },
@@ -10312,7 +10318,7 @@
         },
         {
           "type": "conversion",
-          "player": "Mele",
+          "player": "David M\u00e9l\u00e9",
           "value": 2,
           "minute": 73
         }
@@ -10557,7 +10563,7 @@
         },
         {
           "type": "try",
-          "player": "Wilson",
+          "player": "Mark Wilson",
           "value": 5,
           "minute": 40
         },
@@ -11400,7 +11406,7 @@
         },
         {
           "type": "try",
-          "player": "Jones",
+          "player": "Alun Wyn Jones",
           "value": 5,
           "minute": 27
         },
@@ -11595,7 +11601,7 @@
           "yellows": []
         },
         "5": {
-          "name": "Alun-Wyn Jones",
+          "name": "Alun Wyn Jones",
           "on": [
             0
           ],
@@ -13912,7 +13918,7 @@
           "yellows": []
         },
         "11": {
-          "name": "Tangimana Fonovai",
+          "name": "Fonovai Tangimana",
           "on": [
             0
           ],
@@ -14879,7 +14885,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Rapava Ruskin",
+          "player": "Val Rapava-Ruskin",
           "value": 5,
           "minute": 40
         },
@@ -14890,14 +14896,14 @@
           "minute": 43
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 48
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 59
         },
@@ -17064,8 +17070,8 @@
           "minute": 19
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 28
         },
@@ -17095,73 +17101,6 @@
         }
       ],
       "lineup": {
-        "15": {
-          "name": "Hugo Bonneval",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "J\u00e9r\u00e9my Sinzelle",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Geoffrey Doumayrou",
-          "on": [
-            0
-          ],
-          "off": [
-            58
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Jonathan Danty",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Josaia Raisuge",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Jules Plisson",
-          "on": [
-            0
-          ],
-          "off": [
-            64
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Clement Daguin",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Emmanuel Felsina",
           "on": [
@@ -17242,6 +17181,73 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "Clement Daguin",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Jules Plisson",
+          "on": [
+            0
+          ],
+          "off": [
+            64
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Josaia Raisuge",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Jonathan Danty",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Geoffrey Doumayrou",
+          "on": [
+            0
+          ],
+          "off": [
+            58
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "J\u00e9r\u00e9my Sinzelle",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Hugo Bonneval",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Craig Burden",
           "on": [
@@ -17282,6 +17288,8 @@
           "name": "Sylvain Nicolas",
           "on": [],
           "off": [
+            35,
+            38,
             59
           ],
           "reds": [],
@@ -17315,7 +17323,8 @@
       }
     },
     "stadium": "Stade Jean Bouin",
-    "url": "https://www.skysports.com/rugby-union/stade-francais-vs-edinburgh/teams/80043"
+    "url": "https://www.skysports.com/rugby-union/stade-francais-vs-edinburgh/teams/80043",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -17917,73 +17926,6 @@
       ],
       "team": "Bristol Bears",
       "lineup": {
-        "15": {
-          "name": "Jason Woodward",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Tom Varndell",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "13": {
-          "name": "Thretton Palamo",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "William Hurrell",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Jack Wallace",
-          "on": [
-            0
-          ],
-          "off": [
-            75
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Billy Searle",
-          "on": [
-            0
-          ],
-          "off": [
-            51
-          ],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "William Cliff",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Ryan Bevington",
           "on": [
@@ -18001,6 +17943,7 @@
             0
           ],
           "off": [
+            47,
             59
           ],
           "reds": [],
@@ -18064,6 +18007,73 @@
           "reds": [],
           "yellows": []
         },
+        "9": {
+          "name": "William Cliff",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Billy Searle",
+          "on": [
+            0
+          ],
+          "off": [
+            51
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Jack Wallace",
+          "on": [
+            0
+          ],
+          "off": [
+            75
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "William Hurrell",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Thretton Palamo",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Tom Varndell",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Jason Woodward",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
         "16": {
           "name": "Max Crumpton",
           "on": [
@@ -18104,7 +18114,8 @@
           "name": "Olly Robinson",
           "on": [],
           "off": [
-            48
+            48,
+            59
           ],
           "reds": [],
           "yellows": []
@@ -18395,7 +18406,8 @@
       }
     },
     "stadium": "",
-    "url": "https://www.skysports.com/rugby-union/pau-vs-bristol-bears/teams/80046"
+    "url": "https://www.skysports.com/rugby-union/pau-vs-bristol-bears/teams/80046",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -19079,7 +19091,7 @@
           "yellows": []
         },
         "16": {
-          "name": "Jose Ramon Ayarza",
+          "name": "Jos\u00e9 Ram\u00f3n Ayarza",
           "on": [],
           "off": [],
           "reds": [],
@@ -19151,8 +19163,8 @@
           "minute": 26
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 37
         },
@@ -19446,7 +19458,7 @@
           "yellows": []
         },
         "11": {
-          "name": "Tangimana Fonovai",
+          "name": "Fonovai Tangimana",
           "on": [
             0
           ],
@@ -20860,8 +20872,8 @@
           "minute": 60
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 71
         },
@@ -22151,7 +22163,7 @@
           "yellows": []
         },
         "16": {
-          "name": "Jose Ramon Ayarza",
+          "name": "Jos\u00e9 Ram\u00f3n Ayarza",
           "on": [
             70
           ],
@@ -22229,19 +22241,19 @@
       "scores": [
         {
           "type": "try",
-          "player": "Harris",
+          "player": "Christopher Harris",
           "value": 5,
           "minute": 8
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 48
         },
         {
           "type": "try",
-          "player": "Wilson",
+          "player": "Scott Wilson",
           "value": 5,
           "minute": 69
         },
@@ -22496,13 +22508,13 @@
       "scores": [
         {
           "type": "try",
-          "player": "Mele",
+          "player": "David M\u00e9l\u00e9",
           "value": 5,
           "minute": 32
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 61
         },
@@ -22781,60 +22793,6 @@
       ],
       "team": "Enisei-STM",
       "lineup": {
-        "15": {
-          "name": "Ramil Gaisin",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "14": {
-          "name": "Igor Kuashov",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "12": {
-          "name": "Dmitrii Gerasimov",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "11": {
-          "name": "Denis Simplikevich",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "10": {
-          "name": "Yury Kushnarev",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
-        "9": {
-          "name": "Alexey Shcherban",
-          "on": [
-            0
-          ],
-          "off": [],
-          "reds": [],
-          "yellows": []
-        },
         "1": {
           "name": "Andrei Polivalov",
           "on": [
@@ -22907,7 +22865,72 @@
           "yellows": []
         },
         "8": {
-          "name": "Anton Rudoi",
+          "name": "Anton Rudoy",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "9": {
+          "name": "Alexey Shcherban",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "10": {
+          "name": "Yury Kushnarev",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "11": {
+          "name": "Denis Simplikevich",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "12": {
+          "name": "Jurijs Baranovs",
+          "on": [
+            0
+          ],
+          "off": [
+            68
+          ],
+          "reds": [],
+          "yellows": []
+        },
+        "13": {
+          "name": "Dmitrii Gerasimov",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "14": {
+          "name": "Igor Kuashov",
+          "on": [
+            0
+          ],
+          "off": [],
+          "reds": [],
+          "yellows": []
+        },
+        "15": {
+          "name": "Ramil Gaisin",
           "on": [
             0
           ],
@@ -22943,8 +22966,10 @@
           "yellows": []
         },
         "19": {
-          "name": "Sergey Chernyshev",
-          "on": [],
+          "name": "Evgeny Elgin",
+          "on": [
+            58
+          ],
           "off": [],
           "reds": [],
           "yellows": []
@@ -23274,7 +23299,8 @@
       }
     },
     "stadium": "Rodney Parade, Newport",
-    "url": "https://www.skysports.com/rugby-union/dragons-vs-enisei-stm/teams/80779"
+    "url": "https://www.skysports.com/rugby-union/dragons-vs-enisei-stm/teams/80779",
+    "lineup_source": "espn"
   },
   {
     "away": {
@@ -25479,7 +25505,7 @@
         },
         {
           "type": "try",
-          "player": "Rapava Ruskin",
+          "player": "Val Rapava-Ruskin",
           "value": 5,
           "minute": 54
         },
@@ -26405,7 +26431,7 @@
           "yellows": []
         },
         "5": {
-          "name": "Alun-Wyn Jones",
+          "name": "Alun Wyn Jones",
           "on": [
             0
           ],
@@ -27866,7 +27892,7 @@
       "scores": [
         {
           "type": "try",
-          "player": "Rapava Ruskin",
+          "player": "Val Rapava-Ruskin",
           "value": 5,
           "minute": 6
         },
@@ -27901,8 +27927,8 @@
           "minute": 45
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 68
         },
@@ -28455,7 +28481,7 @@
         },
         {
           "type": "try",
-          "player": "Mercer",
+          "player": "Zach Mercer",
           "value": 5,
           "minute": 71
         },
@@ -29563,7 +29589,7 @@
         },
         {
           "type": "try",
-          "player": "Nalaga",
+          "player": "Napolini Vonowale-Nalaga",
           "value": 5,
           "minute": 21
         },
@@ -29592,8 +29618,8 @@
           "minute": 60
         },
         {
-          "type": "try",
-          "player": "Penalty",
+          "type": "Penalty Try",
+          "player": null,
           "value": 5,
           "minute": 66
         },
@@ -30146,7 +30172,7 @@
         },
         {
           "type": "try",
-          "player": "Harris",
+          "player": "Christopher Harris",
           "value": 5,
           "minute": 32
         },
@@ -30559,7 +30585,7 @@
           "yellows": []
         },
         "7": {
-          "name": "Jean-Jo Marmouyet",
+          "name": "Jean Jo Marmouyet",
           "on": [
             0
           ],
@@ -30579,7 +30605,7 @@
           "yellows": []
         },
         "16": {
-          "name": "Jose Ramon Ayarza",
+          "name": "Jos\u00e9 Ram\u00f3n Ayarza",
           "on": [
             48
           ],
@@ -30691,7 +30717,7 @@
         },
         {
           "type": "try",
-          "player": "Symons",
+          "player": "Andy Symonds",
           "value": 5,
           "minute": 44
         },

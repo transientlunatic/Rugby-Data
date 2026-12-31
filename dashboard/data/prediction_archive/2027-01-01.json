@@ -661,5 +661,209 @@
     "actual_result": null,
     "result_updated_at": null,
     "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-31T20:10:40_blackheath-vs-ampthill_2027-01-01",
+    "prediction_metadata": {
+      "timestamp": "2026-12-31T20:10:40.517157+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "championship_2027-01-01_Blackheath-vs-Ampthill",
+      "competition": "championship",
+      "season": "2026-2027",
+      "date": "2027-01-01T15:00:00+00:00",
+      "home_team": "Blackheath",
+      "away_team": "Ampthill",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Blackheath",
+        "mean": 27.492175,
+        "std": 13.317429886031876,
+        "median": 26.0,
+        "ci_lower": 7.0,
+        "ci_upper": 52.0
+      },
+      "away": {
+        "team": "Ampthill",
+        "mean": 27.63855,
+        "std": 13.450938773836569,
+        "median": 26.0,
+        "ci_lower": 7.0,
+        "ci_upper": 52.0
+      },
+      "home_win_prob": 0.48105,
+      "away_win_prob": 0.4845,
+      "draw_prob": 0.03445,
+      "predicted_margin": -0.146375,
+      "margin_std": 18.955753727018482,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-31T20:10:40_nottingham-vs-ealing-trailfinders_2027-01-01",
+    "prediction_metadata": {
+      "timestamp": "2026-12-31T20:10:40.998832+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "championship_2027-01-01_Nottingham-vs-Ealing Trailfinders",
+      "competition": "championship",
+      "season": "2026-2027",
+      "date": "2027-01-01T15:00:00+00:00",
+      "home_team": "Nottingham",
+      "away_team": "Ealing Trailfinders",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Nottingham",
+        "mean": 16.60785,
+        "std": 10.31173207455954,
+        "median": 14.0,
+        "ci_lower": 0.0,
+        "ci_upper": 35.0
+      },
+      "away": {
+        "team": "Ealing Trailfinders",
+        "mean": 35.92785,
+        "std": 15.187196725449368,
+        "median": 35.0,
+        "ci_lower": 13.0,
+        "ci_upper": 62.049999999995634
+      },
+      "home_win_prob": 0.133625,
+      "away_win_prob": 0.8466,
+      "draw_prob": 0.019775,
+      "predicted_margin": -19.32,
+      "margin_std": 18.43607875878165,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-31T20:10:41_bedford-blues-vs-richmond_2027-01-01",
+    "prediction_metadata": {
+      "timestamp": "2026-12-31T20:10:41.483550+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "championship_2027-01-01_Bedford Blues-vs-Richmond",
+      "competition": "championship",
+      "season": "2026-2027",
+      "date": "2027-01-01T15:00:00+00:00",
+      "home_team": "Bedford Blues",
+      "away_team": "Richmond",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Bedford Blues",
+        "mean": 34.0184,
+        "std": 14.897788810424185,
+        "median": 33.0,
+        "ci_lower": 12.0,
+        "ci_upper": 60.0
+      },
+      "away": {
+        "team": "Richmond",
+        "mean": 20.02215,
+        "std": 11.36615191599602,
+        "median": 19.0,
+        "ci_lower": 3.0,
+        "ci_upper": 40.0
+      },
+      "home_win_prob": 0.758525,
+      "away_win_prob": 0.214025,
+      "draw_prob": 0.02745,
+      "predicted_margin": 13.99625,
+      "margin_std": 18.782471507698343,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
+  },
+  {
+    "prediction_id": "2026-12-31T20:10:43_gloucester-rugby-vs-bristol-bears_2027-01-01",
+    "prediction_metadata": {
+      "timestamp": "2026-12-31T20:10:43.156992+00:00",
+      "model_checkpoint": "weekly-model",
+      "model_version": "standard",
+      "prediction_type": "teams_only",
+      "software_version": "rugby-ranking==0.1.0"
+    },
+    "match_metadata": {
+      "match_id": "premiership_2027-01-01_Gloucester Rugby-vs-Bristol Bears",
+      "competition": "premiership",
+      "season": "2026-2027",
+      "date": "2027-01-01T19:45:00+00:00",
+      "home_team": "Gloucester Rugby",
+      "away_team": "Bristol Bears",
+      "stadium": null,
+      "round": null
+    },
+    "prediction": {
+      "home": {
+        "team": "Gloucester Rugby",
+        "mean": 31.99165,
+        "std": 14.242030412743121,
+        "median": 31.0,
+        "ci_lower": 10.0,
+        "ci_upper": 57.0
+      },
+      "away": {
+        "team": "Bristol Bears",
+        "mean": 22.90735,
+        "std": 11.972160038084187,
+        "median": 22.0,
+        "ci_lower": 5.0,
+        "ci_upper": 45.0
+      },
+      "home_win_prob": 0.674275,
+      "away_win_prob": 0.29905,
+      "draw_prob": 0.026675,
+      "predicted_margin": 9.0843,
+      "margin_std": 18.563024901938803,
+      "home_season_used": null,
+      "away_season_used": null
+    },
+    "model_inputs": {
+      "season": "2026-2027"
+    },
+    "actual_result": null,
+    "result_updated_at": null,
+    "calibration_metrics": null
   }
 ]

@@ -45,7 +45,7 @@ def tries(side):
                if str(e.get('type', '')).lower() == 'try')
 
 
-def load(path):
+def load(path, exclude=EXCLUDE):
     d = json.load(open(path))
     if isinstance(d, dict):
         rows = [(d['date'][k], d['home'][k], d['away'][k], None) for k in d['home']]
@@ -56,7 +56,7 @@ def load(path):
         if h['score'] is None or a['score'] is None:
             continue
         name = lambda s: CANON.get(s['team'], s['team'])
-        if name(h) in EXCLUDE or name(a) in EXCLUDE:
+        if name(h) in exclude or name(a) in exclude:
             continue
         out.append(dict(date=str(date), rt=rt, h=name(h), a=name(a), hs=h['score'], as_=a['score'],
                         ht=tries(h), at=tries(a), ev=bool(h.get('scores') or a.get('scores'))))

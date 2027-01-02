@@ -60,7 +60,14 @@ def dedupe_matches(matches: List[dict]) -> Tuple[List[dict], int]:
     return keep, removed
 
 
+# Scoreless draws were ordinary in the early game, so an old 0-0 is a result.
+# Placeholder rows come from the modern feeds.
+PLACEHOLDERS_FROM = "1990-01-01"
+
+
 def is_void_placeholder(match: dict) -> bool:
+    if str(match.get("date") or "9999") < PLACEHOLDERS_FROM:
+        return False
     h, a = match.get("home") or {}, match.get("away") or {}
     return (
         h.get("score") == 0 and a.get("score") == 0

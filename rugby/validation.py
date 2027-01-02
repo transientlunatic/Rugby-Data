@@ -124,6 +124,46 @@ def baseline_text(path: Path, ref: str) -> Optional[str]:
     return _git(["show", f"{ref}:{rel.as_posix()}"], path.parent)
 
 
+def _detail(match: dict) -> Dict[str, bool]:
+    home, away = match.get("home") or {}, match.get("away") or {}
+    return {"result": _score(home) is not None and _score(away) is not None,
+            "line-up": bool(home.get("lineup") or away.get("lineup")),
+            "scoring events": bool(home.get("scores") or away.get("scores"))}
+
+
+def lost_data(old: List[dict], new: List[dict]) -> List[Tuple[str, str]]:
+    """(match, message) for anything in ``old`` that ``new`` no longer has."""
+    by_key: Dict[str, List[dict]] = {}
+    by_teams: Dict[tuple, List[dict]] = {}
+    for m in new:
+        by_key.setdefault(match_key(m), []).append(m)
+        by_teams.setdefault(tuple(sorted(match_key(m).split("|")[1:])), []).append(m)
+    found = []
+    for m in old:
+        parts = match_key(m).split("|")
+        if "TBC" in parts or "TBD" in parts or "" in parts[1:]:
+            continue
+        same = by_key.get(match_key(m))
+        if not same:    # re-dated, or the other way round
+            same = [n for n in by_teams.get(tuple(sorted(parts[1:])), [])
+                    if _days_apart(m, n) <= (1 if _detail(m)["result"] else 60)]
+        if not same:
+            found.append((_label(m), "the match has gone"))
+            continue
+        for what, had in _detail(m).items():
+            if had and not any(_detail(n)[what] or n.get("status") == "void" for n in same):
+                found.append((_label(m), f"its {what} has gone"))
+    return found
+
+
+def _days_apart(a: dict, b: dict) -> float:
+    try:
+        x, y = (datetime.strptime(str(m.get("date"))[:10], "%Y-%m-%d") for m in (a, b))
+    except ValueError:
+        return float("inf")
+    return abs((x - y).days)
+
+
 def validate_directory(
     directory: Path, against: Optional[str] = "HEAD", every_match: bool = False,
     now: Optional[datetime] = None,
@@ -137,12 +177,17 @@ def validate_directory(
     issues: List[Issue] = []
     for path in sorted(Path(directory).glob("*.json")):
         matches = load_matches(path.read_text())
+        before = None
+        if not every_match and against is not None:
+            before = baseline_text(path, against)
+            for label, message in lost_data(load_matches(before) if before else [], matches):
+                issues.append(Issue(path.name, ERROR, "lost_data", message, label))
         if not matches:
             continue
         if every_match or against is None:
             selected = list(matches)
         else:
-            old = baseline_text(path, against)
+            old = before
             # Compare whole-match content, not a key: several historical rows
             # share a key (e.g. blank team names on one date).
             known = {_canon(m) for m in load_matches(old)} if old else set()

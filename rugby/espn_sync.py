@@ -325,6 +325,7 @@ def sync_season(prefix: str, season: str, json_dir: Path, dry_run: bool = False,
             # an unplayed fixture of ours with these teams, moved by more than a day
             moved = [m for m in matches if not _has_result(m) and not _is_placeholder(m)
                      and m.get('status') != 'void'        # cancelled, not moved
+                     and not any(o is not e and _same_fixture(m, o) for o in events)  # the other meeting
                      and same_team(m['home']['team'], e['home']) and same_team(m['away']['team'], e['away'])
                      and abs((_day(m['date']) - _day(e['date'])).days) <= 60]
             if len(moved) == 1:

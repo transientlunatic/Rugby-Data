@@ -55,8 +55,13 @@ Wikipedia (internationals and competitions without an API feed):
 - **Japan Rugby League One**
 - **Currie Cup**
 - **National Provincial Championship (NPC)**
-- **Major League Rugby** (United States / Canada)
 - **Rugby Europe Championship** (tier-2 European nations)
+
+**Major League Rugby** (United States / Canada) takes fixtures and results from
+ESPN (league 289262), and line-ups and timelines where ESPN has them, which is
+rarely. Scorers come from Wikipedia's season page. ESPN names old matches after
+whoever holds a franchise now; `mlr_name` in `rugby/scrapers/espn.py` puts back
+the name used at the time.
 
 Club competitions include the same detailed data structure with match results, player lineups, scoring events, and match officials when available. Wikipedia-sourced competitions include results and, where the source page has them, lineups and scoring events.
 
@@ -206,7 +211,7 @@ rugby data update -t urc -t premiership -t euro-champions
 
 ### Known Issues
 
-- **Major League Rugby / Rugby Europe Championship**: newly added, not yet verified against the live Wikipedia pages (see PR for details) - recommend a `--dry-run` before relying on them in the weekly schedule.
+- **Rugby Europe Championship**: newly added, not yet verified against the live Wikipedia pages (see PR for details) - recommend a `--dry-run` before relying on it in the weekly schedule.
 
 ### Future Enhancements
 

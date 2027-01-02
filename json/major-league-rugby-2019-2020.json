@@ -4,16 +4,114 @@
     "home": {
       "team": "New Orleans Gold",
       "score": 36,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 2,
+          "type": "Try",
+          "player": "Scott Gale",
+          "value": 5
+        },
+        {
+          "minute": 3,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "Tim Maupin",
+          "value": 5
+        },
+        {
+          "minute": 35,
+          "type": "Try",
+          "player": "Eric Howard",
+          "value": 5
+        },
+        {
+          "minute": 36,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 37,
+          "type": "Try",
+          "player": "Con Foley",
+          "value": 5
+        },
+        {
+          "minute": 68,
+          "type": "Try",
+          "player": "JP Eloff",
+          "value": 5
+        },
+        {
+          "minute": 69,
+          "type": "Conversion",
+          "player": "Scott Gale",
+          "value": 2
+        },
+        {
+          "minute": 73,
+          "type": "Try",
+          "player": "Tristan Blewett",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Toronto Arrows",
       "score": 31,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 23,
+          "type": "Try",
+          "player": "John Moonlight",
+          "value": 5
+        },
+        {
+          "minute": 24,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 45,
+          "type": "Try",
+          "player": "Dan Moor",
+          "value": 5
+        },
+        {
+          "minute": 46,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 58,
+          "type": "Try",
+          "player": "Dan Moor",
+          "value": 5
+        },
+        {
+          "minute": 71,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 76,
+          "type": "Try",
+          "player": "Avery Oitomen",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
-    "stadium": "Archbishop Shaw High School|Gold Stadium",
+    "stadium": "Gold Stadium",
     "attendance": 1500,
     "referee": "USA Rugby",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -23,7 +121,44 @@
     "home": {
       "team": "Austin Gilgronis",
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 12,
+          "type": "Try",
+          "player": "Chris Schade",
+          "value": 5
+        },
+        {
+          "minute": 13,
+          "type": "Conversion",
+          "player": "Micka\u00ebl Romera",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Penalty",
+          "player": "Micka\u00ebl Romera",
+          "value": 3
+        },
+        {
+          "minute": 59,
+          "type": "Try",
+          "player": "Josh Larsen",
+          "value": 5
+        },
+        {
+          "minute": 60,
+          "type": "Conversion",
+          "player": "Timoth\u00e9e Guillimin",
+          "value": 2
+        },
+        {
+          "minute": 73,
+          "type": "Penalty",
+          "player": "Timoth\u00e9e Guillimin",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
@@ -85,13 +220,93 @@
     "home": {
       "team": "San Diego Legion",
       "score": 23,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 37,
+          "type": "Try",
+          "player": "Nick Boyer",
+          "value": 5
+        },
+        {
+          "minute": 38,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 44,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        },
+        {
+          "minute": 50,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        },
+        {
+          "minute": 61,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        },
+        {
+          "minute": 71,
+          "type": "Try",
+          "player": "Joe Pietersen",
+          "value": 5
+        },
+        {
+          "minute": 72,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Rugby New York",
       "score": 25,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 9,
+          "type": "Try",
+          "player": "Chris Mattina",
+          "value": 5
+        },
+        {
+          "minute": 10,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 23,
+          "type": "Try",
+          "player": "Connor Wallace-Sims",
+          "value": 5
+        },
+        {
+          "minute": 35,
+          "type": "Penalty",
+          "player": "Cathal Marsh",
+          "value": 3
+        },
+        {
+          "minute": 63,
+          "type": "Penalty",
+          "player": "Cathal Marsh",
+          "value": 3
+        },
+        {
+          "minute": 75,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Torero Stadium",
@@ -104,13 +319,81 @@
     "home": {
       "team": "Seattle Seawolves",
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 25,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 28,
+          "type": "Try",
+          "player": "Tim Metcher",
+          "value": 5
+        },
+        {
+          "minute": 29,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 61,
+          "type": "Try",
+          "player": "Brock Staller",
+          "value": 5
+        },
+        {
+          "minute": 62,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 74,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Colorado Raptors",
       "score": 18,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 24,
+          "type": "Penalty",
+          "player": "Will Magie",
+          "value": 3
+        },
+        {
+          "minute": 40,
+          "type": "Penalty",
+          "player": "Will Magie",
+          "value": 3
+        },
+        {
+          "minute": 42,
+          "type": "Try",
+          "player": "Dylan Taikato-Simpson",
+          "value": 5
+        },
+        {
+          "minute": 43,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 44,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Starfire Sports",
@@ -124,12 +407,62 @@
       "team": "Austin Gilgronis",
       "score": 9,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Penalty",
+          "player": "Timoth\u00e9e Guillimin",
+          "value": 3
+        },
+        {
+          "minute": 11,
+          "type": "Penalty",
+          "player": "Timoth\u00e9e Guillimin",
+          "value": 3
+        },
+        {
+          "minute": 40,
+          "type": "Penalty",
+          "player": "Timoth\u00e9e Guillimin",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Utah Warriors",
       "score": 17,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Try",
+          "player": "Awara Elkington",
+          "value": 5
+        },
+        {
+          "minute": 5,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 24,
+          "type": "Try",
+          "player": "Lance Williams",
+          "value": 5
+        },
+        {
+          "minute": 25,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 73,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Dell Diamond",
@@ -142,16 +475,132 @@
     "home": {
       "team": "New Orleans Gold",
       "score": 40,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Penalty",
+          "player": "JP Eloff",
+          "value": 3
+        },
+        {
+          "minute": 9,
+          "type": "Try",
+          "player": "Taylor Howden",
+          "value": 5
+        },
+        {
+          "minute": 10,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 22,
+          "type": "Try",
+          "player": "Zach Stryffeler",
+          "value": 5
+        },
+        {
+          "minute": 28,
+          "type": "Penalty",
+          "player": "JP Eloff",
+          "value": 3
+        },
+        {
+          "minute": 40,
+          "type": "Penalty",
+          "player": "JP Eloff",
+          "value": 3
+        },
+        {
+          "minute": 43,
+          "type": "Try",
+          "player": "Taylor Howden",
+          "value": 5
+        },
+        {
+          "minute": 44,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 65,
+          "type": "Try",
+          "player": "Scott Gale",
+          "value": 5
+        },
+        {
+          "minute": 68,
+          "type": "Try",
+          "player": "Tristan Blewett",
+          "value": 5
+        },
+        {
+          "minute": 69,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Colorado Raptors",
       "score": 31,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 15,
+          "type": "Try",
+          "player": "Will Munro",
+          "value": 5
+        },
+        {
+          "minute": 16,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 33,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        },
+        {
+          "minute": 54,
+          "type": "Try",
+          "player": "Luke White",
+          "value": 5
+        },
+        {
+          "minute": 55,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 58,
+          "type": "Try",
+          "player": "Will Munro",
+          "value": 5
+        },
+        {
+          "minute": 73,
+          "type": "Try",
+          "player": "Brendan Daly",
+          "value": 5
+        },
+        {
+          "minute": 74,
+          "type": "Conversion",
+          "player": "Dylan Takaito-Simpson",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
-    "stadium": "Archbishop Shaw High School|Gold Stadium",
+    "stadium": "Gold Stadium",
     "attendance": 1200,
     "referee": "Rugby Australia",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -162,13 +611,63 @@
       "team": "San Diego Legion",
       "score": 17,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 27,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 37,
+          "type": "Try",
+          "player": "Mike Te'o",
+          "value": 5
+        },
+        {
+          "minute": 38,
+          "type": "Conversion",
+          "player": "Nick Boyer",
+          "value": 2
+        },
+        {
+          "minute": 50,
+          "type": "Penalty",
+          "player": "Nick Boyer",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Seattle Seawolves",
       "score": 13,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 35,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 66,
+          "type": "Try",
+          "player": "Willy Rasileka",
+          "value": 5
+        },
+        {
+          "minute": 67,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 70,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        }
+      ]
     },
     "stadium": "Torero Stadium",
     "attendance": 1100,
@@ -181,12 +680,86 @@
       "team": "Austin Gilgronis",
       "score": 19,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 21,
+          "type": "Penalty",
+          "player": "Timoth\u00e9e Guillimin",
+          "value": 3
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Marcelo Torrealba",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Timoth\u00e9e Guillimin",
+          "value": 2
+        },
+        {
+          "minute": 47,
+          "type": "Penalty",
+          "player": "Timoth\u00e9e Guillimin",
+          "value": 3
+        },
+        {
+          "minute": 58,
+          "type": "Penalty",
+          "player": "Timoth\u00e9e Guillimin",
+          "value": 3
+        },
+        {
+          "minute": 65,
+          "type": "Penalty",
+          "player": "Micka\u00ebl Romera",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Toronto Arrows",
       "score": 23,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 17,
+          "type": "Try",
+          "player": "Avery Oitomen",
+          "value": 5
+        },
+        {
+          "minute": 43,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 52,
+          "type": "Try",
+          "player": "Kolby Francis",
+          "value": 5
+        },
+        {
+          "minute": 53,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 55,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 74,
+          "type": "Try",
+          "player": "Dan Moor",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Dell Diamond",
@@ -198,13 +771,69 @@
     "home": {
       "team": "San Diego Legion",
       "score": 17,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 29,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        },
+        {
+          "minute": 74,
+          "type": "Try",
+          "player": "Keni Nasoqeqe",
+          "value": 5
+        },
+        {
+          "minute": 75,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Nate Augspurger",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Houston SaberCats",
       "score": 13,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 10,
+          "type": "Try",
+          "player": "Josua Vici",
+          "value": 5
+        },
+        {
+          "minute": 11,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 27,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 31,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Torero Stadium",
@@ -216,16 +845,138 @@
     "home": {
       "team": "New Orleans Gold",
       "score": 41,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 11,
+          "type": "Penalty",
+          "player": "JP Eloff",
+          "value": 3
+        },
+        {
+          "minute": 33,
+          "type": "Try",
+          "player": "Ignacio Dotti",
+          "value": 5
+        },
+        {
+          "minute": 34,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 42,
+          "type": "Penalty",
+          "player": "JP Eloff",
+          "value": 3
+        },
+        {
+          "minute": 48,
+          "type": "Try",
+          "player": "Taylor Howden",
+          "value": 5
+        },
+        {
+          "minute": 49,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 69,
+          "type": "Try",
+          "player": "Tristan Blewett",
+          "value": 5
+        },
+        {
+          "minute": 70,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 71,
+          "type": "Try",
+          "player": "Joeli Tikoisuva",
+          "value": 5
+        },
+        {
+          "minute": 72,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Seattle Seawolves",
       "score": 31,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "Mat Turner",
+          "value": 5
+        },
+        {
+          "minute": 27,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 59,
+          "type": "Try",
+          "player": "Api Naikatni",
+          "value": 5
+        },
+        {
+          "minute": 60,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 64,
+          "type": "Try",
+          "player": "Kellen Gordon",
+          "value": 5
+        },
+        {
+          "minute": 65,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Riekert Hattingh",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        }
+      ]
     },
-    "stadium": "Archbishop Shaw High School|Gold Stadium",
+    "stadium": "Gold Stadium",
     "attendance": 1600,
     "referee": "USA Rugby",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -235,16 +986,102 @@
     "home": {
       "team": "New Orleans Gold",
       "score": 24,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 16,
+          "type": "Try",
+          "player": "Eric Howard",
+          "value": 5
+        },
+        {
+          "minute": 17,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 22,
+          "type": "Try",
+          "player": "Tony Lamborn",
+          "value": 5
+        },
+        {
+          "minute": 31,
+          "type": "Try",
+          "player": "Joeli Tikoisuva",
+          "value": 5
+        },
+        {
+          "minute": 53,
+          "type": "Try",
+          "player": "Tony Lamborn",
+          "value": 5
+        },
+        {
+          "minute": 54,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Rugby New York",
       "score": 27,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Penalty",
+          "player": "Cathal Marsh",
+          "value": 3
+        },
+        {
+          "minute": 25,
+          "type": "Try",
+          "player": "Connor Wallace-Sims",
+          "value": 5
+        },
+        {
+          "minute": 26,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 36,
+          "type": "Try",
+          "player": "Cathal Marsh",
+          "value": 5
+        },
+        {
+          "minute": 37,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 63,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 64,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 72,
+          "type": "Penalty",
+          "player": "Cathal Marsh",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
-    "stadium": "Archbishop Shaw High School|Gold Stadium",
+    "stadium": "Gold Stadium",
     "attendance": 1328,
     "referee": "USA Rugby",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -254,7 +1091,44 @@
     "home": {
       "team": "San Diego Legion",
       "score": 21,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 18,
+          "type": "Try",
+          "player": "JP du Plessis",
+          "value": 5
+        },
+        {
+          "minute": 19,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 22,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        },
+        {
+          "minute": 33,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        },
+        {
+          "minute": 38,
+          "type": "Try",
+          "player": "Devin Short",
+          "value": 5
+        },
+        {
+          "minute": 73,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
@@ -297,7 +1171,62 @@
     "away": {
       "team": "Toronto Arrows",
       "score": 30,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Try",
+          "player": "Marcello Wainwright",
+          "value": 5
+        },
+        {
+          "minute": 8,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 25,
+          "type": "Try",
+          "player": "Kolby Francis",
+          "value": 5
+        },
+        {
+          "minute": 26,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 32,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 44,
+          "type": "Try",
+          "player": "Andrew Ferguson",
+          "value": 5
+        },
+        {
+          "minute": 45,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 49,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 52,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Starfire Sports",
@@ -310,14 +1239,70 @@
     "home": {
       "team": "Austin Gilgronis",
       "score": 13,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 12,
+          "type": "Penalty",
+          "player": "Andr\u00e9s Vilaseca",
+          "value": 3
+        },
+        {
+          "minute": 37,
+          "type": "Try",
+          "player": "Rikus Zwart",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "Ben Mitchell",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Colorado Raptors",
       "score": 24,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 20,
+          "type": "Try",
+          "player": "Ata Malifa",
+          "value": 5
+        },
+        {
+          "minute": 21,
+          "type": "Conversion",
+          "player": "Carlo de Nysschen",
+          "value": 2
+        },
+        {
+          "minute": 30,
+          "type": "Try",
+          "player": "Harley Davidson",
+          "value": 5
+        },
+        {
+          "minute": 46,
+          "type": "Try",
+          "player": "Carlo de Nysschen",
+          "value": 5
+        },
+        {
+          "minute": 47,
+          "type": "Conversion",
+          "player": "Carlo de Nysschen",
+          "value": 2
+        },
+        {
+          "minute": 60,
+          "type": "Try",
+          "player": "Peter Dahl",
+          "value": 5
+        }
+      ]
     },
     "stadium": "Dell Diamond",
     "attendance": 774,
@@ -329,13 +1314,135 @@
     "home": {
       "team": "Houston SaberCats",
       "score": 27,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 27,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 35,
+          "type": "Try",
+          "player": "Jamie Dever",
+          "value": 5
+        },
+        {
+          "minute": 36,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 45,
+          "type": "Try",
+          "player": "Kelly Kholberg",
+          "value": 5
+        },
+        {
+          "minute": 51,
+          "type": "Try",
+          "player": "Malacchi Esdale",
+          "value": 5
+        },
+        {
+          "minute": 63,
+          "type": "Try",
+          "player": "Sam Windsor",
+          "value": 5
+        },
+        {
+          "minute": 64,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Toronto Arrows",
       "score": 44,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Try",
+          "player": "Johnny Sheridan",
+          "value": 5
+        },
+        {
+          "minute": 6,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 15,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 31,
+          "type": "Try",
+          "player": "Kolby Francis",
+          "value": 5
+        },
+        {
+          "minute": 32,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 38,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 40,
+          "type": "Try",
+          "player": "Avery Oitomen",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 42,
+          "type": "Try",
+          "player": "Spencer Jones",
+          "value": 5
+        },
+        {
+          "minute": 43,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 56,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 75,
+          "type": "Try",
+          "player": "Andrew Wilson",
+          "value": 5
+        },
+        {
+          "minute": 76,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Constellation Field",
@@ -348,13 +1455,123 @@
     "home": {
       "team": "Austin Gilgronis",
       "score": 17,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Penalty",
+          "player": "Micka\u00ebl Romera",
+          "value": 3
+        },
+        {
+          "minute": 37,
+          "type": "Try",
+          "player": "Ben Mitchell",
+          "value": 5
+        },
+        {
+          "minute": 38,
+          "type": "Conversion",
+          "player": "Micka\u00ebl Romera",
+          "value": 2
+        },
+        {
+          "minute": 62,
+          "type": "Try",
+          "player": "Josh Larsen",
+          "value": 5
+        },
+        {
+          "minute": 63,
+          "type": "Conversion",
+          "player": "Timoth\u00e9e Guillimin",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "San Diego Legion",
       "score": 45,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Try",
+          "player": "JP du Plessis",
+          "value": 5
+        },
+        {
+          "minute": 5,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 23,
+          "type": "Try",
+          "player": "Dean Muir",
+          "value": 5
+        },
+        {
+          "minute": 24,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "Devin Short",
+          "value": 5
+        },
+        {
+          "minute": 28,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Nate Augspurger",
+          "value": 5
+        },
+        {
+          "minute": 35,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 46,
+          "type": "Try",
+          "player": "Faka\u02bbosi Pifeleti",
+          "value": 5
+        },
+        {
+          "minute": 47,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 69,
+          "type": "Penalty",
+          "player": "Dylan Audsley",
+          "value": 3
+        },
+        {
+          "minute": 70,
+          "type": "Try",
+          "player": "Save Totovosau",
+          "value": 5
+        },
+        {
+          "minute": 71,
+          "type": "Conversion",
+          "player": "Dylan Audsley",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Dell Diamond",
@@ -367,14 +1584,100 @@
     "home": {
       "team": "Utah Warriors",
       "score": 26,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 12,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        },
+        {
+          "minute": 16,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        },
+        {
+          "minute": 20,
+          "type": "Try",
+          "player": "Awara Elkington",
+          "value": 5
+        },
+        {
+          "minute": 21,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 35,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        },
+        {
+          "minute": 42,
+          "type": "Try",
+          "player": "Gannon Moore",
+          "value": 5
+        },
+        {
+          "minute": 58,
+          "type": "Try",
+          "player": "Gannon Moore",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Colorado Raptors",
       "score": 26,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 47,
+          "type": "Try",
+          "player": "Harley Davidson",
+          "value": 5
+        },
+        {
+          "minute": 61,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        },
+        {
+          "minute": 62,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 67,
+          "type": "Try",
+          "player": "Chad Gaugh",
+          "value": 5
+        },
+        {
+          "minute": 68,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 71,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        },
+        {
+          "minute": 72,
+          "type": "Conversion",
+          "player": "Maximo de Achaval",
+          "value": 2
+        }
+      ]
     },
     "stadium": "Zions Bank Stadium",
     "attendance": 2139,
@@ -386,14 +1689,106 @@
     "home": {
       "team": "Seattle Seawolves",
       "score": 33,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Try",
+          "player": "Eric Duechle",
+          "value": 5
+        },
+        {
+          "minute": 8,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 23,
+          "type": "Try",
+          "player": "Stephan Coetzee",
+          "value": 5
+        },
+        {
+          "minute": 24,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "Shalom Suniula",
+          "value": 5
+        },
+        {
+          "minute": 27,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Brock Staller",
+          "value": 5
+        },
+        {
+          "minute": 57,
+          "type": "Try",
+          "player": "Brock Staller",
+          "value": 5
+        },
+        {
+          "minute": 58,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Rugby New York",
       "score": 21,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 11,
+          "type": "Try",
+          "player": "Will Leonard",
+          "value": 5
+        },
+        {
+          "minute": 12,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 18,
+          "type": "Try",
+          "player": "Ross Deacon",
+          "value": 5
+        },
+        {
+          "minute": 19,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 68,
+          "type": "Try",
+          "player": "Mike Brown",
+          "value": 5
+        },
+        {
+          "minute": 69,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        }
+      ]
     },
     "stadium": "Starfire Sports",
     "attendance": 3700,
@@ -405,7 +1800,38 @@
     "home": {
       "team": "Colorado Raptors",
       "score": 22,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 16,
+          "type": "Try",
+          "player": "Chad Gough",
+          "value": 5
+        },
+        {
+          "minute": 36,
+          "type": "Try",
+          "player": "Dylan Takaito-Simpson",
+          "value": 5
+        },
+        {
+          "minute": 42,
+          "type": "Try",
+          "player": "Harley Davidson",
+          "value": 5
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Zach Fenoglio",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Carlo de Nysschen",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
@@ -424,13 +1850,87 @@
     "home": {
       "team": "Houston SaberCats",
       "score": 8,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 21,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 67,
+          "type": "Try",
+          "player": "Pat O'Toole",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Rugby New York",
       "score": 35,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 13,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 14,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "James Denise",
+          "value": 5
+        },
+        {
+          "minute": 28,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 48,
+          "type": "Try",
+          "player": "James Denise",
+          "value": 5
+        },
+        {
+          "minute": 49,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 53,
+          "type": "Try",
+          "player": "Ben Foden",
+          "value": 5
+        },
+        {
+          "minute": 54,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        },
+        {
+          "minute": 80,
+          "type": "Try",
+          "player": "Derek Lipscomb",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Constellation Field",
@@ -444,12 +1944,74 @@
       "team": "Utah Warriors",
       "score": 19,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Try",
+          "player": "Lance Williams",
+          "value": 5
+        },
+        {
+          "minute": 7,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 24,
+          "type": "Try",
+          "player": "Franco van den Berg",
+          "value": 5
+        },
+        {
+          "minute": 25,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 59,
+          "type": "Try",
+          "player": "Logan Daniels",
+          "value": 5
+        }
+      ]
     },
     "away": {
       "team": "New Orleans Gold",
       "score": 21,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 17,
+          "type": "Penalty",
+          "player": "JP Eloff",
+          "value": 3
+        },
+        {
+          "minute": 20,
+          "type": "Penalty",
+          "player": "JP Eloff",
+          "value": 3
+        },
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "Nick Feakes",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Nick Feakes",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "Nick Feakes",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Zions Bank Stadium",
@@ -463,12 +2025,122 @@
       "team": "Utah Warriors",
       "score": 21,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "John Cullen",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 68,
+          "type": "Try",
+          "player": "Josh Anderson",
+          "value": 5
+        },
+        {
+          "minute": 69,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 80,
+          "type": "Try",
+          "player": "John Cullen",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        }
+      ]
     },
     "away": {
       "team": "Rugby New York",
       "score": 47,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Try",
+          "player": "Connor Wallace-Sims",
+          "value": 5
+        },
+        {
+          "minute": 8,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        },
+        {
+          "minute": 10,
+          "type": "Try",
+          "player": "Mark O'Keefe",
+          "value": 5
+        },
+        {
+          "minute": 11,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        },
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "James Denise",
+          "value": 5
+        },
+        {
+          "minute": 27,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        },
+        {
+          "minute": 33,
+          "type": "Try",
+          "player": "Connor Wallace-Sims",
+          "value": 5
+        },
+        {
+          "minute": 59,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 63,
+          "type": "Try",
+          "player": "Trevor Cassidy",
+          "value": 5
+        },
+        {
+          "minute": 64,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Mark O'Keefe",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Zions Bank Stadium",
@@ -481,13 +2153,111 @@
     "home": {
       "team": "Colorado Raptors",
       "score": 38,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        },
+        {
+          "minute": 9,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 17,
+          "type": "Try",
+          "player": "Brendan Daly",
+          "value": 5
+        },
+        {
+          "minute": 18,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Penalty",
+          "player": "Robbie Petzer",
+          "value": 3
+        },
+        {
+          "minute": 45,
+          "type": "Try",
+          "player": "Harley Davidson",
+          "value": 5
+        },
+        {
+          "minute": 46,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 64,
+          "type": "Try",
+          "player": "Chad London",
+          "value": 5
+        },
+        {
+          "minute": 65,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 71,
+          "type": "Try",
+          "player": "Chad Gough",
+          "value": 5
+        },
+        {
+          "minute": 72,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Austin Gilgronis",
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 21,
+          "type": "Try",
+          "player": "Rodrigo Silva",
+          "value": 5
+        },
+        {
+          "minute": 50,
+          "type": "Try",
+          "player": "Moe Abdelmonem",
+          "value": 5
+        },
+        {
+          "minute": 51,
+          "type": "Conversion",
+          "player": "Micka\u00ebl Romera",
+          "value": 2
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Sione Fangaiuiha",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Timoth\u00e9e Guillimin",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Infinity Park",
@@ -500,7 +2270,56 @@
     "home": {
       "team": "Seattle Seawolves",
       "score": 27,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 46,
+          "type": "Try",
+          "player": "J\u00e9r\u00e9my Lenaerts",
+          "value": 5
+        },
+        {
+          "minute": 47,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 55,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 72,
+          "type": "Try",
+          "player": "Sequoyah Burke-Combs",
+          "value": 5
+        },
+        {
+          "minute": 73,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 75,
+          "type": "Try",
+          "player": "Eric Duechle",
+          "value": 5
+        },
+        {
+          "minute": 76,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
@@ -550,13 +2369,99 @@
     "home": {
       "team": "San Diego Legion",
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 1,
+          "type": "Try",
+          "player": "Jordan Manihera",
+          "value": 5
+        },
+        {
+          "minute": 2,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 19,
+          "type": "Try",
+          "player": "Psalm Wooching",
+          "value": 5
+        },
+        {
+          "minute": 20,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        },
+        {
+          "minute": 42,
+          "type": "Drop goal",
+          "player": "Joe Pietersen",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Toronto Arrows",
       "score": 27,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 15,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 51,
+          "type": "Try",
+          "player": "Avery Oitomen",
+          "value": 5
+        },
+        {
+          "minute": 52,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 54,
+          "type": "Try",
+          "player": "Avery Oitomen",
+          "value": 5
+        },
+        {
+          "minute": 55,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 64,
+          "type": "Try",
+          "player": "Mike Sheppard",
+          "value": 5
+        },
+        {
+          "minute": 65,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 72,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Torero Stadium",
@@ -568,13 +2473,87 @@
     "home": {
       "team": "Rugby New York",
       "score": 24,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 13,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 14,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 70,
+          "type": "Try",
+          "player": "Nate Brakeley",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "John Quill",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Toronto Arrows",
       "score": 21,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 10,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "Andrew Ferguson",
+          "value": 5
+        },
+        {
+          "minute": 46,
+          "type": "Try",
+          "player": "Giuseppe du Toit",
+          "value": 5
+        },
+        {
+          "minute": 47,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 58,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "MCU Park",
@@ -588,12 +2567,92 @@
       "team": "Austin Gilgronis",
       "score": 17,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Try",
+          "player": "Tiaan Erasmus",
+          "value": 5
+        },
+        {
+          "minute": 4,
+          "type": "Conversion",
+          "player": "Micka\u00ebl Romera",
+          "value": 2
+        },
+        {
+          "minute": 12,
+          "type": "Try",
+          "player": "Soheyl Jaoudat",
+          "value": 5
+        },
+        {
+          "minute": 13,
+          "type": "Conversion",
+          "player": "Micka\u00ebl Romera",
+          "value": 2
+        },
+        {
+          "minute": 27,
+          "type": "Penalty",
+          "player": "Micka\u00ebl Romera",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Seattle Seawolves",
       "score": 29,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 20,
+          "type": "Try",
+          "player": "Riekert Hattingh",
+          "value": 5
+        },
+        {
+          "minute": 21,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Daniel Trierweiler",
+          "value": 5
+        },
+        {
+          "minute": 35,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 65,
+          "type": "Try",
+          "player": "Brad Tucker",
+          "value": 5
+        },
+        {
+          "minute": 75,
+          "type": "Try",
+          "player": "Riekert Hattingh",
+          "value": 5
+        },
+        {
+          "minute": 76,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Dell Diamond",
@@ -606,13 +2665,111 @@
     "home": {
       "team": "Colorado Raptors",
       "score": 28,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 13,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        },
+        {
+          "minute": 14,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 49,
+          "type": "Try",
+          "player": "Mikaele Kruse",
+          "value": 5
+        },
+        {
+          "minute": 50,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 53,
+          "type": "Try",
+          "player": "Shaun Davies",
+          "value": 5
+        },
+        {
+          "minute": 54,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 65,
+          "type": "Try",
+          "player": "Harley Davidson",
+          "value": 5
+        },
+        {
+          "minute": 66,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "San Diego Legion",
       "score": 28,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Try",
+          "player": "Jordan Manihera",
+          "value": 5
+        },
+        {
+          "minute": 4,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Faka\u2019osi Pifeleti",
+          "value": 5
+        },
+        {
+          "minute": 35,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 56,
+          "type": "Try",
+          "player": "Mike Te'o",
+          "value": 5
+        },
+        {
+          "minute": 57,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 80,
+          "type": "Try",
+          "player": "JP du Plessis",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Infinity Park",
@@ -624,13 +2781,117 @@
     "home": {
       "team": "Houston SaberCats",
       "score": 11,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 14,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 17,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 64,
+          "type": "Try",
+          "player": "Josua Vici",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "New Orleans Gold",
       "score": 49,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 20,
+          "type": "Try",
+          "player": "Tristan Blewett",
+          "value": 5
+        },
+        {
+          "minute": 21,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 23,
+          "type": "Try",
+          "player": "Eric Howard",
+          "value": 5
+        },
+        {
+          "minute": 24,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 37,
+          "type": "Try",
+          "player": "Tristan Blewett",
+          "value": 5
+        },
+        {
+          "minute": 38,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Try",
+          "player": "Kyle Baillie",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 48,
+          "type": "Try",
+          "player": "Tristan Blewett",
+          "value": 5
+        },
+        {
+          "minute": 49,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 77,
+          "type": "Try",
+          "player": "Jojo Tikoisuva",
+          "value": 5
+        },
+        {
+          "minute": 78,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 80,
+          "type": "Try",
+          "player": "JP Eloff",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Constellation Field",
@@ -643,13 +2904,117 @@
     "home": {
       "team": "Houston SaberCats",
       "score": 29,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 13,
+          "type": "Try",
+          "player": "Zachary Pangelinan",
+          "value": 5
+        },
+        {
+          "minute": 14,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 16,
+          "type": "Try",
+          "player": "Pat O'Toole",
+          "value": 5
+        },
+        {
+          "minute": 17,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 33,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 51,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 63,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 75,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Utah Warriors",
       "score": 27,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 21,
+          "type": "Try",
+          "player": "Angus MacLellan",
+          "value": 5
+        },
+        {
+          "minute": 22,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 27,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Gannon Moore",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 49,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Lance Williams",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Constellation Field",
@@ -662,16 +3027,126 @@
     "home": {
       "team": "New Orleans Gold",
       "score": 35,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Try",
+          "player": "Tim Maupin",
+          "value": 5
+        },
+        {
+          "minute": 9,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 24,
+          "type": "Try",
+          "player": "Holden Yungert",
+          "value": 5
+        },
+        {
+          "minute": 25,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 30,
+          "type": "Try",
+          "player": "Hubert Buydens",
+          "value": 5
+        },
+        {
+          "minute": 31,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 47,
+          "type": "Try",
+          "player": "Con Foley",
+          "value": 5
+        },
+        {
+          "minute": 48,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "Michael Baska",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Austin Gilgronis",
       "score": 31,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 19,
+          "type": "Try",
+          "player": "Soheyl Jaoudat",
+          "value": 5
+        },
+        {
+          "minute": 20,
+          "type": "Conversion",
+          "player": "Micka\u00ebl Romera",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Try",
+          "player": "Ben Mitchell",
+          "value": 5
+        },
+        {
+          "minute": 57,
+          "type": "Try",
+          "player": "Rodrigo Silva",
+          "value": 5
+        },
+        {
+          "minute": 58,
+          "type": "Conversion",
+          "player": "Micka\u00ebl Romera",
+          "value": 2
+        },
+        {
+          "minute": 65,
+          "type": "Try",
+          "player": "Chris Schade",
+          "value": 5
+        },
+        {
+          "minute": 66,
+          "type": "Conversion",
+          "player": "Andr\u00e9s Vilaseca",
+          "value": 2
+        },
+        {
+          "minute": 67,
+          "type": "Try",
+          "player": "Soheyl Jaoudat",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
-    "stadium": "Archbishop Shaw High School|Gold Stadium",
+    "stadium": "Gold Stadium",
     "attendance": 1455,
     "referee": "USA Rugby",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -681,13 +3156,93 @@
     "home": {
       "team": "Rugby New York",
       "score": 31,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Try",
+          "player": "Mike St. Claire",
+          "value": 5
+        },
+        {
+          "minute": 8,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        },
+        {
+          "minute": 23,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        },
+        {
+          "minute": 29,
+          "type": "Try",
+          "player": "James Denise",
+          "value": 5
+        },
+        {
+          "minute": 29,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 38,
+          "type": "Try",
+          "player": "Mark O'Keeffe",
+          "value": 5
+        },
+        {
+          "minute": 52,
+          "type": "Try",
+          "player": "Mark O'Keeffe",
+          "value": 5
+        },
+        {
+          "minute": 53,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Colorado Raptors",
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 16,
+          "type": "Try",
+          "player": "Dylan Taikato-Simpson",
+          "value": 5
+        },
+        {
+          "minute": 17,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 42,
+          "type": "Try",
+          "player": "Shaun Davies",
+          "value": 5
+        },
+        {
+          "minute": 65,
+          "type": "Try",
+          "player": "Robbie Petzer",
+          "value": 5
+        },
+        {
+          "minute": 66,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "MCU Park",
@@ -701,12 +3256,62 @@
       "team": "Austin Gilgronis",
       "score": 11,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 30,
+          "type": "Penalty",
+          "player": "Micka\u00ebl Romera",
+          "value": 3
+        },
+        {
+          "minute": 52,
+          "type": "Penalty",
+          "player": "Micka\u00ebl Romera",
+          "value": 3
+        },
+        {
+          "minute": 69,
+          "type": "Try",
+          "player": "Reece Czarnecki",
+          "value": 5
+        }
+      ]
     },
     "away": {
       "team": "Rugby New York",
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 21,
+          "type": "Try",
+          "player": "Marcus Walsh",
+          "value": 5
+        },
+        {
+          "minute": 60,
+          "type": "Try",
+          "player": "James Denise",
+          "value": 5
+        },
+        {
+          "minute": 61,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        },
+        {
+          "minute": 73,
+          "type": "Try",
+          "player": "Mike Petri",
+          "value": 5
+        },
+        {
+          "minute": 74,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Toyota Field",
@@ -719,13 +3324,129 @@
     "home": {
       "team": "Colorado Raptors",
       "score": 34,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Penalty",
+          "player": "Will Magie",
+          "value": 3
+        },
+        {
+          "minute": 12,
+          "type": "Try",
+          "player": "Chad Gough",
+          "value": 5
+        },
+        {
+          "minute": 13,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 15,
+          "type": "Try",
+          "player": "Shaun Davies",
+          "value": 5
+        },
+        {
+          "minute": 16,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 44,
+          "type": "Try",
+          "player": "Luke White",
+          "value": 5
+        },
+        {
+          "minute": 45,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 60,
+          "type": "Try",
+          "player": "Malon Al-Jiboori",
+          "value": 5
+        },
+        {
+          "minute": 61,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 80,
+          "type": "Penalty",
+          "player": "Robbie Petzer",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "New Orleans Gold",
       "score": 33,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 25,
+          "type": "Try",
+          "player": "Nikola Bursic",
+          "value": 5
+        },
+        {
+          "minute": 26,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 29,
+          "type": "Try",
+          "player": "Eric Howard",
+          "value": 5
+        },
+        {
+          "minute": 30,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 35,
+          "type": "Try",
+          "player": "Tim Maupin",
+          "value": 5
+        },
+        {
+          "minute": 36,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 71,
+          "type": "Try",
+          "player": "Cam Falcon",
+          "value": 5
+        },
+        {
+          "minute": 77,
+          "type": "Try",
+          "player": "Eric Howard",
+          "value": 5
+        },
+        {
+          "minute": 78,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Infinity Park",
@@ -738,13 +3459,165 @@
     "home": {
       "team": "Utah Warriors",
       "score": 31,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 19,
+          "type": "Try",
+          "player": "Jackson Kaka",
+          "value": 5
+        },
+        {
+          "minute": 20,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 23,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "Fetu\u02bbu Vainikolo",
+          "value": 5
+        },
+        {
+          "minute": 57,
+          "type": "Try",
+          "player": "Tonata Lauti",
+          "value": 5
+        },
+        {
+          "minute": 58,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 66,
+          "type": "Try",
+          "player": "Nolan Tuamoheloa",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Toronto Arrows",
       "score": 64,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Try",
+          "player": "Rob Brouwer",
+          "value": 5
+        },
+        {
+          "minute": 6,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 9,
+          "type": "Try",
+          "player": "Mike Sheppard",
+          "value": 5
+        },
+        {
+          "minute": 10,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 15,
+          "type": "Try",
+          "player": "Dan Moor",
+          "value": 5
+        },
+        {
+          "minute": 38,
+          "type": "Try",
+          "player": "Kolby Francis",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 45,
+          "type": "Try",
+          "player": "Lucas Rumball",
+          "value": 5
+        },
+        {
+          "minute": 46,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 49,
+          "type": "Try",
+          "player": "Marcello Wainwright",
+          "value": 5
+        },
+        {
+          "minute": 51,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 53,
+          "type": "Try",
+          "player": "Avery Oitomen",
+          "value": 5
+        },
+        {
+          "minute": 54,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 59,
+          "type": "Try",
+          "player": "Gast\u00f3n Mieres",
+          "value": 5
+        },
+        {
+          "minute": 60,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 77,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Kainoa Lloyd",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Zions Bank Stadium",
@@ -757,13 +3630,93 @@
     "home": {
       "team": "Seattle Seawolves",
       "score": 22,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 30,
+          "type": "Try",
+          "player": "Stephan Coetzee",
+          "value": 5
+        },
+        {
+          "minute": 56,
+          "type": "Try",
+          "player": "Stephan Coetzee",
+          "value": 5
+        },
+        {
+          "minute": 64,
+          "type": "Try",
+          "player": "J\u00e9r\u00e9my Lenaerts",
+          "value": 5
+        },
+        {
+          "minute": 70,
+          "type": "Try",
+          "player": "Mathew Turner",
+          "value": 5
+        },
+        {
+          "minute": 71,
+          "type": "Conversion",
+          "player": "Ben Cima",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "San Diego Legion",
       "score": 28,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Try",
+          "player": "Dean Muir",
+          "value": 5
+        },
+        {
+          "minute": 7,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 19,
+          "type": "Try",
+          "player": "Louis Stanfill",
+          "value": 5
+        },
+        {
+          "minute": 20,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 26,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        },
+        {
+          "minute": 40,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        },
+        {
+          "minute": 45,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        },
+        {
+          "minute": 67,
+          "type": "Try",
+          "player": "Jasa Veremalua",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Starfire Sports",
@@ -776,13 +3729,153 @@
     "home": {
       "team": "Utah Warriors",
       "score": 36,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        },
+        {
+          "minute": 17,
+          "type": "Try",
+          "player": "Franco van den Berg",
+          "value": 5
+        },
+        {
+          "minute": 18,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "Fetu\u02bbu Vainikolo",
+          "value": 5
+        },
+        {
+          "minute": 28,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Nolan Tuamoheloa",
+          "value": 5
+        },
+        {
+          "minute": 43,
+          "type": "Try",
+          "player": "Tim O'Malley",
+          "value": 5
+        },
+        {
+          "minute": 44,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 72,
+          "type": "Try",
+          "player": "Jared Whippy",
+          "value": 5
+        },
+        {
+          "minute": 73,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Seattle Seawolves",
       "score": 48,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 2,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 9,
+          "type": "Try",
+          "player": "Brock Staller",
+          "value": 5
+        },
+        {
+          "minute": 10,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 31,
+          "type": "Try",
+          "player": "Brad Tucker",
+          "value": 5
+        },
+        {
+          "minute": 32,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 46,
+          "type": "Try",
+          "player": "Brad Tucker",
+          "value": 5
+        },
+        {
+          "minute": 47,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 50,
+          "type": "Try",
+          "player": "Sequoyah Burke-Combs",
+          "value": 5
+        },
+        {
+          "minute": 51,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 57,
+          "type": "Try",
+          "player": "Stephan Coetzee",
+          "value": 5
+        },
+        {
+          "minute": 66,
+          "type": "Try",
+          "player": "Riekert Hattingh",
+          "value": 5
+        },
+        {
+          "minute": 67,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 76,
+          "type": "Try",
+          "player": "Mathew Turner",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Zions Bank Stadium",
@@ -795,13 +3888,165 @@
     "home": {
       "team": "Colorado Raptors",
       "score": 52,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 35,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        },
+        {
+          "minute": 36,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 41,
+          "type": "Try",
+          "player": "Peter Dahl",
+          "value": 5
+        },
+        {
+          "minute": 42,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 44,
+          "type": "Try",
+          "player": "Robbie Petzer",
+          "value": 5
+        },
+        {
+          "minute": 45,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 61,
+          "type": "Penalty",
+          "player": "Will Magie",
+          "value": 3
+        },
+        {
+          "minute": 66,
+          "type": "Try",
+          "player": "Malon Al-Jiboori",
+          "value": 5
+        },
+        {
+          "minute": 67,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 75,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        },
+        {
+          "minute": 76,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "Harley Davidson",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Houston SaberCats",
       "score": 44,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 13,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 23,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 28,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 29,
+          "type": "Try",
+          "player": "Malacchi Esdale",
+          "value": 5
+        },
+        {
+          "minute": 30,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 32,
+          "type": "Try",
+          "player": "Kelly Kolberg",
+          "value": 5
+        },
+        {
+          "minute": 54,
+          "type": "Try",
+          "player": "Deion Mikesell",
+          "value": 5
+        },
+        {
+          "minute": 69,
+          "type": "Try",
+          "player": "Sam Windsor",
+          "value": 5
+        },
+        {
+          "minute": 70,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Infinity Park",
@@ -815,15 +4060,119 @@
       "team": "Toronto Arrows",
       "score": 31,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 1,
+          "type": "Try",
+          "player": "Dan Moor",
+          "value": 5
+        },
+        {
+          "minute": 2,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 25,
+          "type": "Try",
+          "player": "Gast\u00f3n Mieres",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Gast\u00f3n Mieres",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 45,
+          "type": "Try",
+          "player": "Andrew Ferguson",
+          "value": 5
+        },
+        {
+          "minute": 46,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 53,
+          "type": "Try",
+          "player": "Morgan Mitchell",
+          "value": 5
+        }
+      ]
     },
     "away": {
       "team": "New Orleans Gold",
       "score": 35,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 11,
+          "type": "Try",
+          "player": "JP Eloff",
+          "value": 5
+        },
+        {
+          "minute": 12,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 13,
+          "type": "Try",
+          "player": "Tristan Blewett",
+          "value": 5
+        },
+        {
+          "minute": 14,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 31,
+          "type": "Try",
+          "player": "Eric Howard",
+          "value": 5
+        },
+        {
+          "minute": 32,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "Ignacio Dotti",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        }
+      ]
     },
-    "stadium": "Alumni Field (York University)|Alumni Field",
+    "stadium": "Alumni Field",
     "attendance": 3081,
     "referee": "USA Rugby",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -834,13 +4183,111 @@
       "team": "San Diego Legion",
       "score": 45,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Try",
+          "player": "Save Totovosau",
+          "value": 5
+        },
+        {
+          "minute": 15,
+          "type": "Try",
+          "player": "Ryan Matyas",
+          "value": 5
+        },
+        {
+          "minute": 16,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 21,
+          "type": "Try",
+          "player": "Mike Te'o",
+          "value": 5
+        },
+        {
+          "minute": 33,
+          "type": "Try",
+          "player": "Nate Augspurger",
+          "value": 5
+        },
+        {
+          "minute": 34,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 44,
+          "type": "Try",
+          "player": "JP du Plessis",
+          "value": 5
+        },
+        {
+          "minute": 45,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 49,
+          "type": "Try",
+          "player": "Psalm Wooching",
+          "value": 5
+        },
+        {
+          "minute": 50,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Nick Boyer",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Dylan Audsley",
+          "value": 2
+        }
+      ]
     },
     "away": {
       "team": "Austin Gilgronis",
       "score": 15,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Penalty",
+          "player": "Andres Vilaseca",
+          "value": 3
+        },
+        {
+          "minute": 28,
+          "type": "Try",
+          "player": "LaRome White",
+          "value": 5
+        },
+        {
+          "minute": 29,
+          "type": "Conversion",
+          "player": "Andres Vilaseca",
+          "value": 2
+        },
+        {
+          "minute": 72,
+          "type": "Try",
+          "player": "Maikeli Mudu",
+          "value": 5
+        }
+      ]
     },
     "stadium": "Torero Stadium",
     "attendance": 2299,
@@ -852,16 +4299,96 @@
     "home": {
       "team": "New Orleans Gold",
       "score": 28,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Try",
+          "player": "Tristan Blewett",
+          "value": 5
+        },
+        {
+          "minute": 4,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 23,
+          "type": "Try",
+          "player": "Cam Dolan",
+          "value": 5
+        },
+        {
+          "minute": 24,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 53,
+          "type": "Try",
+          "player": "JP Eloff",
+          "value": 5
+        },
+        {
+          "minute": 54,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 70,
+          "type": "Try",
+          "player": "Taylor Howden",
+          "value": 5
+        },
+        {
+          "minute": 71,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Utah Warriors",
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Johnny Ika",
+          "value": 5
+        },
+        {
+          "minute": 50,
+          "type": "Try",
+          "player": "Josh Whippy",
+          "value": 5
+        },
+        {
+          "minute": 51,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 64,
+          "type": "Try",
+          "player": "Lance Williams",
+          "value": 5
+        },
+        {
+          "minute": 65,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
-    "stadium": "Archbishop Shaw High School|Gold Stadium",
+    "stadium": "Gold Stadium",
     "attendance": 1603,
     "referee": "USA Rugby",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -902,7 +4429,92 @@
     "away": {
       "team": "Seattle Seawolves",
       "score": 52,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Try",
+          "player": "Kellen Gordon",
+          "value": 5
+        },
+        {
+          "minute": 12,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 36,
+          "type": "Try",
+          "player": "Nakai Penny",
+          "value": 5
+        },
+        {
+          "minute": 48,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 53,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 55,
+          "type": "Try",
+          "player": "Brock Staller",
+          "value": 5
+        },
+        {
+          "minute": 56,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 60,
+          "type": "Try",
+          "player": "Stephan Coetzee",
+          "value": 5
+        },
+        {
+          "minute": 62,
+          "type": "Try",
+          "player": "Brad Tucker",
+          "value": 5
+        },
+        {
+          "minute": 63,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 75,
+          "type": "Try",
+          "player": "Roland Suniula",
+          "value": 5
+        },
+        {
+          "minute": 76,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Mathew Turner",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Aveva Stadium",
@@ -915,13 +4527,81 @@
     "home": {
       "team": "Rugby New York",
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Try",
+          "player": "Alex MacDonald",
+          "value": 5
+        },
+        {
+          "minute": 5,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        },
+        {
+          "minute": 6,
+          "type": "Try",
+          "player": "James Denise",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Mike Petri",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "San Diego Legion",
       "score": 29,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Try",
+          "player": "Save Totovosau",
+          "value": 5
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Paddy Ryan",
+          "value": 5
+        },
+        {
+          "minute": 35,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 53,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 58,
+          "type": "Try",
+          "player": "Conor Kearns",
+          "value": 5
+        },
+        {
+          "minute": 77,
+          "type": "Try",
+          "player": "Joe Pietersen",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "stadium": "MCU Park",
@@ -934,14 +4614,118 @@
     "home": {
       "team": "San Diego Legion",
       "score": 46,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Penalty",
+          "player": "Joe Pieterson",
+          "value": 3
+        },
+        {
+          "minute": 15,
+          "type": "Penalty",
+          "player": "Joe Pieterson",
+          "value": 3
+        },
+        {
+          "minute": 23,
+          "type": "Try",
+          "player": "Jasa Veremalua",
+          "value": 5
+        },
+        {
+          "minute": 24,
+          "type": "Conversion",
+          "player": "Joe Pieterson",
+          "value": 2
+        },
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "Mike Te'o",
+          "value": 5
+        },
+        {
+          "minute": 27,
+          "type": "Conversion",
+          "player": "Joe Pieterson",
+          "value": 2
+        },
+        {
+          "minute": 32,
+          "type": "Try",
+          "player": "Nick Boyer",
+          "value": 5
+        },
+        {
+          "minute": 33,
+          "type": "Conversion",
+          "player": "Joe Pieterson",
+          "value": 2
+        },
+        {
+          "minute": 57,
+          "type": "Try",
+          "player": "Pat Blair",
+          "value": 5
+        },
+        {
+          "minute": 58,
+          "type": "Conversion",
+          "player": "Joe Pieterson",
+          "value": 2
+        },
+        {
+          "minute": 61,
+          "type": "Try",
+          "player": "Psalm Wooching",
+          "value": 5
+        },
+        {
+          "minute": 62,
+          "type": "Conversion",
+          "player": "Joe Pieterson",
+          "value": 2
+        },
+        {
+          "minute": 69,
+          "type": "Try",
+          "player": "Mike Te'o",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Colorado Raptors",
       "score": 15,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 10,
+          "type": "Penalty",
+          "player": "Will Magie",
+          "value": 3
+        },
+        {
+          "minute": 40,
+          "type": "Try",
+          "player": "Marco Fepulea'i",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 75,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        }
+      ]
     },
     "stadium": "Torero Stadium",
     "referee": "USA Rugby",
@@ -952,13 +4736,87 @@
     "home": {
       "team": "Rugby New York",
       "score": 24,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "Connor Wallace-Sims",
+          "value": 5
+        },
+        {
+          "minute": 35,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 36,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        },
+        {
+          "minute": 46,
+          "type": "Try",
+          "player": "Connor Wallace-Sims",
+          "value": 5
+        },
+        {
+          "minute": 60,
+          "type": "Try",
+          "player": "Anthony Parry",
+          "value": 5
+        },
+        {
+          "minute": 61,
+          "type": "Conversion",
+          "player": "Chris Mattina",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Utah Warriors",
       "score": 22,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 29,
+          "type": "Try",
+          "player": "Gannon Moore",
+          "value": 5
+        },
+        {
+          "minute": 30,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Don Pati",
+          "value": 5
+        },
+        {
+          "minute": 41,
+          "type": "Try",
+          "player": "Johnny Ika",
+          "value": 5
+        },
+        {
+          "minute": 42,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 51,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "MCU Park",
@@ -971,16 +4829,108 @@
     "home": {
       "team": "Toronto Arrows",
       "score": 35,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Try",
+          "player": "Kolby Francis",
+          "value": 5
+        },
+        {
+          "minute": 5,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 19,
+          "type": "Try",
+          "player": "Theo Sauder",
+          "value": 5
+        },
+        {
+          "minute": 20,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 30,
+          "type": "Try",
+          "player": "Andrew Quattrin",
+          "value": 5
+        },
+        {
+          "minute": 31,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 52,
+          "type": "Try",
+          "player": "Mike Sheppard",
+          "value": 5
+        },
+        {
+          "minute": 53,
+          "type": "Conversion",
+          "player": "Giuseppe du Toit",
+          "value": 2
+        },
+        {
+          "minute": 68,
+          "type": "Try",
+          "player": "Kainoa Lloyd",
+          "value": 5
+        },
+        {
+          "minute": 69,
+          "type": "Conversion",
+          "player": "Giuseppe du Toit",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Houston SaberCats",
       "score": 21,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 35,
+          "type": "Try",
+          "player": "Zach Pangelinan",
+          "value": 5
+        },
+        {
+          "minute": 36,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Try",
+          "player": "Pat O'Toole",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 44,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        }
+      ]
     },
-    "stadium": "Alumni Field (York University)|Alumni Field",
+    "stadium": "Alumni Field",
     "attendance": 1575,
     "referee": "USA Rugby",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -991,12 +4941,98 @@
       "team": "Seattle Seawolves",
       "score": 25,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 20,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 28,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 34,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 40,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 47,
+          "type": "Try",
+          "player": "Riekert Hattingh",
+          "value": 5
+        },
+        {
+          "minute": 48,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 62,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 77,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "New Orleans Gold",
       "score": 24,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 24,
+          "type": "Try",
+          "player": "Eric Howard",
+          "value": 5
+        },
+        {
+          "minute": 25,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 50,
+          "type": "Try",
+          "player": "Con Foley",
+          "value": 5
+        },
+        {
+          "minute": 55,
+          "type": "Try",
+          "player": "Tristan Blewett",
+          "value": 5
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Kevin Sullivan",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Starfire Sports",
@@ -1009,13 +5045,81 @@
     "home": {
       "team": "Colorado Raptors",
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Penalty",
+          "player": "Dylan Taikato-Simpson",
+          "value": 3
+        },
+        {
+          "minute": 15,
+          "type": "Penalty",
+          "player": "Dylan Taikato-Simpson",
+          "value": 3
+        },
+        {
+          "minute": 38,
+          "type": "Try",
+          "player": "Joe Ryberg",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Conversion",
+          "player": "Dylan Taikato-Simpson",
+          "value": 2
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "Chad London",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Rugby New York",
       "score": 16,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 22,
+          "type": "Penalty",
+          "player": "Connor Wallace-Sims",
+          "value": 3
+        },
+        {
+          "minute": 35,
+          "type": "Penalty",
+          "player": "Connor Wallace-Sims",
+          "value": 3
+        },
+        {
+          "minute": 57,
+          "type": "Try",
+          "player": "John Quill",
+          "value": 5
+        },
+        {
+          "minute": 58,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 75,
+          "type": "Penalty",
+          "player": "Harry Bennett",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Infinity Park",
@@ -1027,13 +5131,105 @@
     "home": {
       "team": "Utah Warriors",
       "score": 35,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Try",
+          "player": "Fetu\u02bbu Vainikolo",
+          "value": 5
+        },
+        {
+          "minute": 4,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "James Semple",
+          "value": 5
+        },
+        {
+          "minute": 27,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 41,
+          "type": "Try",
+          "player": "Awara Elkington",
+          "value": 5
+        },
+        {
+          "minute": 42,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 66,
+          "type": "Try",
+          "player": "Les Soloai",
+          "value": 5
+        },
+        {
+          "minute": 67,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 77,
+          "type": "Try",
+          "player": "Fetu\u02bbu Vainikolo",
+          "value": 5
+        },
+        {
+          "minute": 78,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Austin Gilgronis",
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 18,
+          "type": "Try",
+          "player": "Juan Echeverr\u00eda",
+          "value": 5
+        },
+        {
+          "minute": 19,
+          "type": "Conversion",
+          "player": "Andr\u00e9s Vilaseca",
+          "value": 2
+        },
+        {
+          "minute": 21,
+          "type": "Try",
+          "player": "Andr\u00e9s Vilaseca",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Try",
+          "player": "Rikus Zwart",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "Juan Pablo Aguirre",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Zions Bank Stadium",
@@ -1046,16 +5242,78 @@
     "home": {
       "team": "Toronto Arrows",
       "score": 29,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 25,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Mike Sheppard",
+          "value": 5
+        },
+        {
+          "minute": 45,
+          "type": "Try",
+          "player": "Leandro Leivas",
+          "value": 5
+        },
+        {
+          "minute": 46,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 70,
+          "type": "Try",
+          "player": "Dan Moor",
+          "value": 5
+        },
+        {
+          "minute": 71,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 74,
+          "type": "Try",
+          "player": "Paul Ciulini",
+          "value": 5
+        },
+        {
+          "minute": 75,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Seattle Seawolves",
       "score": 7,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 62,
+          "type": "Try",
+          "player": "Shalom Suniula",
+          "value": 5
+        },
+        {
+          "minute": 63,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
-    "stadium": "Alumni Field (York University)|Alumni Field",
+    "stadium": "Alumni Field",
     "attendance": 2187,
     "referee": "USA Rugby",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -1065,16 +5323,114 @@
     "home": {
       "team": "Houston SaberCats",
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 20,
+          "type": "Try",
+          "player": "Deion Mikesell",
+          "value": 5
+        },
+        {
+          "minute": 21,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 61,
+          "type": "Try",
+          "player": "Thretton Palamo",
+          "value": 5
+        },
+        {
+          "minute": 62,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 71,
+          "type": "Try",
+          "player": "Charlie Connolly",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "San Diego Legion",
       "score": 40,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Try",
+          "player": "Mike Te'o",
+          "value": 5
+        },
+        {
+          "minute": 7,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 24,
+          "type": "Try",
+          "player": "Joe Pietersen",
+          "value": 5
+        },
+        {
+          "minute": 25,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 37,
+          "type": "Try",
+          "player": "Nate Augspurger",
+          "value": 5
+        },
+        {
+          "minute": 38,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Try",
+          "player": "Nick Boyer",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 52,
+          "type": "Try",
+          "player": "Nick Lupian",
+          "value": 5
+        },
+        {
+          "minute": 53,
+          "type": "Conversion",
+          "player": "Dylan Audsley",
+          "value": 2
+        },
+        {
+          "minute": 56,
+          "type": "Try",
+          "player": "Keni Nasoqeqe",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
-    "stadium": "Delmar Stadium|Dyer Stadium",
+    "stadium": "Dyer Stadium",
     "attendance": 1000,
     "referee": "USA Rugby",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -1085,15 +5441,77 @@
       "team": "New Orleans Gold",
       "score": 26,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 1,
+          "type": "Try",
+          "player": "Eric Howard",
+          "value": 5
+        },
+        {
+          "minute": 2,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 29,
+          "type": "Try",
+          "player": "Ignacio Dotti",
+          "value": 5
+        },
+        {
+          "minute": 43,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 45,
+          "type": "Try",
+          "player": "Billy Stewart",
+          "value": 5
+        },
+        {
+          "minute": 46,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        }
+      ]
     },
     "away": {
       "team": "Austin Gilgronis",
       "score": 14,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 38,
+          "type": "Try",
+          "player": "Dom Bailey",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Conversion",
+          "player": "Andr\u00e9s Vilaseca",
+          "value": 2
+        },
+        {
+          "minute": 60,
+          "type": "Try",
+          "player": "Soheyl Jaoudat",
+          "value": 5
+        },
+        {
+          "minute": 61,
+          "type": "Conversion",
+          "player": "Andr\u00e9s Vilaseca",
+          "value": 2
+        }
+      ]
     },
-    "stadium": "Archbishop Shaw High School|Gold Stadium",
+    "stadium": "Gold Stadium",
     "attendance": 1169,
     "referee": "United States rugby",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -1103,13 +5521,159 @@
     "home": {
       "team": "Colorado Raptors",
       "score": 64,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 16,
+          "type": "Penalty",
+          "player": "Robbie Petzer",
+          "value": 3
+        },
+        {
+          "minute": 18,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        },
+        {
+          "minute": 19,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 23,
+          "type": "Try",
+          "player": "Robbie Petzer",
+          "value": 5
+        },
+        {
+          "minute": 24,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 25,
+          "type": "Try",
+          "player": "Robbie Petzer",
+          "value": 5
+        },
+        {
+          "minute": 26,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 35,
+          "type": "Try",
+          "player": "Chad London",
+          "value": 5
+        },
+        {
+          "minute": 36,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 41,
+          "type": "Try",
+          "player": "Shaun Davies",
+          "value": 5
+        },
+        {
+          "minute": 42,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 56,
+          "type": "Try",
+          "player": "Dylan Taikato-Simpson",
+          "value": 5
+        },
+        {
+          "minute": 57,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 60,
+          "type": "Try",
+          "player": "Chad London",
+          "value": 5
+        },
+        {
+          "minute": 61,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 71,
+          "type": "Try",
+          "player": "Robbie Petzer",
+          "value": 5
+        },
+        {
+          "minute": 72,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 77,
+          "type": "Try",
+          "player": "Mika Kruse",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Utah Warriors",
       "score": 22,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 9,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        },
+        {
+          "minute": 11,
+          "type": "Try",
+          "player": "Josh Anderson",
+          "value": 5
+        },
+        {
+          "minute": 12,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 52,
+          "type": "Try",
+          "player": "Gannon Moore",
+          "value": 5
+        },
+        {
+          "minute": 53,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 74,
+          "type": "Try",
+          "player": "Matt Jensen",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Infinity Park",
@@ -1121,13 +5685,87 @@
     "home": {
       "team": "Toronto Arrows",
       "score": 23,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 23,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 26,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 43,
+          "type": "Penalty",
+          "player": "Sam Malcolm",
+          "value": 3
+        },
+        {
+          "minute": 67,
+          "type": "Try",
+          "player": "Leandro Leivas",
+          "value": 5
+        },
+        {
+          "minute": 68,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Steven Ng",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "San Diego Legion",
       "score": 19,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 18,
+          "type": "Try",
+          "player": "JP du Plessis",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Mike Te'o",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Joe Pieterson",
+          "value": 2
+        },
+        {
+          "minute": 71,
+          "type": "Try",
+          "player": "Joe Pietersen",
+          "value": 5
+        },
+        {
+          "minute": 72,
+          "type": "Conversion",
+          "player": "Joe Pieterson",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Lamport Stadium",
@@ -1140,7 +5778,44 @@
     "home": {
       "team": "Rugby New York",
       "score": 21,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 14,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 15,
+          "type": "Conversion",
+          "player": "Harry Bennett",
+          "value": 2
+        },
+        {
+          "minute": 18,
+          "type": "Try",
+          "player": "Paddy Ryan",
+          "value": 5
+        },
+        {
+          "minute": 18,
+          "type": "Conversion",
+          "player": "Harry Bennett",
+          "value": 2
+        },
+        {
+          "minute": 70,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 71,
+          "type": "Conversion",
+          "player": "Harry Bennett",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
@@ -1159,16 +5834,78 @@
     "home": {
       "team": "Toronto Arrows",
       "score": 24,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 25,
+          "type": "Try",
+          "player": "Andrew Ferguson",
+          "value": 5
+        },
+        {
+          "minute": 26,
+          "type": "Conversion",
+          "player": "Andrew Ferguson",
+          "value": 2
+        },
+        {
+          "minute": 32,
+          "type": "Try",
+          "player": "Leandro Leivas",
+          "value": 5
+        },
+        {
+          "minute": 33,
+          "type": "Conversion",
+          "player": "Andrew Ferguson",
+          "value": 2
+        },
+        {
+          "minute": 49,
+          "type": "Try",
+          "player": "Rob Brouwer",
+          "value": 5
+        },
+        {
+          "minute": 63,
+          "type": "Try",
+          "player": "Kainoa Lloyd",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Austin Gilgronis",
       "score": 13,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Penalty",
+          "player": "Andr\u00e9s Vilaseca",
+          "value": 3
+        },
+        {
+          "minute": 22,
+          "type": "Penalty",
+          "player": "Andr\u00e9s Vilaseca",
+          "value": 3
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "Simon Bienvenu",
+          "value": 5
+        },
+        {
+          "minute": 78,
+          "type": "Conversion",
+          "player": "Zinzan Elan-Puttick",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
-    "stadium": "Alumni Field (York University)|Alumni Field",
+    "stadium": "Alumni Field",
     "attendance": 812,
     "referee": "Rugby Canada",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -1221,10 +5958,53 @@
     "away": {
       "team": "San Diego Legion",
       "score": 26,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 7,
+          "type": "Try",
+          "player": "Save Totovosau",
+          "value": 5
+        },
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "Nick Boyer",
+          "value": 5
+        },
+        {
+          "minute": 28,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 42,
+          "type": "Try",
+          "player": "JP du Plessis",
+          "value": 5
+        },
+        {
+          "minute": 43,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 70,
+          "type": "Try",
+          "player": "Tai Enosa",
+          "value": 5
+        },
+        {
+          "minute": 71,
+          "type": "Conversion",
+          "player": "Will Holder",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
-    "stadium": "Archbishop Shaw High School|Gold Stadium",
+    "stadium": "Gold Stadium",
     "attendance": 1497,
     "referee": "Welsh rugby union",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -1234,13 +6014,129 @@
     "home": {
       "team": "Rugby New York",
       "score": 31,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "Paddy Ryan",
+          "value": 5
+        },
+        {
+          "minute": 28,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 47,
+          "type": "Try",
+          "player": "Will Leonard",
+          "value": 5
+        },
+        {
+          "minute": 48,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 51,
+          "type": "Try",
+          "player": "Connor Wallace-Sims",
+          "value": 5
+        },
+        {
+          "minute": 52,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 72,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 75,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Seattle Seawolves",
       "score": 38,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 12,
+          "type": "Try",
+          "player": "Mathew Turner",
+          "value": 5
+        },
+        {
+          "minute": 13,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 16,
+          "type": "Try",
+          "player": "Riekert Hattingh",
+          "value": 5
+        },
+        {
+          "minute": 17,
+          "type": "Try",
+          "player": "Mathew Turner",
+          "value": 5
+        },
+        {
+          "minute": 17,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 18,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 39,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 40,
+          "type": "Try",
+          "player": "Juan-Philip Smith",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 65,
+          "type": "Try",
+          "player": "Phil Mack",
+          "value": 5
+        },
+        {
+          "minute": 66,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "MCU Park",
@@ -1253,13 +6149,93 @@
     "home": {
       "team": "Toronto Arrows",
       "score": 28,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 21,
+          "type": "Try",
+          "player": "Morgan Mitchell",
+          "value": 5
+        },
+        {
+          "minute": 22,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 38,
+          "type": "Try",
+          "player": "Johnny Sheridan",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 56,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 76,
+          "type": "Try",
+          "player": "Spencer Jones",
+          "value": 5
+        },
+        {
+          "minute": 77,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Utah Warriors",
       "score": 21,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 2,
+          "type": "Try",
+          "player": "Arthur Bergo",
+          "value": 5
+        },
+        {
+          "minute": 3,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 29,
+          "type": "Try",
+          "player": "Jeremy Misailegalu",
+          "value": 5
+        },
+        {
+          "minute": 33,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        },
+        {
+          "minute": 44,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        },
+        {
+          "minute": 68,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Lamport Stadium",
@@ -1272,16 +6248,102 @@
     "home": {
       "team": "New Orleans Gold",
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Penalty",
+          "player": "JP Eloff",
+          "value": 3
+        },
+        {
+          "minute": 24,
+          "type": "Try",
+          "player": "Eric Howard",
+          "value": 5
+        },
+        {
+          "minute": 25,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Tristan Blewett",
+          "value": 5
+        },
+        {
+          "minute": 35,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 79,
+          "type": "Penalty",
+          "player": "JP Eloff",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Houston SaberCats",
       "score": 27,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 18,
+          "type": "Try",
+          "player": "Sam Windsor",
+          "value": 5
+        },
+        {
+          "minute": 19,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Santiago Arata",
+          "value": 5
+        },
+        {
+          "minute": 49,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 52,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 62,
+          "type": "Try",
+          "player": "Alejandro Nieto",
+          "value": 5
+        },
+        {
+          "minute": 63,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
-    "stadium": "Archbishop Shaw High School|Gold Stadium",
+    "stadium": "Gold Stadium",
     "attendance": 1505,
     "referee": "Rugby Football Union",
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
@@ -1291,13 +6353,159 @@
     "home": {
       "team": "Colorado Raptors",
       "score": 36,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 2,
+          "type": "Try",
+          "player": "John Ryberg",
+          "value": 5
+        },
+        {
+          "minute": 3,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 23,
+          "type": "Penalty",
+          "player": "Robbie Petzer",
+          "value": 3
+        },
+        {
+          "minute": 30,
+          "type": "Try",
+          "player": "Brendan Daly",
+          "value": 5
+        },
+        {
+          "minute": 31,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 36,
+          "type": "Try",
+          "player": "Luke White",
+          "value": 5
+        },
+        {
+          "minute": 37,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 46,
+          "type": "Try",
+          "player": "Dylan Taikato-Simpson",
+          "value": 5
+        },
+        {
+          "minute": 47,
+          "type": "Conversion",
+          "player": "Robbie Petzer",
+          "value": 2
+        },
+        {
+          "minute": 72,
+          "type": "Try",
+          "player": "Kody O'Neil",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Seattle Seawolves",
       "score": 53,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 10,
+          "type": "Try",
+          "player": "Stephan Coetzee",
+          "value": 5
+        },
+        {
+          "minute": 13,
+          "type": "Try",
+          "player": "Brock Staller",
+          "value": 5
+        },
+        {
+          "minute": 17,
+          "type": "Try",
+          "player": "George Barton",
+          "value": 5
+        },
+        {
+          "minute": 18,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "Mathew Turner",
+          "value": 5
+        },
+        {
+          "minute": 28,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 42,
+          "type": "Try",
+          "player": "Stephan Coetzee",
+          "value": 5
+        },
+        {
+          "minute": 43,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 48,
+          "type": "Try",
+          "player": "JP Smith",
+          "value": 5
+        },
+        {
+          "minute": 49,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 62,
+          "type": "Try",
+          "player": "JP Smith",
+          "value": 5
+        },
+        {
+          "minute": 63,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 66,
+          "type": "Try",
+          "player": "Mathew Turner",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Infinity Park",
@@ -1310,13 +6518,99 @@
     "home": {
       "team": "Utah Warriors",
       "score": 21,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 23,
+          "type": "Try",
+          "player": "Jeremy Leber",
+          "value": 5
+        },
+        {
+          "minute": 24,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 58,
+          "type": "Try",
+          "player": "Johnny Ika",
+          "value": 5
+        },
+        {
+          "minute": 59,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 77,
+          "type": "Try",
+          "player": "John Cullen",
+          "value": 5
+        },
+        {
+          "minute": 78,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "San Diego Legion",
       "score": 31,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 9,
+          "type": "Try",
+          "player": "Jordan Manihera",
+          "value": 5
+        },
+        {
+          "minute": 10,
+          "type": "Conversion",
+          "player": "Tai Enosa",
+          "value": 2
+        },
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "Save Totovosau",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Try",
+          "player": "Save Totovosau",
+          "value": 5
+        },
+        {
+          "minute": 74,
+          "type": "Try",
+          "player": "Nate Augspurger",
+          "value": 5
+        },
+        {
+          "minute": 75,
+          "type": "Conversion",
+          "player": "Will Holder",
+          "value": 2
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "Mike Te'o",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "Will Holder",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Zions Bank Stadium",
@@ -1328,7 +6622,44 @@
     "home": {
       "team": "Rugby New York",
       "score": 27,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 12,
+          "type": "Try",
+          "player": "Luke Hume",
+          "value": 5
+        },
+        {
+          "minute": 16,
+          "type": "Try",
+          "player": "Mike St. Claire",
+          "value": 5
+        },
+        {
+          "minute": 46,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 66,
+          "type": "Try",
+          "player": "Connor Wallace-Sims",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Try",
+          "player": "Mike Petri",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "Connor Wallace-Sims",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
@@ -1360,7 +6691,62 @@
     "home": {
       "team": "Houston SaberCats",
       "score": 36,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 13,
+          "type": "Try",
+          "player": "Jamason Fa\u2019anana-Schultz",
+          "value": 5
+        },
+        {
+          "minute": 14,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 16,
+          "type": "Try",
+          "player": "Thretton Palamo",
+          "value": 5
+        },
+        {
+          "minute": 31,
+          "type": "Try",
+          "player": "Jamason Fa\u2019anana-Schultz",
+          "value": 5
+        },
+        {
+          "minute": 32,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Cecil Garber",
+          "value": 5
+        },
+        {
+          "minute": 56,
+          "type": "Try",
+          "player": "Malacchi Esdale",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Try",
+          "player": "Thretton Palamo",
+          "value": 5
+        },
+        {
+          "minute": 80,
+          "type": "Conversion",
+          "player": "Osea Kolinisau",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
@@ -1379,13 +6765,87 @@
     "home": {
       "team": "Rugby New York",
       "score": 24,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 18,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 28,
+          "type": "Try",
+          "player": "Matt Hughston",
+          "value": 5
+        },
+        {
+          "minute": 29,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 36,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 37,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 63,
+          "type": "Penalty",
+          "player": "Cathal Marsh",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "New Orleans Gold",
       "score": 22,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Try",
+          "player": "Cam Dolan",
+          "value": 5
+        },
+        {
+          "minute": 7,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 13,
+          "type": "Penalty",
+          "player": "JP Eloff",
+          "value": 3
+        },
+        {
+          "minute": 22,
+          "type": "Try",
+          "player": "Tim Maupin",
+          "value": 5
+        },
+        {
+          "minute": 23,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        },
+        {
+          "minute": 55,
+          "type": "Try",
+          "player": "Nick Feakes",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "stadium": "MCU Park",
@@ -1398,14 +6858,100 @@
     "home": {
       "team": "Toronto Arrows",
       "score": 40,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Try",
+          "player": "Morgan Mitchell",
+          "value": 5
+        },
+        {
+          "minute": 16,
+          "type": "Try",
+          "player": "Gast\u00f3n Mieres",
+          "value": 5
+        },
+        {
+          "minute": 17,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "Luke Campbell",
+          "value": 5
+        },
+        {
+          "minute": 27,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 34,
+          "type": "Try",
+          "player": "Gast\u00f3n Mieres",
+          "value": 5
+        },
+        {
+          "minute": 35,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 54,
+          "type": "Try",
+          "player": "Andrew Ferguson",
+          "value": 5
+        },
+        {
+          "minute": 55,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 66,
+          "type": "Try",
+          "player": "Tom van Horn",
+          "value": 5
+        },
+        {
+          "minute": 67,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Colorado Raptors",
       "score": 12,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 12,
+          "type": "Try",
+          "player": "Carlo de Nysschen",
+          "value": 5
+        },
+        {
+          "minute": 13,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        },
+        {
+          "minute": 46,
+          "type": "Try",
+          "player": "Mika Kruse",
+          "value": 5
+        }
+      ]
     },
     "stadium": "Lamport Stadium",
     "attendance": 2749,
@@ -1417,7 +6963,50 @@
     "home": {
       "team": "Seattle Seawolves",
       "score": 27,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Try",
+          "player": "JP Smith",
+          "value": 5
+        },
+        {
+          "minute": 4,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 22,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        },
+        {
+          "minute": 33,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 67,
+          "type": "Try",
+          "player": "Shalom Suniula",
+          "value": 5
+        },
+        {
+          "minute": 67,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 76,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
@@ -1427,13 +7016,13 @@
         {
           "minute": 8,
           "type": "Try",
-          "player": "Fetuʻu Vainikolo",
+          "player": "Fetu\u02bbu Vainikolo",
           "value": 5
         },
         {
           "minute": 9,
           "type": "Missed conversion",
-          "player": "Fetuʻu Vainikolo",
+          "player": "Fetu\u02bbu Vainikolo",
           "value": 0
         },
         {
@@ -1469,13 +7058,13 @@
         {
           "minute": 37,
           "type": "Try",
-          "player": "Fetuʻu Vainikolo",
+          "player": "Fetu\u02bbu Vainikolo",
           "value": 5
         },
         {
           "minute": 38,
           "type": "Missed conversion",
-          "player": "Fetuʻu Vainikolo",
+          "player": "Fetu\u02bbu Vainikolo",
           "value": 0
         }
       ],
@@ -1491,14 +7080,94 @@
     "home": {
       "team": "Houston SaberCats",
       "score": 32,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 3,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 15,
+          "type": "Try",
+          "player": "Jamie Dever",
+          "value": 5
+        },
+        {
+          "minute": 16,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 22,
+          "type": "Try",
+          "player": "Josua Vici",
+          "value": 5
+        },
+        {
+          "minute": 23,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 36,
+          "type": "Try",
+          "player": "Sam Windsor",
+          "value": 5
+        },
+        {
+          "minute": 37,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 46,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 65,
+          "type": "Try",
+          "player": "Sam Windsor",
+          "value": 5
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Colorado Raptors",
       "score": 17,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 11,
+          "type": "Try",
+          "player": "Harley Davidson",
+          "value": 5
+        },
+        {
+          "minute": 56,
+          "type": "Try",
+          "player": "Dylan Takaito-Simpson",
+          "value": 5
+        },
+        {
+          "minute": 63,
+          "type": "Try",
+          "player": "Harley Davidson",
+          "value": 5
+        },
+        {
+          "minute": 64,
+          "type": "Conversion",
+          "player": "Will Magie",
+          "value": 2
+        }
+      ]
     },
     "stadium": "Aveva Stadium",
     "attendance": 1811,
@@ -1510,13 +7179,117 @@
     "home": {
       "team": "Utah Warriors",
       "score": 27,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 13,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        },
+        {
+          "minute": 27,
+          "type": "Try",
+          "player": "Jeremy Leber",
+          "value": 5
+        },
+        {
+          "minute": 28,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 43,
+          "type": "Try",
+          "player": "Johnny Ika",
+          "value": 5
+        },
+        {
+          "minute": 44,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 47,
+          "type": "Try",
+          "player": "Josh Reeves",
+          "value": 5
+        },
+        {
+          "minute": 48,
+          "type": "Conversion",
+          "player": "Tim O'Malley",
+          "value": 2
+        },
+        {
+          "minute": 61,
+          "type": "Penalty",
+          "player": "Tim O'Malley",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Houston SaberCats",
       "score": 31,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 4,
+          "type": "Try",
+          "player": "Jamason Fa\u2019anana-Schultz",
+          "value": 5
+        },
+        {
+          "minute": 5,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 19,
+          "type": "Try",
+          "player": "Malacchi Esdale",
+          "value": 5
+        },
+        {
+          "minute": 20,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 21,
+          "type": "Try",
+          "player": "Deion Mikesell",
+          "value": 5
+        },
+        {
+          "minute": 22,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        },
+        {
+          "minute": 35,
+          "type": "Penalty",
+          "player": "Sam Windsor",
+          "value": 3
+        },
+        {
+          "minute": 65,
+          "type": "Try",
+          "player": "Osea Kolinisau",
+          "value": 5
+        },
+        {
+          "minute": 66,
+          "type": "Conversion",
+          "player": "Sam Windsor",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Zions Bank Stadium",
@@ -1530,12 +7303,86 @@
       "team": "Toronto Arrows",
       "score": 22,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 15,
+          "type": "Try",
+          "player": "Dan Moor",
+          "value": 5
+        },
+        {
+          "minute": 20,
+          "type": "Try",
+          "player": "Spencer Jones",
+          "value": 5
+        },
+        {
+          "minute": 21,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 65,
+          "type": "Try",
+          "player": "Andrew Ferguson",
+          "value": 5
+        },
+        {
+          "minute": 66,
+          "type": "Conversion",
+          "player": "Sam Malcolm",
+          "value": 2
+        },
+        {
+          "minute": 77,
+          "type": "Drop goal",
+          "player": "Sam Malcolm",
+          "value": 3
+        }
+      ]
     },
     "away": {
       "team": "Rugby New York",
       "score": 20,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 6,
+          "type": "Try",
+          "player": "Mike St. Claire",
+          "value": 5
+        },
+        {
+          "minute": 7,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 43,
+          "type": "Try",
+          "player": "John Quill",
+          "value": 5
+        },
+        {
+          "minute": 44,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 49,
+          "type": "Penalty",
+          "player": "Cathal Marsh",
+          "value": 3
+        },
+        {
+          "minute": 58,
+          "type": "Penalty",
+          "player": "Cathal Marsh",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Lamport Stadium",
@@ -1548,14 +7395,70 @@
     "home": {
       "team": "San Diego Legion",
       "score": 22,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 33,
+          "type": "Try",
+          "player": "Paddy Ryan",
+          "value": 5
+        },
+        {
+          "minute": 34,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 38,
+          "type": "Try",
+          "player": "Jasa Veremalua",
+          "value": 5
+        },
+        {
+          "minute": 39,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 45,
+          "type": "Try",
+          "player": "Mike Te'o",
+          "value": 5
+        },
+        {
+          "minute": 62,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "New Orleans Gold",
       "score": 10,
       "lineup": {},
-      "scores": []
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Penalty",
+          "player": "JP Eloff",
+          "value": 3
+        },
+        {
+          "minute": 51,
+          "type": "Try",
+          "player": "Nikola Bursic",
+          "value": 5
+        },
+        {
+          "minute": 52,
+          "type": "Conversion",
+          "player": "JP Eloff",
+          "value": 2
+        }
+      ]
     },
     "stadium": "Torero Stadium",
     "attendance": 4175,
@@ -1567,13 +7470,123 @@
     "home": {
       "team": "Seattle Seawolves",
       "score": 38,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 8,
+          "type": "Try",
+          "player": "Djustice Sears-Duru",
+          "value": 5
+        },
+        {
+          "minute": 9,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 21,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 32,
+          "type": "Try",
+          "player": "Brad Tucker",
+          "value": 5
+        },
+        {
+          "minute": 33,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Try",
+          "player": "Brad Tucker",
+          "value": 5
+        },
+        {
+          "minute": 40,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 51,
+          "type": "Try",
+          "player": "Riekert Hattingh",
+          "value": 5
+        },
+        {
+          "minute": 52,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 64,
+          "type": "Try",
+          "player": "Jeff Hassler",
+          "value": 5
+        },
+        {
+          "minute": 65,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Austin Gilgronis",
       "score": 26,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 12,
+          "type": "Try",
+          "player": "Travis Larsen",
+          "value": 5
+        },
+        {
+          "minute": 13,
+          "type": "Conversion",
+          "player": "Zinan Elan-Puttick",
+          "value": 2
+        },
+        {
+          "minute": 67,
+          "type": "Try",
+          "player": "Sione Fangaiuiha",
+          "value": 5
+        },
+        {
+          "minute": 71,
+          "type": "Try",
+          "player": "Moe Abdelmonem",
+          "value": 5
+        },
+        {
+          "minute": 72,
+          "type": "Conversion",
+          "player": "Andrew Suniula",
+          "value": 2
+        },
+        {
+          "minute": 77,
+          "type": "Try",
+          "player": "Mason Pedersen",
+          "value": 5
+        },
+        {
+          "minute": 77,
+          "type": "Conversion",
+          "player": "Andrew Suniula",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Starfire Sports",
@@ -1586,13 +7599,93 @@
     "home": {
       "team": "San Diego Legion",
       "score": 24,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 29,
+          "type": "Try",
+          "player": "Oti Pifeleti",
+          "value": 5
+        },
+        {
+          "minute": 30,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 37,
+          "type": "Penalty",
+          "player": "Joe Pietersen",
+          "value": 3
+        },
+        {
+          "minute": 41,
+          "type": "Try",
+          "player": "Joshua Furno",
+          "value": 5
+        },
+        {
+          "minute": 42,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        },
+        {
+          "minute": 78,
+          "type": "Try",
+          "player": "JP du Plessis",
+          "value": 5
+        },
+        {
+          "minute": 79,
+          "type": "Conversion",
+          "player": "Joe Pietersen",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "away": {
       "team": "Rugby New York",
       "score": 22,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 15,
+          "type": "Try",
+          "player": "Paddy Ryan",
+          "value": 5
+        },
+        {
+          "minute": 16,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        },
+        {
+          "minute": 40,
+          "type": "Try",
+          "player": "Dylan Fawsitt",
+          "value": 5
+        },
+        {
+          "minute": 45,
+          "type": "Penalty",
+          "player": "Cathal Marsh",
+          "value": 3
+        },
+        {
+          "minute": 59,
+          "type": "Try",
+          "player": "James Denise",
+          "value": 5
+        },
+        {
+          "minute": 60,
+          "type": "Conversion",
+          "player": "Cathal Marsh",
+          "value": 2
+        }
+      ],
       "lineup": {}
     },
     "stadium": "Torero Stadium",
@@ -1605,7 +7698,56 @@
     "home": {
       "team": "Seattle Seawolves",
       "score": 30,
-      "scores": [],
+      "scores": [
+        {
+          "minute": 5,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 6,
+          "type": "Try",
+          "player": "Juan-Philip Smith",
+          "value": 5
+        },
+        {
+          "minute": 7,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 16,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 26,
+          "type": "Try",
+          "player": "Jeff Hassler",
+          "value": 5
+        },
+        {
+          "minute": 27,
+          "type": "Conversion",
+          "player": "Brock Staller",
+          "value": 2
+        },
+        {
+          "minute": 34,
+          "type": "Penalty",
+          "player": "Brock Staller",
+          "value": 3
+        },
+        {
+          "minute": 68,
+          "type": "Penalty Try",
+          "player": null,
+          "value": 7
+        }
+      ],
       "lineup": {}
     },
     "away": {
@@ -1615,13 +7757,13 @@
         {
           "minute": 39,
           "type": "Try",
-          "player": "Gastón Mieres",
+          "player": "Gast\u00f3n Mieres",
           "value": 5
         },
         {
           "minute": 40,
           "type": "Conversion",
-          "player": "Gastón Mieres",
+          "player": "Gast\u00f3n Mieres",
           "value": 2
         },
         {
@@ -1651,7 +7793,7 @@
     "source": "https://en.wikipedia.org/wiki/2019_Major_League_Rugby_season"
   },
   {
-    "date": "2019-06-16T1:00:00",
+    "date": "2019-06-16T01:00:00",
     "home": {
       "team": "San Diego Legion",
       "score": 23,

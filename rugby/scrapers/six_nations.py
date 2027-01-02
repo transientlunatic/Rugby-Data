@@ -1070,6 +1070,11 @@ def cell_events(cell: str) -> List[Dict[str, Any]]:
     for mark, args in MARK.findall(cell):
         kind = MARK_TYPES[mark.lower().replace(' ', '')]
         minutes = [int(a) + int(b or 0) for a, b in re.findall(r'\|\s*(\d+)(?:\s*\+\s*(\d+))?', args)]
+        if mark.lower().replace(' ', '') == 'sentoff' and len(minutes) > 1:
+            # {{sent off|N|first yellow|red}}: N counts yellows and isn't a minute
+            *yellows, red = minutes[1:]
+            events.extend({'type': 'yellow_card', 'minute': minute} for minute in yellows)
+            minutes = [red]
         events.extend({'type': kind, 'minute': minute} for minute in minutes or [None])
     return events
 

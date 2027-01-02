@@ -97,7 +97,7 @@ class TestValidateDirectory:
         ms = current(repo)
         ms[3]["home"]["score"] = None            # result removed from one side only
         write(repo, ms)
-        assert [i.rule for i in validate_directory(repo / "json", now=NOW)] == ["half_result"]
+        assert [i.rule for i in validate_directory(repo / "json", now=NOW)] == ["lost_data", "half_result"]
 
     def test_new_duplicate_is_caught(self, repo):
         ms = current(repo)

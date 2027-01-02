@@ -13,6 +13,7 @@ import click
 import requests
 
 from .espn_sync import OTHER_SOURCES, load_matches, sync_season
+from .merge import merge_matches
 from .scrapers.espn import ESPN_LEAGUES
 from .scrapers.six_nations import scrape_championship
 from .team_names import canonical_team_name, normalise_match_teams
@@ -243,16 +244,17 @@ def fetch_with_retry(url: str, timeout: int = 30, max_retries: int = MAX_RETRIES
 
 
 def load_existing_data(filepath: Path) -> List[Dict]:
-    """Load existing JSON data if it exists."""
-    if filepath.exists():
-        try:
-            with open(filepath, 'r') as f:
-                data = json.load(f)
-                return data if isinstance(data, list) else []
-        except (json.JSONDecodeError, IOError) as e:
-            click.echo(f"Warning: Could not load {filepath}: {e}", err=True)
-            return []
-    return []
+    """Load existing JSON data if it exists, whatever format it is stored in.
+
+    A file that can't be read is an error, not an empty season: the caller
+    would otherwise write over it.
+    """
+    if not filepath.exists():
+        return []
+    data = load_matches(filepath)
+    if data is None:
+        raise ValueError(f"Could not read {filepath}; leaving it alone")
+    return data
 
 
 def save_data(filepath: Path, data: List[Dict]):
@@ -445,8 +447,9 @@ def update_wikipedia_data(league: str, season: str, league_config: Dict,
                 continue
 
         if not dry_run and output_data:
-            save_data(json_file, output_data)
-            click.echo(f"  Saved {len(output_data)} matches to {json_file.name}")
+            merged = merge_matches(existing_data, output_data)
+            save_data(json_file, merged)
+            click.echo(f"  Saved {len(merged)} matches to {json_file.name}")
 
     except Exception as e:
         stats['errors'].append(f"Wikipedia scraping failed: {e}")
@@ -570,8 +573,9 @@ def update_league_data(league: str, season: str, json_dir: Path,
                 continue
 
         if not dry_run and output_data:
-            save_data(json_file, output_data)
-            click.echo(f"  Saved {len(output_data)} matches to {json_file.name}")
+            merged = merge_matches(existing_data, output_data)
+            save_data(json_file, merged)
+            click.echo(f"  Saved {len(merged)} matches to {json_file.name}")
 
     except requests.RequestException as e:
         stats['errors'].append(f"API request failed: {e}")

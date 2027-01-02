@@ -46,7 +46,27 @@ ESPN_LEAGUES: Dict[str, Dict] = {
     'super-rugby': {'slug': 242041, 'calendar_year': True, 'also': (289271, 289272, 289277)},
     'npc': {'slug': 270563, 'calendar_year': True},
     'anglo-welsh-cup': {'slug': 236461, 'calendar_year': False},
+    'major-league-rugby': {'slug': 289262, 'calendar_year': True},
 }
+
+MLR_SLUG = 289262
+# ESPN files old Major League Rugby matches under the names of whoever holds the
+# franchise now, so the name to use depends on the date:
+# ESPN name -> [(used before this date, our name)], then our name since.
+MLR_NAMES = {
+    'Nola Gold': ([], 'New Orleans Gold'),
+    'Rugby New York Ironworkers': ([], 'Rugby New York'),
+    'RFCLA': ([('2025-01-01', 'Rugby ATL')], 'RFC Los Angeles'),
+    'California Legion': ([('2026-01-01', 'San Diego Legion')], 'California Legion'),
+}
+
+
+def mlr_name(name: str, date: str) -> str:
+    """ESPN's club name as it was on ``date``."""
+    if name not in MLR_NAMES:
+        return name
+    earlier, now = MLR_NAMES[name]
+    return next((ours for until, ours in earlier if date < until), now)
 
 # Competitions that only `enrich-events` fills. The weekly update leaves them
 # alone. Their files don't follow one season calendar (six-nations-2020-2021
@@ -99,11 +119,14 @@ def fetch_events(slug: int, year: int, include_unplayed: bool = False) -> List[d
                 return int(c.get('score')) if completed else None
             except (TypeError, ValueError):
                 return None
+        names = {s: sides[s]['team']['displayName'] for s in ('home', 'away')}
+        if slug == MLR_SLUG:
+            names = {s: mlr_name(n, e['date'][:10]) for s, n in names.items()}
         events.append({
             'id': e['id'],
             'date': e['date'][:10],
-            'home': sides['home']['team']['displayName'],
-            'away': sides['away']['team']['displayName'],
+            'home': names['home'],
+            'away': names['away'],
             'home_score': score(sides['home']),
             'away_score': score(sides['away']),
             'completed': completed,

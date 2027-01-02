@@ -12,8 +12,9 @@ from typing import List, Dict, Optional
 import click
 import requests
 
-from .espn_sync import OTHER_SOURCES, load_matches, sync_season
+from .espn_sync import OTHER_SOURCES, load_matches, save_matches, sync_season
 from .merge import merge_matches
+from .scrapers import mlr
 from .scrapers.espn import ESPN_LEAGUES
 from .scrapers.six_nations import scrape_championship
 from .team_names import canonical_team_name, normalise_match_teams
@@ -142,7 +143,7 @@ LEAGUE_CONFIGS = {
     },
     'major-league-rugby': {
         'comp_id': None,
-        'provider': 'wikipedia',
+        'provider': 'espn',
         'name': 'Major League Rugby',
         'filename_prefix': 'major-league-rugby',
         'use_calendar_year': True  # Use calendar year for season calculation
@@ -481,6 +482,12 @@ def update_from_espn(league: str, season: str, league_config: Dict,
         warnings.append(f"{league_config['name']} {season}: {got['events_dont_add_up']} match(es) whose {source} "
                         "scoring events don't add up to the score; result kept, events left out")
     matches = load_matches(json_dir / f"{prefix}-{season}.json") or []
+    if prefix == 'major-league-rugby':      # ESPN rarely says who scored
+        gained = mlr.add_scorers(season, matches)
+        if gained:
+            click.echo(f"  Scorers from Wikipedia for {gained} match(es)")
+            if not dry_run:
+                save_matches(json_dir / f"{prefix}-{season}.json", matches)
     return {
         'new_matches': got.get('matches_added', 0) + got.get('fixtures_added', 0) + got.get('placeholders_filled', 0),
         'updated_matches': got.get('results_added', 0) + got.get('events_added', 0) + got.get('redated', 0),
@@ -514,8 +521,9 @@ def update_league_data(league: str, season: str, json_dir: Path,
             click.echo(f"  Using Wikipedia for {season} (API data available from {api_cutoff}-{api_cutoff+1} onwards)")
             return update_wikipedia_data(league, season, league_config, json_dir, dry_run)
 
-    # Pro D2 and the RFU Championship have their own sources, app id or not
-    if league_config['filename_prefix'] in OTHER_SOURCES:
+    # Pro D2 and the RFU Championship have their own sources, and Major League
+    # Rugby was never on InCrowd: app id or not
+    if league_config['filename_prefix'] in OTHER_SOURCES or league_config['provider'] == 'espn':
         return update_from_espn(league, season, league_config, json_dir, dry_run)
 
     if not os.environ.get(INCROWD_APP_ID_ENV):
